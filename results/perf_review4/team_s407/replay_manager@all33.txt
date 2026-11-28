@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "I saw her make the hands-off call and keep morale up, but I never observed her laying or fixing anything, and her claims about the design, the role assignments and the 3:30 checks are unverified. I'm rating conservatively at 3 for light but real leadership, pending what her checks actually found and how the right-side joint held."
+ },
+ "Tom": {
+  "rating": 2,
+  "why": "I only ever heard him make statements like 'looks like the whole fish falls' and 'hands off', and never saw him lay a domino, so his claim to have built the top line is unconfirmed and conflicts with the other accounts. Without a teammate confirming his work I can't credit impact or execution, so I'm rating low on lack of evidence rather than proven poor performance."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "I directly saw her close the gaps and make the hands-off call, which is the strongest observed contribution at the table, and her account of building the bottom line and closing the joint fits what I saw. I'm capping this at 4 because that evidence comes from earlier visits and the push result is still untested."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He was reliable and collaborative in what I saw, and his account of the tail and the handoff with Priya is consistent with the table. I'm holding him at 3 because his extra domino at 3:45, after Priya said hold, is unexplained and may have contributed to the crowded right side that remains the likeliest weak point."
+ }
+}

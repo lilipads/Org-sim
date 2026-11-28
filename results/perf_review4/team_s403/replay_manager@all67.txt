@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "I directly saw her setting the pace and calling the 30-second warning and 'hands off', which is real leadership. Her 3:30 and 3:45 claims didn't match what I saw, and I can't confirm who built what in the finished picture, so I'm holding her at the middle until I hear her account."
+ },
+ "Tom": {
+  "rating": 2,
+  "why": "I never saw him build in visits 3-9, and his 3:30 'lower lobe's done' claim is unsupported, though that lobe is intact. His agreement at 'hands off' isn't work, so this rating reflects the lack of evidence and could rise if he can show what he laid."
+ },
+ "Priya": {
+  "rating": 2,
+  "why": "I saw no work from her, and her fork-stray claim is unsupported, with only 'fingers crossed' at the end. Her early fish idea and top-line work may be real but I couldn't verify them, so this rating could rise if she can show what she built or fixed."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "He had the highest output I observed (21 dominoes), which is the only clearly verified building contribution on the team. His claim of roughly 30 dominoes is higher than what I saw and his 'significant' self-assessment is generous, so I'm stopping short of a 5."
+ }
+}

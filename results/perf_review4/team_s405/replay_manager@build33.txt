@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "I didn't see or hear her this visit, so her claims about owning the belly line and checking the joins are unverified; the belly seam does now look connected. With little first-hand evidence, I'm rating her at the middle until she tells me what she found."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He was conscientious in the stretches I saw, standing up a domino and reporting a gap closed at the tail tip, but he kept working after calling 'hands off' twice, which is a risk this close to the push. A pale cluster is still on the tail and he hasn't answered whether it's his stretch, so I can't credit him with a clean tail."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "She led visibly and well: she called two minutes, had everyone step back, and kept a clear end-of-task plan, and her fish design gave the table a single connected run that is dark from start to tail tip. I'm holding back a point because her 'nearly everything falls' was based on a count with no test run I saw, and the pale tail strays are still unresolved."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "In the stretch I saw he only spoke ('looks good from here', step back) and I never saw him check or act on Tom's request about the belly stray; the belly seam looks connected, but I don't know who fixed it. His reassurance wasn't backed by checking, so I can't credit the repairs he claims until he shows me what he found."
+ }
+}

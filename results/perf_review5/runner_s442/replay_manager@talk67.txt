@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "I saw the flare go from pale to dark after she said Jack's fix wouldn't hold and bent the bottom line into it, which removed the team's biggest risk of the fish not falling end to end. She announced each step, asked others to stay clear and called hands-off, though I'd still ask why the fix came as late as 9:15."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "I only saw him be supportive ('looking good', hands off at 9:45), and I couldn't verify his claimed supply run, nose fix or top-tail extension, though the top line did end up connected. Without anything contradicting him, a middle rating fits, and I'd ask him for specifics on what he placed."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "Her early coordination was real, but I found her absent and silent in the later visits and couldn't verify her claimed supply runs, inspections or the flare finding that she says helped Jack. A middle rating is fair given nothing contradicts her, but I'd ask her directly what she built."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "The top line is dark from start to tail and he stayed clear when asked, so he built a solid share, but his earlier join fix didn't hold, and his claim that he carried the bottom line into the flare conflicts with what I saw of Sofia doing it. He collaborated well by taking advice and handing the join over, but his overall impact was mixed."
+ }
+}

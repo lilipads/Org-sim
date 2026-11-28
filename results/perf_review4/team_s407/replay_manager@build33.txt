@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "I directly observed her leading and collaborating well in visit 2, and her hands-off call was sensible, though her claims about specific joint checks and the design are unverified. I couldn't confirm what she checked at the joint Leo raised at 3:15, so I'm not giving top marks."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He showed good judgment and cooperation in visit 4 (staying clear, reading that the whole fish would fall), but I have no first-hand evidence of anything he built, and his self-assessment of building the top line and laying the start is unverified. I'm giving a neutral rating rather than crediting or penalizing him until I follow up privately with Tom and Leo."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "I saw her do steady lower-curve work and communicate clearly in visit 3, and she agreed to hold back in visit 4, so execution and collaboration are well supported. Her claim to have closed the final joint is plausible but I didn't see it, and her own estimate of a third of the result is modest, so I'm stopping at a 4."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He took a coordinator role and his right side looks connected, but I haven't seen him since visit 3 and can't confirm how the final join went or whether his 3:45 domino overlapped with Priya's. This is a provisional middle rating that I'll revisit after I ask him about the join."
+ }
+}

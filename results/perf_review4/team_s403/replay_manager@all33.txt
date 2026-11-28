@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "I directly saw her delegate clearly and execute solidly early on, and she made consistent time calls (2 minutes at 8:00, 30 seconds at 9:30) that led to a stable, hands-off finish. Her own account of laying the bottom line is plausible and matches what Tom said about the tail handoff, but I never saw her build, so I'm not crediting her for the table's outcome beyond what I observed."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He was cooperative, and the connectivity check I saw him do was accurate; Maya's account of the tail handoff also supports his claim to the lower lobe. I never saw him build, though, and my notes show he mostly echoed the hands-off call, so his claimed impact is unconfirmed."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "I saw her do dependable, quality-focused work on the top line early on, and she kept a positive, calm tone through the push. Her claims about the fish idea and the opening split are unverified and overlap with what Maya and Leo say they did, and I can't tie her to the doubled section, so her impact stays modest."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He read the situation well (1:15-1:45) and was the first to report on his own section at 9:45, which shows ownership. Tom's account of the lobe split is consistent with his claim of the top-line extension, but I can't tie him to the tails and I didn't see his claimed planning, so I'm treating his larger leadership and impact claims cautiously."
+ }
+}

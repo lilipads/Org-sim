@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "I saw good early direction and clear closing communication ('hands off, great fish'), which supports her impact and leadership. What she checked at 4:15 and what she found is unverified, as is her claim of assigning every stroke, so her impact beyond the early direction is unconfirmed."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "His early top-line work is real, but in the late stretch I saw him lay nothing, agree with others and stay clear, and I saw no sign of the inspections he describes. He didn't take any of the right-side gap, so his impact and execution rest on early work only; I'll revisit if he can say what he built late and why he didn't help on the right side."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "She was the strongest on execution and collaboration that I saw, with some leadership. Her hands-off instruction and 'all connected' call match the board, though the connected call was her own report and the board doesn't show who laid what."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "I saw him finish the tail, coordinate well, and check the right side when Priya asked, and he was reliable and steady. I couldn't verify the claim that he owned the right side, or whether the tight y=10-11 joint is sound, so I'm holding him at 4 until he answers that."
+ }
+}

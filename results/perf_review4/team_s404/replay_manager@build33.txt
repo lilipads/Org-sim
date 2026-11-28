@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "I saw her lay 4 dominoes at 7:15 and give Hana clear direction. But my count is about 34 total, not the 50 she claims, and the belly line and nose join were still not connected when I left. Whether she re-seated the tight domino Omar flagged is unconfirmed."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "His one observed contribution was a specific, useful diagnosis of a too-tight domino at the end of the start row, and he stayed off the crowded area. I haven't verified that diagnosis or his upper fork, and he laid nothing while I was there and said little before 7:30."
+ },
+ "Hana": {
+  "rating": 2,
+  "why": "I saw her lay nothing in the top-bridge job Sofia gave her, the top line was still pale, and she hasn't answered my question about the tail crossing. Her design-catch claim is plausible and Jack credits it, but I can't credit her bridge or lower fork without specifics."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "He re-stood two dominoes at 7:30, which was careful repair work, but I only count 13 laid in total. His claims of closing the tail crossing and a working nose link and dry run are contradicted by what I saw: the tail was tangled, the nose join was open, and no dry run had been shown working. His early concept and role-splitting have some value, but his claimed impact is overstated."
+ }
+}

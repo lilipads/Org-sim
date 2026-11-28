@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "I saw her read the table accurately, give a clear plan with a fallback (redo with one bend at 1:30), keep Jack clear and invite feedback, which is strong communication and collaboration. But she said 'closing the join now' twice and it was still open at 8:45, and I never saw her ask for help or change approach, so her claim that she finished it in the last minute is unverified."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He offered a backup at visit 1 ('shout and I'll close it'), which is good teamwork, and his supply and nose-fix claims are plausible, but I didn't see him this visit. His impact and execution are unclear from my own observation, so I'm rating him at the middle until I check who placed what and the final fall result."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "At visit 1 I saw strong collaboration and leadership, and her self-report of supply runs and an inspection that found the off-path flare dominoes is plausible but unverified. I didn't see her this visit, so I can't credit any execution result, and the 101/108 figure is not something I confirmed."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "He claimed ownership of the join at 5:15, 5:45 and 7:45 and it was still open at 8:45, and I never saw him escalate or ask for help. He communicated clearly and deferred to Sofia gracefully, but that doesn't offset repeated announced fixes with no confirmed result."
+ }
+}

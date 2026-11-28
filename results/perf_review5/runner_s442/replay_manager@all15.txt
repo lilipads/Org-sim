@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She became active and communicated well in the late stretch: she set a clear condition at 8:00 (redo the join with one bend, Jack stays clear), then followed through at 8:15 and 8:30 by announcing the work and asking for space. I never saw her place a piece, and the join was still open at 8:45, so her claim of finishing it is unconfirmed and her impact is unproven."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "His collaboration was good earlier, and he checked the join at 8:00. He then went silent, and his backup offer never materialised because Sofia took that role. His hands-on output is unknown to me, so I'm giving him a middle rating until I know what he built."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "She showed strong coordination and leadership earlier, but I neither saw nor heard her this visit, so I can't credit any late contribution. Her hands-on work is unconfirmed, and I haven't verified that she checked the full fall, so I'm holding a neutral rating."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "He took ownership of the top line and flare, but across both visits he laid only about 10 dominoes at the join and it was still open at 8:45, so his execution is unproven. He was quiet in the last stretch and became a bottleneck at the critical spot, and his claim of 101 of 108 connected contradicts what I saw."
+ }
+}

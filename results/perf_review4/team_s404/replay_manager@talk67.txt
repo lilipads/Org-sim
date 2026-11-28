@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 2,
+  "why": "She coordinated clearly and kept the table informed, but four announcements that she was closing the belly join produced no lit result, and I never saw her place or fix anything. Her self-assessment says she finished the belly line early and completed the final joins, but the board shows the belly line and join still pale, so the claim isn't supported."
+ },
+ "Omar": {
+  "rating": 2,
+  "why": "His diagnosis of the tight domino at the end of the start row was correct and useful, which is a real but single contribution. He chose to stay off the problem he identified, the gap remained, and I have no evidence his tail fork work connected."
+ },
+ "Hana": {
+  "rating": 2,
+  "why": "She spotted the design problem early and pushed the move to a nose start, which was a good call, and she kept directing the table and adapting the plan. But she told me at 9:00 that the top bridge was in, and the back line is still pale, so she didn't verify her work and the claim doesn't hold up."
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "I saw and heard nothing from him this visit, he never answered Hana's calls, and the tail is unfinished, while his earlier 'links are in' claim remains unsupported. His self-assessment claims the concept, most of the top line and a finished tail, but nothing I observed supports that, and the board contradicts it."
+ }
+}

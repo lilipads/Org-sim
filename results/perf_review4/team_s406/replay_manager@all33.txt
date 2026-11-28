@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 4,
+  "why": "She was the main builder I saw (5 dominoes at both 2:15 and 2:30), worked to Hana's design and coordinated well, which is strong on execution, impact and collaboration, with some leadership. I didn't see who placed the crowded join in her area, so I'm not marking her down for it, and the 4 reflects that the stray and overlap went unfixed with no one visibly owning them."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "His reports were accurate and the belly he built was connected, so he was a reliable contributor, though quiet with limited leadership. He said he'd clear strays but the pale stray at (20.3, 7.9) is still there, so that follow-through is unverified and I'll ask him directly."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "Her wide-sweep tail design was adopted and built, which is real impact, and calling hands-off before the push was good closing leadership. I never saw her lay a domino, so her execution is unproven, and she didn't flag the stray or the crowding that stayed unfixed for three visits."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "I saw no dominoes from him across six visits, so his impact and execution are unproven, and I'm rating on what I saw rather than his self-report. He was gracious, credited teammates and was a positive presence, which earns solid collaboration credit, but that doesn't make up for a lack of visible contribution unless teammates credibly say otherwise."
+ }
+}

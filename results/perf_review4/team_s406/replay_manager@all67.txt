@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 4,
+  "why": "I saw her give an accurate tail report and choose to leave the stray rather than risk the top line, and I rate her the strongest on execution with solid leadership. Her claims about the sketch, the start domino and the tail redesign fit what I saw and what Hana said, though I never saw her sketch pad work myself, and the rating is provisional until I see the push result."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "The belly line was intact and solid, and I saw earlier that he worked well with the team, which is real, concrete impact. He's quiet and mostly echoes team calls, he credits himself with calling hands-off when I heard Hana call it, and he said the stray was cleared when the pale one at the dip is still there, so I need to ask him about that."
+ },
+ "Hana": {
+  "rating": 4,
+  "why": "I saw good coordination and sound judgment in her hands-off call, and her design feedback on the tail corners and belly join matches Sofia's account of acting on it. I never saw or heard what she built, so her direct impact is unproven, and her claim to have cleared the strays under the back doesn't match the pale stray still at the dip."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "He was positive and supportive, but everything I saw was cheerleading, and by his own account he laid no dominoes, drew nothing and directed nothing. His quality-assurance checks and his credit to Sofia and Hana for the tail are unconfirmed, and I was away for stretches, so I haven't marked him down on missing evidence alone, but the rating is provisional until I hear what he built."
+ }
+}

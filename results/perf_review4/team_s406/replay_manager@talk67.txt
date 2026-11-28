@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 4,
+  "why": "She set direction early, gave clear assignments, and reported the stray accurately. She also chose hands-off over risking the top line, and her 'fingers crossed' was the most honest read of the risk. I never saw her lay dominoes, and her claim that the join was confirmed sound is stronger than the bunched join I saw, so I'm crediting her leadership and judgment more than the build."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He was silent early but reported accurately from V3 on, and his report matched the picture. He kept to the hands-off discipline and kept the mood light. I couldn't verify his claim to have built the belly or his 30% share, so I'm rating what I saw, which is reliable communication with limited visible leadership."
+ },
+ "Hana": {
+  "rating": 4,
+  "why": "She improved the plan, gave sound tail design input, gave an accurate status, sequenced the handoff, and called 'Hands off, everyone' at the end, which kept the table undisturbed. Her later 'looks solid' left out the stray, a small candor lapse, and her build contribution is unverified, but her design review and coordination were clearly useful."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He verified the body, offered to patch, held off when asked, and kept the team tone positive through the end. His impact was low and visible mostly through checking, and he overstated that the fall carries all the way round when the stray and the bunched join were still there. His self-assessment is candid about not building, and I'm not penalizing his quiet stretches."
+ }
+}

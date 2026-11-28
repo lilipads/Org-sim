@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "The only thing I saw from her was morale talk ('Great fish!'), and her self-assessment claims of designing the fish, assigning strokes and running repeated inspections aren't something I observed. I'm giving a middling, low-confidence rating until she can tell me privately what she built or checked."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "I saw him sensibly hand the right side to Leo, but his 'looks like the whole fish falls' was an eyeball judgment, and I haven't seen what he built or verified. His claims of laying the start domino and top line are unconfirmed, so he gets a middling, low-confidence rating pending a private conversation."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "I saw her give clear updates, take ownership of her stretch, ask for a second check, and call hands-off, and her account of her work matches what I observed. Her '126 of 126' count was by eye and unverified, so I'm holding at 4 pending a private check on how it went."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "His earlier coordination, including splitting the work and the shout protocol, was strong and visible to me. I never saw him check the right side or the x=24 drop and he was silent at the end, so execution is unconfirmed and I'll ask him what he verified."
+ }
+}

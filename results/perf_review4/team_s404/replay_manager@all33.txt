@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "I saw her lead clearly, but the one stretch of building I watched (4 dominoes at 7:15) didn't advance the chain, and her claim of about 50 dominoes and an early-finished belly line is not something I could verify. Her plan to join the start row into the belly kept being restated without visible progress, so execution is still unproven."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He gave a specific, useful diagnosis at 7:30 (the chain stalls at the end of the start row because one domino is too tight), and the picture agrees the chain stops there. I never saw where his own dominoes went, and the tail forks are still unconnected, so I can't credit his fork work beyond a solid, collaborative contribution."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "Her design catch (moving the start to the nose) is corroborated by Sofia and Jack and shaped the plan, which is real impact and good leadership. But I saw no laying from her, the top line she was assigned is still pale, and she never answered Jack's tail-crossing question, so I can't verify her execution."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He was active throughout: he set direction, used the sketch pad, and shared credit openly, which is good leadership and collaboration. But his visit 4 claim that the links at the nose were in is contradicted by the picture, and I don't know where his 2 dominoes at 7:30 went, so his execution is unverified."
+ }
+}

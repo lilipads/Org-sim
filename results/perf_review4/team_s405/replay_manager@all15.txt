@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 2,
+  "why": "I saw no contribution from her in either visit, and my notes show Tom starting the bottom line, which doesn't fit her claim that she started and laid it. The belly line exists so someone built it, but without evidence I can't credit her, so this low-confidence rating could change if others confirm her work."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "I saw him repeatedly work the tail, stand dominoes back up, report the tip gap and communicate every step, and he started the bottom line, which is real diligence and impact. But he ignored Priya's hands-off instruction at 8:15, 8:30 and 8:45 while promising 'one more fix', and the loose pale dominoes are near where he worked, though I can't say he caused them."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "I directly saw her give the two-minute warning, call for stepping back and tell Tom to go hands-off, and her call that nearly everything falls from the start matches the finished fish, which is strong leadership and impact. Her execution evidence is from my first visit only, and about 3 of 119 dominoes (the loose pale cluster in the tail) were not connected, so I can't give the top mark."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "I saw him consistently reinforce Priya's hands-off and step-back calls, which supports the team's coordination, but I never saw him place a domino or fix a join. His claimed nose and belly-seam repairs are uncorroborated, and Tom claims the same belly-seam fix, so I'm crediting him only for coordination."
+ }
+}

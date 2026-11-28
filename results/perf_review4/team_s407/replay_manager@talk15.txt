@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "I saw or heard nothing from her in visits 2 and 3, and I have no evidence she checked the joint when Leo asked. Her self-assessment claims the design, role assignments and several inspections, but I can't verify these and they conflict with who I saw coordinating, so I'm rating at the middle until she can show what she did."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He was silent when I visited, and although the top line is complete and connected, I can't attribute it to him. His account of the top line and the right-side checks is plausible and modest, but unverified, so I'm giving a neutral rating pending a private conversation."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "She gave clear progress reports, handed off with Leo at 3:45 and took the initiative on the bottom line and tail, and the bottom line is complete, which fits her account. Her tone was slightly directive and I can't confirm the tail joint's strength, but her collaboration and execution were consistently strong."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "He coordinated well by setting the meeting point, asking for shouts and delegating the joint check, and the tail is connected. His account matches what I observed, though the joint check he delegated is unconfirmed and I can't judge the joint's strength."
+ }
+}
