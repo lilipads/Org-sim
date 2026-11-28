@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She gave a precise diagnosis of the sharp turn at the bottom right, stayed off Hana's corner and offered to clear stragglers, which is strong communication and collaboration. I never saw her lay the notch join she announced and the pale side is still unlit, and she is drifting toward accepting an open loop, so impact is unconfirmed."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He laid the most dominoes on my last visit and the upper tail is dark, which supports his claim that his stroke lit up. I didn't see or hear him this visit, can't verify what he owns, and don't know whether his tail pieces join the pale right side, so I'm holding him at solid but unproven."
+ },
+ "Hana": {
+  "rating": 4,
+  "why": "She had clear ownership, kept others off her corner, and her 'bridge is in' claim matched what I saw, but the bottom-right bridge still didn't connect after three attempts, leaving the right side pale. Her self-report that body and both tails were lit overstates the result, though she is the most reliable and best-coordinated member of the table."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "I have seen and heard nothing from him across visits and he didn't answer Hana's request, so I have no evidence of impact. His claim that the lower tail was lit conflicts with what I saw, since the lower-tail end and right-side chain are still pale."
+ }
+}

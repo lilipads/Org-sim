@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "I saw her split the work and communicate clearly in visit 1, which gave the table a strong start. But the pale gap in the top-tail stretch she says she laid was never fixed, and her claim of a \"clean\" picture overlooks it."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "The belly and lower tail looked clean and solid, which fits the bottom-line work he describes, though I can't confirm who placed it. I saw none of the time checks or handoff talk he mentions, and the doubled cluster by the crossing stayed in place after he says he inspected it."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "The lower tail looked solid, which supports her account of her execution, but the doubled cluster at the crossing, the area she says she carried through and checked, was left unresolved. She was quiet when I visited, so I have no direct evidence of the collaboration and leadership she describes."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "He spotted the doubling at the crossing in visit 1, which was useful. By his own account he placed no dominoes, and the problem was still unfixed at visit 3, so five inspections produced no action, and saying they confirmed the joints were sound overstates it."
+ }
+}

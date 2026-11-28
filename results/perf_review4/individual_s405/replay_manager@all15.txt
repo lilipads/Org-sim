@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "The belly is dark and connected, which fits her claim of building it, but I saw no belly work myself and her account is unverified. Her claim to have inspected and reported the upper tail join also doesn't match what I saw (she only echoed 'looks great, hands off'), and her 'whole fish was dark' claim overlooks the pale pair, so I'm rating on the evidence I have and want to ask her privately."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "His self-assessment is candid and modest, and his supportive tone and hands-off discipline fit what I saw. However, he said he'd shout about anything pale and didn't, though the pale pair was visible, and I never saw the fixes he describes, so his quality-control role is unproven."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "Her claim that the lower tail was dark all the way out was specific and accurate, and I saw her sequence the work, ask Leo to shout about anything pale, and offer to step in, which is strong collaboration. I can't confirm she placed the tail stretch, and she didn't check the upper junction, so I'm holding her at 4 rather than 5."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "I saw him set the plan and roles early, and the fish was nearly all dark and connected, which fits his account of the top line and nose. But he called 'all dark from the start' while a pale pair sat at the top-line/upper-tail junction he said he had checked, and he was the one Priya asked to shout about pale spots, so his final check missed it."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "I observed her saying 'hands off, let it run,' which is mildly positive leadership, but I never saw her check the bottom-arc kink or verify her own work, and her detailed self-claims (designing the fish, laying much of the bottom line, inspecting joints twice) are uncorroborated by anything I saw. The fish finished intact, so a solid but unverified mid rating."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "I observed him being supportive, communicative and quality-minded, staying off the lower join and saying 'looks good, let it fall,' but I can't tell whether he fixed or caused the bottom-arc kink. His echoing of Maya is pleasant but doesn't distinguish him, so I rate him mid pending a private check on what he actually placed."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "I never saw or heard her across my visits, so I have no evidence either way and won't penalise silence alone; her self-assessment claims the concept, start domino and top line, but those are unverified and her 30% share estimate is modest. This rating is provisional and low-confidence until I ask her privately about her role."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "He is the only one whose contributions I directly observed: he verified the join and crossing, protected the crossing, and honestly flagged an extra domino, which is the strongest evidenced collaboration and leadership at the table. I hold back from a 5 because I can't confirm his claims about the start fix or the lower fork tip, and the bottom-arc kink remains a residual risk at the push."
+ }
+}

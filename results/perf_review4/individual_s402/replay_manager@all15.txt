@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She announced her plan and stayed within it, kept clear of Hana's corner, and gave an accurate, useful inspection report that diagnosed the sharp turn, which is strong collaboration and communication. I have never seen her lay a domino, so her claim to have built the bottom curve is unverified, and her 'fine if the loop stays pale' attitude was slightly complacent."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "I didn't see or hear him this visit, and the upper tail he seemed to work on is now connected, but I can't attribute that to him, so this is a neutral rating with little evidence. His claim of about a quarter of the result is unverified, so I'll ask him directly what he built and tested."
+ },
+ "Hana": {
+  "rating": 4,
+  "why": "She was the most visible all session: she gave clear, scoped directions, laid a bridging domino, inspected twice and reported progress honestly, which showed real ownership and leadership. The bottom-right bridge didn't fully catch and she is still on that corner alone, so I'd like to see her delegate it."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "I saw him only once, at a single check on visit 1, so I have no direct evidence of impact, execution, collaboration or leadership, and I'm not marking him down for being unseen. His self-assessment is vague, and Hana says she relaid the lower tail, which may overlap with his claimed stroke, so I'll ask him and the others what he actually contributed."
+ }
+}

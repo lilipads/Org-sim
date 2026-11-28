@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "She was the main early producer and showed good awareness of the tail gap, which I saw directly in earlier visits. In the last visit I only saw her cheering, and her claim that the whole fish was dark from the start doesn't fit the pale pair still standing."
+ },
+ "Tom": {
+  "rating": 2,
+  "why": "In nine visits I saw no domino laid and no fix made, only cheering, and he didn't flag the pale pair despite promising to shout. His own account of his role is honestly modest, but I can't verify the fixes he describes, so the rating rests on limited evidence and could change if the team confirms them or the push result differs."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "She ran the countdown, called hands-off twice and praised the team, so her coordination and closing leadership were solid. I never saw her lay specific dominoes, I can't verify the stretch she says she built, and she missed the pale pair."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "He is the clearest verified contributor: I saw him build the bridge and lay three dominoes at 6:45, and he called hands-off at the end. I'm marking him down because he said 'all dark from the start' while a pale pair sat at his own join and he never cleaned it up, and I can't verify his claimed 40% share."
+ }
+}

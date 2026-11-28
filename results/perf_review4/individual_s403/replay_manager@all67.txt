@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "I heard her call 'hands off, let it run' at 8:00, which showed good time-keeping and fit the state of the build, so I rate her leadership and collaboration strong and her execution solid. I never saw her check the doubled cluster at x=17-19, and both she and Priya claim the fish design, so I'm not crediting design ownership."
+ },
+ "Tom": {
+  "rating": 4,
+  "why": "He was the heaviest builder I saw, about 13 dominoes, and at 8:00 he gave a clear status and credited Leo, which supports high impact and good collaboration. His claim to have checked the joins is unconfirmed for x=17-19, so I'm holding him at 4 until he tells me what his checks covered."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "Her top line was finished early, which is real banked impact and strong execution. I saw little of her collaborating or leading, and her claims to have set the roles and layout are not something I observed, so I'm rating only what I saw and will ask for her own view of the build."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He honestly flagged the extra domino and called hands off the crossing, which shows good collaboration and leadership. His laying total was modest, so impact and execution are moderate, and I couldn't confirm his claim about the start position, so I'm not crediting it."
+ }
+}

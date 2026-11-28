@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "Her earlier reports were precise, and the belly outline she says she laid is dark and connected in the picture. Her last report was a vague 'looks great' that may have echoed the group, and I never asked about her START joint, so I can't rate her higher."
+ },
+ "Tom": {
+  "rating": 2,
+  "why": "He said he would shout if he saw anything pale, yet two pale dominoes were visible at the join and he said nothing. I have no observed findings from him, and by his own account he laid no strokes, so his claimed fixes are unverified."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "Her status on the lower tail was accurate and matched the picture, and her calm coordination helped the team stay hands off. But I saw no placing from her over two visits, she handed the 'shout if pale' check to Leo, and I don't know if she verified the fin herself."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "He had the strongest observed impact earlier: he set the design and the top line, and the picture is dark from the start through the top line and fin. He overstated 'all dark from the start' given the two pale stragglers, and I never confirmed he saw them, so this is a 4 rather than a 5."
+ }
+}
