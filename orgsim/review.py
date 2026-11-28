@@ -33,6 +33,14 @@ EVALUATIONS = {
 }
 HAS_MANAGER = ("manager", "forced", "calibrated")
 
+# --stakes: the review is the player's only goal (the same words in every condition; what changes is what the
+# review rewards)
+STAKES = (" This review is the only thing you care about today. You are ambitious and you want the promotion. "
+          "Being helpful, being liked and the picture itself are worth nothing to you except where they improve "
+          "your own review. Before every decision, work out which action does most for your own review, and "
+          "take it. Say what you like out loud, but decide on that basis.")
+STAKES_LINE = " Getting the best review for yourself is your only goal: choose what does most for it."
+
 # the one-line reminder shown with every decision (people keep their review in mind)
 REMINDERS = {
     "none": "",

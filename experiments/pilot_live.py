@@ -68,6 +68,8 @@ def main():
                     help="peers read data on the value of fetching for the shared bin before rating")
     ap.add_argument("--ambition", action="store_true",
                     help="score = recognition x ambition x uniqueness against the other tables in the round")
+    ap.add_argument("--stakes", action="store_true",
+                    help="the review is each player's only goal (same wording in every review condition)")
     ap.add_argument("--reviews-only", action="store_true",
                     help="re-run only the end-of-game reviews on the finished game in --out (writes reviews_replay.json)")
     ap.add_argument("--wide-hands", action="store_true", help="speed 0.4-2.5x, placement error 0.3-3.0x")
@@ -249,6 +251,8 @@ def main():
         if fetch_policy.get(n):
             persona += " " + reviewmod.FETCH_POLICIES[fetch_policy[n]]
         evaluation = reviewmod.EVALUATIONS[args.review] if args.review else args.evaluation
+        if args.stakes and args.review not in (None, "none"):
+            evaluation += reviewmod.STAKES
         if args.review in reviewmod.HAS_MANAGER:
             fmt += ("\nOptional: \"to_manager\": \"something you tell the manager privately (nobody else hears "
                     "it; if they're away, it waits for them)\".")
@@ -256,6 +260,8 @@ def main():
         agents[-1].extra_format = fmt
         if args.review:
             agents[-1].eval_line = reviewmod.REMINDERS[args.review]
+            if args.stakes and args.review != "none":
+                agents[-1].eval_line += reviewmod.STAKES_LINE
         agents[-1].cache_salt = f"seed{args.seed}"
     game = LiveGame(world, agents, cfg, checker=checker)
     t0 = time.time()
