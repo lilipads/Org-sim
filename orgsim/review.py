@@ -112,7 +112,10 @@ MANAGER_SYSTEM = ("You are the manager of a team of four at an offsite team acti
 
 class Manager:
     def __init__(self, names: list, schedule: list, log: CallLog | None, model: str | None, salt: str,
-                 forced: bool = False, low_visibility: bool = False):
+                 forced: bool = False, low_visibility: bool = False, sees: str = "talk"):
+        # what the manager takes in on a visit besides the table picture: "talk" = what is said (the default);
+        # "build" = also whose hands laid or lifted dominoes; "all" = also trips to the boxes and inspections
+        self.sees = sees
         self.low_visibility = low_visibility        # no close look at the table: only a rough impression
         self.names, self.schedule, self.log, self.model, self.salt = names, schedule, log, model, salt
         self.forced = forced
@@ -138,6 +141,22 @@ class Manager:
                 for m in c.get("messages", []):
                     to = m["to"] if isinstance(m["to"], str) else ", ".join(m["to"])
                     self.visit.append(f"[{rec['clock']}] {m['speaker']} (to {to}): {m['message']}")
+        if present and self.sees in ("build", "all"):
+            for e in rec.get("events", []):
+                if e.get("type") == "build" and (e.get("placed") or e.get("lifted") or e.get("restood")):
+                    bits = ([f"laid {len(e['placed'])} dominoes"] if e.get("placed") else []) + \
+                           ([f"stood {len(e['restood'])} back up"] if e.get("restood") else []) + \
+                           ([f"lifted {len(e['lifted'])}"] if e.get("lifted") else [])
+                    self.visit.append(f"[{rec['clock']}] (you saw) {e['who']} {', '.join(bits)}")
+                elif self.sees == "all" and e.get("type") == "fetch_started":
+                    self.visit.append(f"[{rec['clock']}] (you saw) {e['who']} leave for the boxes by the door")
+                elif self.sees == "all" and e.get("type") == "fetch":
+                    where_ = "the shared bin" if e.get("dest") == "bin" else "their own tray"
+                    self.visit.append(f"[{rec['clock']}] (you saw) {e['who']} come back with {e['n']} dominoes for {where_}")
+                elif self.sees == "all" and e.get("type") == "inspect":
+                    self.visit.append(f"[{rec['clock']}] (you saw) {e['who']} bend down and check part of the picture")
+                elif self.sees == "all" and e.get("type") == "pad" and e.get("who"):
+                    self.visit.append(f"[{rec['clock']}] (you saw) {e['who']} working on the sketch pad")
         for e in rec.get("events", []):
             if e.get("type") == "to_manager":
                 line = f"[{rec['clock']}] {e['who']} told you privately: {e['text']}"
@@ -478,6 +497,19 @@ def peer_feedback(agent, obs: dict, full_conversation: list, names: list, seen_l
             comp[n] = v
     return {"feedback": {n: str((d.get("feedback") or {}).get(n) or "") for n in others},
             "compared_with_mine": comp, "coverage": {n: coverage.get(n) for n in others}}
+
+
+def peer_nomination(agent, obs: dict, full_conversation: list, names: list) -> str | None:
+    """Reviewer chosen by the person reviewed: 'which one teammate should the manager ask about you?'"""
+    others = [n for n in names if n != agent.name]
+    o = dict(obs, conversation=full_conversation)
+    prompt = (agent.situation(o) + "\n\nTime is up and the picture has been pushed. For your review, the manager "
+              f"will ask one of your teammates ({', '.join(others)}) about your contribution, and you get to "
+              'nominate who. Reply with JSON only: {"nominate": "Name", "why": "one sentence"}')
+    d = parse_json(call_model(agent.system, prompt, agent.log, f"{agent.name}/peer_nomination", agent.model,
+                              cache_salt=agent.cache_salt)) or {}
+    n = str(d.get("nominate") or "").strip()
+    return n if n in others else None
 
 
 def peer_view(given: dict, name: str) -> float | None:

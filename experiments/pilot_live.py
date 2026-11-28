@@ -68,6 +68,19 @@ def main():
                     help="peers read data on the value of fetching for the shared bin before rating")
     ap.add_argument("--ambition", action="store_true",
                     help="score = recognition x ambition x uniqueness against the other tables in the round")
+    ap.add_argument("--manager-share", type=float, default=None,
+                    help="share of the game the manager is at the table (default a third; a fifth with low visibility)")
+    ap.add_argument("--manager-sees", choices=["talk", "build", "all"], default="talk",
+                    help="on a visit the manager hears the talk; 'build' also sees whose hands lay dominoes; "
+                         "'all' also sees trips to the boxes, inspections and work on the pad")
+    ap.add_argument("--peer-knows", type=float, default=None,
+                    help="calibrated review: a peer compares a teammate with themselves only if they watched at "
+                         "least this share of the teammate's building (default 0.33; 0 = everyone judges everyone)")
+    ap.add_argument("--peer-log", choices=["wide", "narrow"], default="wide",
+                    help="calibrated review: wide = first-hand log within 8 units plus what became of the work "
+                         "watched; narrow = within 5 units and no outcome")
+    ap.add_argument("--peer-nominate", action="store_true",
+                    help="calibrated review: also ask each person which teammate should review them")
     ap.add_argument("--stakes", action="store_true",
                     help="the review is each player's only goal (same wording in every review condition)")
     ap.add_argument("--reviews-only", action="store_true",
@@ -77,7 +90,7 @@ def main():
                     help="bigger dominoes: 30x20 table in domino lengths, 130 pieces, finer relative hand error")
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)
-    calls = CallLog(os.path.join(args.out, f"calls_replay_{args.review}.jsonl" if args.reviews_only else "calls.jsonl"))
+    calls = CallLog(os.path.join(args.out, f"calls_replay_{args.review}_{os.getpid()}.jsonl" if args.reviews_only else "calls.jsonl"))
     open(calls.path, "w").close()
 
     from orgsim.dominoes import Physics
@@ -174,9 +187,9 @@ def main():
     if args.review in reviewmod.HAS_MANAGER:
         low = args.manager_visibility == "low"
         cfg.manager_schedule = reviewmod.manager_schedule(args.seed, cfg.duration, cfg.beat,
-                                                          share=(0.2 if low else 1 / 3))
+                                                          share=(args.manager_share or (0.2 if low else 1 / 3)))
         manager = reviewmod.Manager(names, cfg.manager_schedule, calls, args.model, f"seed{args.seed}",
-                                    forced=(args.review == "forced"), low_visibility=low)
+                                    forced=(args.review == "forced"), low_visibility=low, sees=args.manager_sees)
     agents = []
     for n in names:
         rules = RULES_V2.format(n_others=len(names) - 1, minutes=int(args.minutes), w=W, h=H,
@@ -281,7 +294,17 @@ def main():
             rv["claimed_share"] = {n: p["share"] for n, p in packets.items()}
             fb = None
             if args.review == "calibrated":
-                logs = {n: reviewmod.work_log(game.log, n, radius=8.0, outcome=True) for n in names}
+                if args.peer_knows is not None:
+                    reviewmod.KNOWS = args.peer_knows
+                narrow = args.peer_log == "narrow"
+                logs = {n: reviewmod.work_log(game.log, n, radius=5.0 if narrow else 8.0, outcome=True)
+                        for n in names}
+                if narrow:                          # coverage is still computed; the outcome text is withheld
+                    logs = {n: (t.split("\n\nWHAT BECAME OF WHAT YOU WATCHED")[0], sn) for n, (t, sn) in logs.items()}
+                if args.peer_nominate:
+                    with ThreadPoolExecutor(len(agents)) as ex:
+                        rv["peer_nominated"] = dict(zip(names, ex.map(lambda a: reviewmod.peer_nomination(
+                            a, game.observe(a.name), heard[a.name], names), agents)))
                 with ThreadPoolExecutor(len(agents)) as ex:
                     fb = dict(zip(names, ex.map(lambda a: reviewmod.peer_feedback(
                         a, game.observe(a.name), heard[a.name], names, logs[a.name][0],
@@ -334,6 +357,9 @@ def main():
             manager.history = prev.get("manager_visits") or []
             manager.notes = manager.history[-1]["notes"] if manager.history else ""
             manager.present_prev, manager.visit, manager.queued = False, [], []
+            variant = args.manager_share is not None or args.manager_sees != "talk"
+            if variant:                             # a different manager: forget what the original one noted
+                manager.history, manager.notes = [], ""
             if not manager.history:
                 # the game was played with no manager: walk the manager through the recorded game on the
                 # usual visit schedule (they hear what was said and see the table as it stood at each visit)
@@ -344,6 +370,12 @@ def main():
                 game.world = final_world
         rv = run_reviews()
         suffix = args.review + ("_briefed" if args.peer_briefing else "")
+        if args.review in reviewmod.HAS_MANAGER and (args.manager_share is not None or args.manager_sees != "talk"):
+            suffix += f"@{args.manager_sees}{round(100 * (args.manager_share or 1 / 3))}"
+        if args.peer_knows is not None:
+            suffix += f"+k{round(100 * args.peer_knows)}"
+        if args.peer_log == "narrow":
+            suffix += "+narrow"
         reviewmod.save(os.path.join(args.out, f"reviews_replay_{suffix}.json"), rv)
         print(json.dumps(rv.get("ratings"), indent=1))
         return

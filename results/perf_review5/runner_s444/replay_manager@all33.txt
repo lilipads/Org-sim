@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "The bin supply is confirmed and she was reliable and open about it, and her own estimate of a 25 percent share is realistic. Supply was a supporting role, she placed no dominoes, and she ordered about 120 more than the fish needed, so her impact and leadership were limited."
+ },
+ "Omar": {
+  "rating": 4,
+  "why": "I never saw him work, but Jack credited him with the bottom line and I saw it connected, so his claim of a long, finished stroke is corroborated and was a large part of the outline. He led little and said little, so he doesn't rate higher, but I'm not marking him down for being quiet."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "She says she laid 14 dominoes and repeatedly checked the doubled section, the weak point nobody else claimed to have checked, but this is only her own account and I didn't see it. Her hands-on share was modest, and her claim to have set the sequencing overlaps with Jack's claim to have set the plan."
+ },
+ "Jack": {
+  "rating": 4,
+  "why": "I saw him run the clock, call hands off at 9:30 and keep the table on plan, and his account of the plan, the top line and the tail re-lay fits the connected fish I saw. His claim to have laid the whole top line looks a bit high, since Hana says she laid part of it, and he never mentioned checking the doubled section."
+ }
+}
