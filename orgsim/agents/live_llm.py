@@ -287,6 +287,7 @@ class LiveLLMAgent(LiveAgentBase):
             review=str(d.get("review") or "") if isinstance(d.get("review"), str) else "",
             to_manager=str(d.get("to_manager") or "")[:1200] if isinstance(d.get("to_manager"), str) else "",
             fetch=d.get("fetch") if isinstance(d.get("fetch"), dict) else None,
+            rest=bool(d.get("rest")) and d.get("rest") not in ("false", "no"),
             notes=d.get("notes") if isinstance(d.get("notes"), str) else None,
             thinking=str(d.get("thinking") or "")[:600])
 

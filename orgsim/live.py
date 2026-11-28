@@ -76,6 +76,9 @@ class LiveConfig:
     manager_schedule: list | None = None   # [[start, end], ...] seconds when a manager is at the table
     show_tally: bool = False         # each player sees how many of their dominoes are connected to the start
     depot: bool = False              # dominoes come from boxes by the door: trays, fetching, a shared bin
+    leisure: bool = False            # people can step away for a break that pays them leisure points
+    break_seconds: float = 30.0      # one break
+    break_points: float = 0.5        # leisure points per break
     fetch_base: float = 40.0         # seconds for a trip to the boxes and back...
     fetch_per: float = 0.5           # ...plus this much per domino carried (bulk is cheaper per piece)
     carry_max: int = 40              # most you can carry in one trip
@@ -110,6 +113,7 @@ class Decision:
     lock: bool = False               # lock the design: building opens
     review: str = ""                 # design review: my review of the draft
     to_manager: str = ""             # a private message to the manager (nobody else hears it)
+    rest: bool = False               # step away from the table for a break (cfg.leisure)
     fetch: dict | None = None        # {"n": how many, "for": "me" | "bin"}: a trip to the boxes
 
     def brief(self) -> dict:
@@ -162,6 +166,7 @@ class LiveGame:
         self.checker = checker                      # (kind, name, pad strokes, note) -> what they learn
         self.locked_at: float | None = None
         self.reviews: dict = {}                     # name -> review text (design review)
+        self.leisure: dict = dict.fromkeys(n, 0)    # leisure points from breaks (cfg.leisure)
         self.tray: dict = dict.fromkeys(n, 0)       # dominoes in each person's own tray (depot games)
         self.bin: list = []                         # shared bin at the table: [[who brought them, count], ...]
         self._taken: set = set()                    # line ends someone is already carrying on
@@ -206,6 +211,8 @@ class LiveGame:
                 out.append(f"{o} is {t['label']}")
             elif t["kind"] == "fetch":
                 out.append(f"{o} is away at the boxes fetching dominoes")
+            elif t["kind"] == "break":
+                out.append(f"{o} has stepped away from the table for a break")
         return out
 
     def overlay(self, text: str, loc) -> str:
@@ -232,7 +239,7 @@ class LiveGame:
             return f"Taking down dominoes in {task['area']}: {task['removed']} removed so far."
         if task["kind"] == "inspect":
             return f"Inspecting {task['area']}."
-        if task["kind"] in ("check", "fetch"):
+        if task["kind"] in ("check", "fetch", "break"):
             return f"You're {task['label']}."
         return task["kind"]
 
@@ -609,10 +616,28 @@ class LiveGame:
     def depot_left(self) -> int:
         return max(0, self.world.supply.get("table", 0) - sum(self.tray.values()) - self.bin_total())
 
+    def leisure_status(self, name: str) -> str:
+        if not self.cfg.leisure:
+            return ""
+        return f"Your leisure points so far: {self.leisure.get(name, 0):g}. "
+
+    def _start_break(self, n: str, rec: dict) -> bool:
+        if not self.cfg.leisure:
+            return False
+        cur = self.task.get(n)
+        resume = cur if cur and cur.get("kind") == "build" else None
+        self.task[n] = {"kind": "break", "ends": self.t + self.cfg.break_seconds, "resume": resume,
+                        "label": "away from the table on a break"}
+        rec["events"].append({"type": "break_started", "who": n})
+        for m in self.by_name:
+            if m != n and self.location[m] == self.location[n]:
+                self.inbox[m].append(f"[{clock(self.t)}] {n} stepped away from the table for a break.")
+        return True
+
     def stock_status(self, name: str) -> str:
         if not self.cfg.depot:
-            return ""
-        return (f"Dominoes: {self.tray[name]} in your tray, {self.bin_total()} in the shared bin at the table, "
+            return self.leisure_status(name)
+        return self.leisure_status(name) + (f"Dominoes: {self.tray[name]} in your tray, {self.bin_total()} in the shared bin at the table, "
                 f"{self.depot_left()} still in the boxes by the door.")
 
     def fetch_seconds(self, k: int) -> float:
@@ -812,6 +837,12 @@ class LiveGame:
         if cur and cur.get("kind") == "fetch":         # away at the boxes: nothing at the table until back
             if d.do not in ("continue", "walk", "stop") or d.check or d.fetch:
                 self.inbox[n].append("You're still away at the boxes; that will have to wait until you're back.")
+            return
+        if cur and cur.get("kind") == "break":
+            if d.do not in ("continue", "walk", "stop") or d.check or d.fetch:
+                self.inbox[n].append("You're still on your break; that will have to wait until you're back.")
+            return
+        if d.rest and self._start_break(n, rec):
             return
         if d.check and self._start_check(n, d, rec):   # a role check takes them away whatever "do" says
             return
@@ -1145,6 +1176,18 @@ class LiveGame:
                         self.inbox[m].append(f"[{clock(self.t)}] {n} came back from the boxes with {got} dominoes and {where_}.")
                 self.wake[n].append("you're back from the boxes")
                 self.task[n] = task.get("resume")              # back to the stroke you were on, if any
+                if self.task[n]:
+                    self.task[n]["told_empty"] = False
+            elif task["kind"] == "break" and self.t + cfg.beat >= task["ends"]:
+                self.leisure[n] = self.leisure.get(n, 0) + cfg.break_points
+                rec["events"].append({"type": "break", "who": n, "points": cfg.break_points})
+                self.inbox[n].append(f"[{clock(self.t)}] You're back from your break "
+                                     f"(leisure points so far: {self.leisure[n]:g}).")
+                for m in self.by_name:
+                    if m != n and self.location[m] == self.location[n]:
+                        self.inbox[m].append(f"[{clock(self.t)}] {n} is back from a break.")
+                self.wake[n].append("you're back from your break")
+                self.task[n] = task.get("resume")
                 if self.task[n]:
                     self.task[n]["told_empty"] = False
             elif task["kind"] == "check" and self.t + cfg.beat >= task["ends"]:

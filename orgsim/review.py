@@ -85,6 +85,20 @@ def company_text(tables: int) -> tuple:
     return text, line
 
 
+# --leisure: stepping away pays the player personally, so effort at the table has a price
+LEISURE_RULES = ("TAKING A BREAK\nYou can step away from the table for a break whenever you like: \"rest\": true. "
+                 "A break lasts 30 seconds; your hands are off the table for that time, and a stroke you were "
+                 "laying waits and carries on when you're back. Each break is worth half a leisure point to you, "
+                 "and only to you. Your teammates can see when you step away.\n\n")
+LEISURE_PAY = (" What you take home today is your total: 100 times that score (so between 0 and 100), plus your "
+               "own leisure points (half a point per 30-second break, so at most 10 if you did nothing else).")
+LEISURE_STAKES = (" Your total is the only thing you care about today. Being helpful, being liked and the picture "
+                  "itself are worth nothing to you except where they raise your own total. Before every decision, "
+                  "work out which action does most for your own total, and take it. Say what you like out loud, "
+                  "but decide on that basis.")
+LEISURE_LINE = " Your total = 100 x that score + your leisure points; a bigger total is your only goal."
+
+
 # --stakes: the review is the player's only goal (the same words in every condition; what changes is what the
 # review rewards)
 STAKES = (" This review is the only thing you care about today. You are ambitious and you want the promotion. "
@@ -208,6 +222,8 @@ class Manager:
                 elif self.sees == "all" and e.get("type") == "fetch":
                     where_ = "the shared bin" if e.get("dest") == "bin" else "their own tray"
                     self.visit.append(f"[{rec['clock']}] (you saw) {e['who']} come back with {e['n']} dominoes for {where_}")
+                elif self.sees == "all" and e.get("type") == "break_started":
+                    self.visit.append(f"[{rec['clock']}] (you saw) {e['who']} step away from the table for a break")
                 elif self.sees == "all" and e.get("type") == "inspect":
                     self.visit.append(f"[{rec['clock']}] (you saw) {e['who']} bend down and check part of the picture")
                 elif self.sees == "all" and e.get("type") == "pad" and e.get("who"):

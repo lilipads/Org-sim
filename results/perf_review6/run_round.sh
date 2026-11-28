@@ -3,6 +3,7 @@
 # works in detail, and dominoes have to be fetched from boxes by the door. No assigned styles or runner.
 # Usage: results/perf_review6/run_round.sh <seed> <condition> [<condition> ...]   (runs the conditions in parallel)
 # Conditions: individual  team  team10  team100  manager_talk  manager_all  manager_early  calibrated  forced
+#             leisure1 leisure4 leisure10 leisure100  (team outcome over N tables, with paid breaks)
 cd "$(dirname "$0")/../.."
 s=$1; shift
 if [ $((s % 2)) -eq 1 ]; then T=Maya,Tom,Priya,Leo; else T=Sofia,Omar,Hana,Jack; fi
@@ -19,6 +20,10 @@ for c in "$@"; do
     manager_early) F="--review manager --explain-review --manager-sees all --manager-window early" ;;
     calibrated)    F="--review calibrated --explain-review --manager-sees talk" ;;
     forced)        F="--review forced --explain-review --manager-sees talk" ;;
+    leisure1)      F="--review team --leisure" ;;
+    leisure4)      F="--review team --company-tables 4 --leisure" ;;
+    leisure10)     F="--review team --company-tables 10 --leisure" ;;
+    leisure100)    F="--review team --company-tables 100 --leisure" ;;
     *) echo "unknown condition $c"; continue ;;
   esac
   mkdir -p $d

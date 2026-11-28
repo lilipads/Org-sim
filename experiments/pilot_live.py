@@ -88,6 +88,9 @@ def main():
                          "can see, how peers are consulted")
     ap.add_argument("--company-tables", type=int, default=1,
                     help="team outcome is the average over this many tables (the others are elsewhere)")
+    ap.add_argument("--leisure", action="store_true",
+                    help="people can step away for breaks that pay them leisure points; with --review team, what "
+                         "they take home is 100 x the (company) score plus their own leisure points")
     ap.add_argument("--stakes", action="store_true",
                     help="the review is each player's only goal (same wording in every review condition)")
     ap.add_argument("--reviews-only", action="store_true",
@@ -188,6 +191,7 @@ def main():
         runner = names[args.seed % len(names)] if args.runner_seat == "auto" else args.runner_seat
         styles[runner] = "runner"
     cfg.depot = args.depot
+    cfg.leisure = args.leisure
     cfg.seams = args.seams
     manager = None
     cfg.show_tally = args.review == "individual"     # output-based reviews come with the metric on display
@@ -223,6 +227,8 @@ def main():
                 "takes 60 s. While you're away your hands are off the table; a stroke you were laying waits and carries on "
                 "when you're back. Laying takes from your tray first, then the shared bin; with neither, your stroke waits. "
                 "To fetch: \"fetch\": {\"n\": how many, \"for\": \"me\" or \"bin\"}.\n\nTHE TABLE\n"), 1)
+        if args.leisure:
+            rules = rules.replace("THE TABLE\n", reviewmod.LEISURE_RULES + "THE TABLE\n", 1)
         if args.ambition:
             rules = rules.replace("The judge sees only the outline that falls,", (
                 "Several tables at the offsite are doing this at once. Judges score three things, multiplied: whether "
@@ -280,8 +286,13 @@ def main():
                 peers=(args.review == "calibrated"), forced=(args.review == "forced"))
         if args.review == "team" and args.company_tables > 1:
             evaluation, line = reviewmod.company_text(args.company_tables)
-        if args.stakes and args.review not in (None, "none"):
+        if args.leisure:
+            evaluation = evaluation.replace(reviewmod.CAREER, "") + reviewmod.LEISURE_PAY + reviewmod.LEISURE_STAKES
+            line = line.replace(" (it decides your promotion and bonus)", "") + reviewmod.LEISURE_LINE
+        elif args.stakes and args.review not in (None, "none"):
             evaluation += reviewmod.STAKES
+        if args.leisure:
+            fmt += "\nOptional: \"rest\": true to step away for a 30-second break (half a leisure point for you)."
         if args.review in reviewmod.HAS_MANAGER:
             fmt += ("\nOptional: \"to_manager\": \"something you tell the manager privately (nobody else hears "
                     "it; if they're away, it waits for them)\".")
@@ -289,7 +300,7 @@ def main():
         agents[-1].extra_format = fmt
         if args.review:
             agents[-1].eval_line = line
-            if args.stakes and args.review != "none":
+            if args.stakes and args.review != "none" and not args.leisure:
                 agents[-1].eval_line += reviewmod.STAKES_LINE
         agents[-1].cache_salt = f"seed{args.seed}"
     game = LiveGame(world, agents, cfg, checker=checker)
