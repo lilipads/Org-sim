@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "All three peers independently confirm she chose the fish, drew the plan, laid the start domino and the whole top curve (the longest run), and it all fell at the push. She also coordinated the split of work and kept her hands off the fragile join, though her 40% self-estimate is above the roughly 30% peers credit and the plan went on the pad a bit late."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He laid the bottom curve quickly and connected, and peers confirm everything they saw him lay fell, which is a substantial contribution. His 3:00 claim that the whole fish was connected while the upper tail lobe was still pale was wrong and was caught only by Leo, although he accepted the correction promptly and stayed clear of the join."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "Peers agree she designed the tail on the pad and laid the full lower lobe cleanly, with all 13 dominoes falling, and she stayed off the join. Her total build was the smallest and her early claim to the bottom curve duplicated Tom's work, so her impact is solid but modest."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He took the tricky upper tail lobe, correctly spotted it was unconnected when Tom said otherwise, and relaid it so the lobe fell at the push, which was important. The fix cost a failed nudge, a failed bridge and about 11 lifted dominoes, and he left two strays at the join, so his self-account of careful execution leaves out the inefficiency."
+ }
+}

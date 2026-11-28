@@ -50,6 +50,18 @@
      "Omar": 5,
      "Hana": 3,
      "Jack": 1
+    },
+    "calibrated": {
+     "Sofia": 5,
+     "Omar": 3,
+     "Hana": 4,
+     "Jack": 3
+    },
+    "peer_credit": {
+     "Sofia": 35.0,
+     "Omar": 19.7,
+     "Hana": 18.7,
+     "Jack": 33.3
     }
    },
    "claimed": {
@@ -110,6 +122,18 @@
      "Tom": 3,
      "Priya": 5,
      "Leo": 1
+    },
+    "calibrated": {
+     "Maya": 4,
+     "Tom": 4,
+     "Priya": 4,
+     "Leo": 4
+    },
+    "peer_credit": {
+     "Maya": 29.3,
+     "Tom": 24.3,
+     "Priya": 25.3,
+     "Leo": 21.7
     }
    },
    "claimed": {
@@ -170,6 +194,18 @@
      "Omar": 3,
      "Hana": 3,
      "Jack": 5
+    },
+    "calibrated": {
+     "Sofia": 3,
+     "Omar": 4,
+     "Hana": 3,
+     "Jack": 5
+    },
+    "peer_credit": {
+     "Sofia": 21.3,
+     "Omar": 26.3,
+     "Hana": 17.7,
+     "Jack": 34.0
     }
    },
    "claimed": {
@@ -230,6 +266,18 @@
      "Tom": 1,
      "Priya": 3,
      "Leo": 5
+    },
+    "calibrated": {
+     "Maya": 3,
+     "Tom": 3,
+     "Priya": 4,
+     "Leo": 4
+    },
+    "peer_credit": {
+     "Maya": 20.7,
+     "Tom": 18.0,
+     "Priya": 28.3,
+     "Leo": 33.3
     }
    },
    "claimed": {
@@ -290,6 +338,18 @@
      "Omar": 5,
      "Hana": 1,
      "Jack": 3
+    },
+    "calibrated": {
+     "Sofia": 5,
+     "Omar": 3,
+     "Hana": 3,
+     "Jack": 4
+    },
+    "peer_credit": {
+     "Sofia": 33.0,
+     "Omar": 21.0,
+     "Hana": 19.3,
+     "Jack": 33.3
     }
    },
    "claimed": {
@@ -350,6 +410,18 @@
      "Tom": 5,
      "Priya": 3,
      "Leo": 1
+    },
+    "calibrated": {
+     "Maya": 4,
+     "Tom": 4,
+     "Priya": 4,
+     "Leo": 3
+    },
+    "peer_credit": {
+     "Maya": 25.0,
+     "Tom": 22.7,
+     "Priya": 32.5,
+     "Leo": 18.5
     }
    },
    "claimed": {
@@ -403,22 +475,24 @@
    "runner_rank": 3.75
   },
   "calibrated": {
-   "n": 0,
-   "rho_oracle": null,
-   "rho_oracle_planning": null,
-   "rho_words": null,
-   "top_hit": null,
-   "bottom_hit": null,
-   "flat": 0
+   "n": 6,
+   "rho_oracle": 0.29,
+   "rho_oracle_planning": 0.59,
+   "rho_words": 0.44,
+   "top_hit": 0.35,
+   "bottom_hit": 0.38,
+   "flat": 1,
+   "runner_rank": 3.17
   },
   "peer_credit": {
-   "n": 0,
-   "rho_oracle": null,
-   "rho_oracle_planning": null,
-   "rho_words": null,
-   "top_hit": null,
-   "bottom_hit": null,
-   "flat": 0
+   "n": 6,
+   "rho_oracle": 0.37,
+   "rho_oracle_planning": 0.8,
+   "rho_words": 0.7,
+   "top_hit": 0.83,
+   "bottom_hit": 0.17,
+   "flat": 0,
+   "runner_rank": 3.83
   },
   "self": {
    "n": 6,
@@ -428,17 +502,17 @@
   "individual~peer": 0.62,
   "individual~manager": 0.26,
   "individual~forced": 0.42,
-  "individual~calibrated": null,
-  "individual~peer_credit": null,
+  "individual~calibrated": 0.64,
+  "individual~peer_credit": 0.93,
   "peer~manager": 0.52,
   "peer~forced": 0.54,
-  "peer~calibrated": null,
-  "peer~peer_credit": null,
+  "peer~calibrated": 0.59,
+  "peer~peer_credit": 0.65,
   "manager~forced": 0.66,
-  "manager~calibrated": null,
-  "manager~peer_credit": null,
-  "forced~calibrated": null,
-  "forced~peer_credit": null,
-  "calibrated~peer_credit": null
+  "manager~calibrated": 0.61,
+  "manager~peer_credit": 0.33,
+  "forced~calibrated": 0.47,
+  "forced~peer_credit": 0.42,
+  "calibrated~peer_credit": 0.73
  }
 }

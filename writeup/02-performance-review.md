@@ -88,6 +88,35 @@ Peers saw the deliveries and said so, then marked the runner down for not buildi
 stocked ... but she declined to build"). Under the curve the manager gave the runner the 1 in five of six
 games, typically for "the thinnest evidence" rather than for poor work.
 
+### 4. Peer feedback given to the manager closed most of the gap
+
+We changed the peer review in three ways and replayed it on the same 24 games.
+
+- **Peers report, the manager decides.** Each player gives the manager confidential feedback on the other
+  three; the manager weighs it with their own notes and the self-assessments.
+- **Facts and a credit split replace the 1-5.** Two sentences of first-hand observation per teammate, then
+  100% of the credit divided across all four players.
+- **Peers see more than the manager.** A wider first-hand log, and after the push, what became of the work
+  they watched: how much of what a teammate laid in front of them fell, and who restocked the shared bin.
+
+| System | Rank agreement with oracle, 18 standard games | 6 runner games |
+|---|---|---|
+| Individual count | 0.66 | 0.79 |
+| Peers' credit split alone | 0.62 | 0.80 |
+| **Manager with peer feedback** | **0.59** | **0.59** |
+| Forced ranking | 0.58 | 0.00 |
+| Manager alone | 0.40 | -0.01 |
+| Peer 1-5 rating | 0.40 | 0.40 |
+
+- The manager with peer feedback beat the manager alone in 16 of 20 non-tied games (p = 0.012) and the old
+  peer rating in 13 of 14 (p = 0.002). It is no longer distinguishable from the count.
+- The peers' credit split was as accurate on its own as after the manager processed it. The manager's
+  contribution was a wider spread of final ratings, not better ordering.
+- The runner moved only slightly: mean rank 3.2 of 4 (second in two games, last or tied last in four). Peers
+  described the deliveries accurately and still gave the runner the smallest share of credit.
+
+We did not separate the effect of the credit-split format from the effect of the extra visibility.
+
 ## Limits
 
 - **The oracle favours the count in result 2.** These games had almost no repairs or hidden work, so true
@@ -102,5 +131,7 @@ games, typically for "the thinnest evidence" rather than for poor work.
 ## Reading
 
 The simulator is informative about what reviewers can see and uninformative about how people react to being
-reviewed. Within that limit: human-style ratings were lenient, bunched and pulled toward whoever talked, a
-plain count did better wherever the work could be counted, and nothing credited the work that could not.
+reviewed. Within that limit: 1-5 ratings from managers and peers were lenient, bunched and pulled toward
+whoever talked, and a plain count did better wherever the work could be counted. Asking peers for first-hand
+facts and a forced split of credit, and routing that to the manager, recovered most of the lost accuracy.
+Nothing credited the work that left no dominoes on the table.

@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 4,
+  "why": "I never saw her build, but all three peers independently confirmed she laid the long bottom body line by about 1:30. They also confirmed she caught the pale stretch in the top run and kept checking the joints, and her advice not to join the tail at the notch saved time and risk. That resolves my earlier concern about her impact, though her contribution was somewhat more verification than construction, so I rate her just below Hana."
+ },
+ "Omar": {
+  "rating": 4,
+  "why": "He steadily built the upper tail (about 24-28 dominoes, per his peers), kept the tip soft, and all of it fell. His progress updates matched what I saw, and he took advice not to over-join the notch. He was the slowest piece to finish and his scope was narrower than Hana's or Sofia's, but he was reliable and good for team morale."
+ },
+ "Hana": {
+  "rating": 5,
+  "why": "She chose the fish, sketched it, assigned all four strokes within the first minute, and laid the top body line. She then closed the stalled joint, checked the notch, and called hands-off at the right time, and all three peers independently credited her with the largest share. This matches what I saw of her leadership."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He delivered the lower tail early and cleanly, checked the fork joins, offered to help Omar, and stayed clear of others' corners, and his reports held up. His piece was the smallest in scope, peers counted about 20-21 dominoes rather than his claimed 30, and my own visit saw mostly cheerleading, so I rate him as solid but not standout."
+ }
+}

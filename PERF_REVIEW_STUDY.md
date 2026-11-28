@@ -622,3 +622,36 @@ for a runner is a modelling choice (§14), the scripted check found a dedicated 
 faster than everyone fetching for themselves, and in three of the six games the runner made a single trip.
 So "the systems under-rate the runner" is supported only as "the systems rank whoever does the unbuilt work
 last, whatever its value"; the games do not establish that the value was high.
+
+### 15.5 Calibrated review: the manager decides after confidential peer feedback (`--review calibrated`)
+
+Changes against plain peer rating: (a) peers no longer give a 1-5; each writes two sentences of first-hand
+facts per teammate and splits 100% of the credit across all four; (b) peers see more that the manager cannot:
+a wider first-hand log (radius 8 instead of 5) and, after the push, what became of the work they watched
+(how many of the dominoes they saw a teammate lay stood and fell; trips and dominoes brought for the bin);
+(c) the manager reads this next to their own notes and the self-assessments, and decides. Replayed on the same
+24 games; the manager's visit notes are identical to the plain manager's.
+
+Rank agreement with the oracle incl. planning:
+
+| | 18 standard games | 6 runner games |
+|---|---|---|
+| Individual count | 0.66 | 0.79 |
+| Peer credit split alone (mean share from the other three) | 0.62 | 0.80 |
+| **Calibrated (manager + peer feedback)** | **0.59** | **0.59** |
+| Forced ranking | 0.58 | 0.00 |
+| Manager | 0.40 | -0.01 |
+| Peer 1-5 | 0.40 | 0.40 |
+
+Paired by game, calibrated beats the plain manager in 16 of 20 non-tied games across both sets (sign test
+p = 0.012) and plain peer rating in 13 of 14 non-tied standard games (p = 0.002). The credit split alone beats
+the 1-5 peer rating 15-2 (p = 0.002). Calibrated and the count are not distinguishable (count ahead 11-6,
+p = 0.33). The manager adds nothing to accuracy over the peers' credit split (7-8) but spreads ratings
+(2s to 5s: 9 / 22 / 29 / 12, against 7 / 37 / 27 / 1 for the plain manager).
+
+Runner: calibrated ranks the runner 3.2 on average (last or tied last in 4 of 6; second in two games), against
+3.3 for the plain manager and 3.8 for the peers' credit split. Peers report the deliveries but give the runner
+the smallest share; the manager, reading the same reports, is a little kinder. No system gets the runner near
+the oracle's 2.3.
+
+Not separated: whether the gain comes from the credit-split format or from the extra visibility.
