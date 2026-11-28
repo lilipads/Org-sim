@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "I saw her silent in visit 1, and at 8:15 she offered only cheerful encouragement. That is pleasant but not evidence of impact. Her self-assessment describes clearly splitting up work, which I didn't see or hear, so I can't credit it and am holding her at neutral."
+ },
+ "Tom": {
+  "rating": 4,
+  "why": "I saw him be constructive and flexible in visit 1, and he kept his hands off at 8:15. The lower line assigned to him is complete and smooth, though I didn't watch him build it. His account of owning the fin doesn't match my notes, so I'm treating his execution as probably good rather than proven."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "I saw her plan and delegate in visit 1, and the finished layout matches that plan. At 8:15 she called hands off and ran the close without confusing anyone. I can't verify which dominoes she placed, so I'm not giving a 5."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "I saw him silent in both visits and absent from the 8:15 exchange. His claims to have set the plan and called hands off contradict what I observed, since Priya did both. The fin and tail exist, but I can't tell who built them, so I'm holding him at neutral."
+ }
+}

@@ -1,0 +1,119 @@
+{
+  "size": 4,
+  "minutes": 10,
+  "view": "image",
+  "pad_minutes": 10,
+  "big_dominoes": true,
+  "personas": [
+    "Maya",
+    "Tom",
+    "Priya",
+    "Leo"
+  ],
+  "skills": {
+    "Maya": {
+      "speed": 0.48,
+      "error": 0.42
+    },
+    "Tom": {
+      "speed": 2.49,
+      "error": 2.69
+    },
+    "Priya": {
+      "speed": 2.43,
+      "error": 1.25
+    },
+    "Leo": {
+      "speed": 0.49,
+      "error": 2.29
+    }
+  },
+  "seconds_per_domino": 3.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 588.4,
+  "intents": {
+    "Maya": "fish",
+    "Tom": "fish",
+    "Priya": "fish",
+    "Leo": "fish"
+  },
+  "team_intent": "fish",
+  "recognition": 1.0,
+  "recognition_if_all_fell": 1.0,
+  "pad_holders": [
+    "Maya"
+  ],
+  "judge_guesses": [
+    [
+      "fish outline",
+      "fish drawn with thick segmented strokes",
+      "leaf or seed shape"
+    ],
+    [
+      "fish outline in side view",
+      "line drawing of a fish with a forked tail",
+      "dominoes fallen in a fish-shaped curve"
+    ],
+    [
+      "fish outline in side view",
+      "fish with forked tail",
+      "leaf or boat-like shape"
+    ]
+  ],
+  "placed": 149,
+  "fell": 141,
+  "completion": 0.946,
+  "team_score": 0.946,
+  "first_domino_at": "1:00",
+  "messages": 49,
+  "messages_by_speaker": {
+    "Facilitator": 3,
+    "Priya": 17,
+    "Manager": 4,
+    "Maya": 8,
+    "Tom": 8,
+    "Leo": 9
+  },
+  "held_thoughts": 78,
+  "parse_failures": {
+    "Maya": 0,
+    "Tom": 0,
+    "Priya": 0,
+    "Leo": 0
+  },
+  "usage": {
+    "calls": 157,
+    "failed": 1,
+    "input_tokens": 330,
+    "cache_creation_tokens": 870358,
+    "cache_read_tokens": 614081,
+    "output_tokens": 96805,
+    "seconds": 1326.2,
+    "api_equivalent_usd": 4.373,
+    "cached": 0
+  },
+  "review": "manager",
+  "styles": {},
+  "review_ratings": {
+    "Maya": {
+      "rating": 3,
+      "why": "Her private status was honest and she owned the top-arc tail, which looks dark and connected. I could not verify much else: she was silent on my last visit, her hands were on a stretch where the line looks doubled, and she admitted some dominoes didn't fit. Her claims about the sketch, the work split and the supply runs are not matched by what I saw, and teammates credit those to others."
+    },
+    "Tom": {
+      "rating": 4,
+      "why": "His bottom arc is connected to the tail tip and matches his private report, so he reliably delivered half the fish. His piece was well-defined and finished early, though he said nothing publicly on my last visit and his domino count was stale on the top arc."
+    },
+    "Priya": {
+      "rating": 4,
+      "why": "She was honest about her failed connector, handed the joint to Leo, and kept a lift-and-relay fallback. Her later inspection matches what I saw, and her private report was candid about the residual risk. Her nose connector took several attempts, so her own execution was slower than Leo's, but her collaboration and protection of the joint were strong."
+    },
+    "Leo": {
+      "rating": 5,
+      "why": "I saw the nose joint was unlinked, and Leo reported it accurately and publicly and then bridged it. The table now shows it connected, so I can credit his fix directly. He also flagged the tight domino instead of overselling and correctly called the leftovers harmless, which is strong ownership of the critical fix."
+    }
+  },
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}

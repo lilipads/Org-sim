@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "I saw good early pace (6 dominoes by 0:45) and a positive, hands-off close at 8:15, and the bottom curve in the picture is clean and long, which fits her account of owning it. I never confirmed she built it myself, so the rating rests on what I observed plus a plausible, consistent self-report."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He was cooperative at visit 1 and upbeat and hands-off at 8:15, and his account of the fin fits the picture, but I never saw him lay anything. I'm giving a middle rating pending private input on what he built, and the three stray dominoes near the fin are a minor loose end I can't attribute to anyone."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "I saw her set the plan at visit 1 and call a clean hands-off at 8:15 while keeping the group calm, and the finished fish is connected and orderly. I didn't see her build, and her shifting plan may explain the crowded join near x 9-14, so I'm holding at 4 rather than higher."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He was silent at both of my visits, and the fin and tail assigned to him exist, but I can't tell whether he or others built them. His claim to have set the plan in the first minute doesn't match what I saw (Priya setting it), so I'm giving a neutral rating until I can ask him and the others directly."
+ }
+}

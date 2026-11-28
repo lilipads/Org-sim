@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "Her claims to have designed the fish, assigned the strokes and made the hands-off call are plausible and fit the table's organisation, but I never saw her build or finish anything and her late contributions were only supportive. I'll hold at 3 until she tells me what she built and the others confirm the planning credit."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "The top line is complete and dark, which fits his claimed stroke, but I never saw him build and he was silent in my visits. Hana had to fix the nose joint where his stroke meets the run, and his 30% share and start-domino claims are unconfirmed, so a 3 stays provisional pending a private check-in."
+ },
+ "Hana": {
+  "rating": 4,
+  "why": "Her account of finding and bridging the nose joint fits the finished picture, and I saw her call the hands-off stop and set up the shout-and-point check, which is strong leadership and collaboration. Part of her impact rests on the picture and her own account rather than on building I watched, so I'm stopping at a 4."
+ },
+ "Jack": {
+  "rating": 4,
+  "why": "I saw him close the tail loop, which is concrete, verified execution that makes the outline read as a fish, and his account of flagging the middle-crossing offset is plausible. He mostly cheerleads late on and glossed over the three pale strays, and I never saw his final tail check, so this is a solid 4 rather than higher."
+ }
+}

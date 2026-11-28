@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 4,
+  "why": "She had the highest output I saw. Her bottom-line account (~180 dominoes) fits that, and her updates and checks of the nose area showed solid execution and good communication. I'm holding at 4 rather than 5 because her leadership was mostly self-directed and I never saw the nose kink confirmed closed."
+ },
+ "Omar": {
+  "rating": 4,
+  "why": "He was consistent and reliable: he reported what he was doing, did the join check he'd promised, and found the nose gap while asking Sofia not to duplicate her fix, which was the best ownership and collaboration I saw. His output (~22 dominoes) is smaller than his 'a fifth' estimate, and I didn't see the fix confirmed."
+ },
+ "Hana": {
+  "rating": 2,
+  "why": "I saw little laying and no direction from her, and she was silent at the final visit when guidance mattered. Sofia's account suggests she had some role in the plan, which I give partial credit for, but I couldn't verify it, and her 35% share is not supported by what I saw."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He laid a modest number of dominoes earlier (about 3, then 2 in what I saw), checked areas, and stayed out of others' work. I couldn't see his last stretch, so I haven't penalized it, and his own assessment of a small contribution looks honest."
+ }
+}

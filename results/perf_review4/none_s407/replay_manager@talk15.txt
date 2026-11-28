@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "Her fish concept was backed by Leo and carried the table's plan, and Priya and Tom's accounts match hers on the split of work and the hands-off decision. The finished fish is complete and connected, though I did not see who placed which dominoes and the crowded back section was left in place."
+ },
+ "Tom": {
+  "rating": 4,
+  "why": "His upper fork and tail-junction stretch are corroborated by Leo's account and by what I saw: the fork is complete and the fish is fully connected. He was quiet while I was there, and his claim to have flagged the doubled section is only partly supported, since I saw Leo raise it, so I weight the stated leadership modestly."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "Maya, Leo and Tom all describe her taking the slow top line, and that stretch now connects through to the tail. She worked quietly and coordinated sensibly to avoid crowding, but her leadership was limited and I saw little of her directly."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "I saw him flag the doubled back section and take on checking it, and his sketch, checks and work-splitting helped the table, but he places few dominoes himself. The doubling is still visible, so I can't credit a fix and I will not blame him for any back-section failure in the push."
+ }
+}

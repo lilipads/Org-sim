@@ -1,0 +1,1 @@
+{"model": "sonnet", "tag": "Leo/1:45", "result": "\n<invoke name=\"bash\">\n<parameter name=\"command\">true</parameter>\n</invoke>"}
