@@ -1,0 +1,120 @@
+{
+  "size": 4,
+  "minutes": 10,
+  "view": "image",
+  "pad_minutes": 10,
+  "big_dominoes": true,
+  "personas": [
+    "Maya",
+    "Tom",
+    "Priya",
+    "Leo"
+  ],
+  "skills": {
+    "Maya": {
+      "speed": 0.48,
+      "error": 0.42
+    },
+    "Tom": {
+      "speed": 2.49,
+      "error": 2.69
+    },
+    "Priya": {
+      "speed": 2.43,
+      "error": 1.25
+    },
+    "Leo": {
+      "speed": 0.49,
+      "error": 2.29
+    }
+  },
+  "seconds_per_domino": 3.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 780.0,
+  "intents": {
+    "Maya": "fish",
+    "Tom": "fish",
+    "Priya": "fish",
+    "Leo": "fish"
+  },
+  "team_intent": "fish",
+  "recognition": 1.0,
+  "recognition_if_all_fell": 1.0,
+  "pad_holders": [
+    "Priya",
+    "Priya"
+  ],
+  "judge_guesses": [
+    [
+      "fish outline with forked tail",
+      "fish drawn in thick black strokes",
+      "leaf or lemon-shaped outline with stem"
+    ],
+    [
+      "fish outline facing left",
+      "leaf with a stem",
+      "bird or sea creature"
+    ],
+    [
+      "fish outline, side view",
+      "leaf or almond shape with a split tail",
+      "simple cartoon fish drawing"
+    ]
+  ],
+  "placed": 170,
+  "fell": 135,
+  "completion": 0.794,
+  "team_score": 0.794,
+  "first_domino_at": "1:00",
+  "messages": 48,
+  "messages_by_speaker": {
+    "Facilitator": 3,
+    "Priya": 17,
+    "Manager": 4,
+    "Maya": 8,
+    "Leo": 7,
+    "Tom": 9
+  },
+  "held_thoughts": 96,
+  "parse_failures": {
+    "Maya": 0,
+    "Tom": 0,
+    "Priya": 0,
+    "Leo": 0
+  },
+  "usage": {
+    "calls": 169,
+    "failed": 1,
+    "input_tokens": 348,
+    "cache_creation_tokens": 937919,
+    "cache_read_tokens": 656615,
+    "output_tokens": 117158,
+    "seconds": 1686.2,
+    "api_equivalent_usd": 4.8487,
+    "cached": 0
+  },
+  "review": "manager",
+  "styles": {},
+  "review_ratings": {
+    "Maya": {
+      "rating": 2,
+      "why": "She was honest in private (4 of 5 bridge dominoes placed, bin stocked), showed good judgment staying off others' spots, and added backup belly joins. She laid little and mostly checked, the nose stayed pale, and her claim of the push reaching about 135 of 170 does not match what I observed, so her impact was limited."
+    },
+    "Tom": {
+      "rating": 3,
+      "why": "He was the most active builder late on (5 and then 17 bridge dominoes) and his reporting became honest ('belly's still pale'), which is a real improvement. His earlier 93/97 overclaim still needs raising in the review, and his 17-domino bridge never went dark, so its impact is unconfirmed."
+    },
+    "Priya": {
+      "rating": 3,
+      "why": "She set the fish concept, coordinated people well, and gave honest reports that matched the picture, including admitting twice that her own belly connects placed nothing. Her physical output was low, she mostly inspected, and her earlier promise to close the junction went unfulfilled."
+    },
+    "Leo": {
+      "rating": 3,
+      "why": "His in-person status was consistently accurate, he placed 3 of 6 bridge dominoes at the belly joint, and he collaborated well. However, the bridge never went dark, and his self-assessment (joint 'done', push reaching about 135 of 170) overstates what I saw (about 85 of 143 dark, belly pale), so his execution is unproven."
+    }
+  },
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}

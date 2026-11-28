@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "I verified she stood a domino back up and that she described the pale top tail accurately, which was honest and useful and corrected Omar's overstatement. But her 7:15 tail connect was never seen landing and the tail is still pale, so her claim that everything is connected and confirmed is not borne out."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "The belly and bridge are dark up to about (27, 8.9), and he stayed hands-off when asked and offered to connect the tail. However, he earlier overstated that the top tail was connected, it is still unlinked, and he laid nothing new this visit."
+ },
+ "Hana": {
+  "rating": 2,
+  "why": "She gave a useful technical tip, to connect from the bridge end into the lowest pale domino, but I saw no verified domino laid. The top tail she says she laid is still pale and disconnected, so her claimed contribution is unconfirmed and her execution is weak."
+ },
+ "Jack": {
+  "rating": 4,
+  "why": "He has the strongest verified contribution: about 19 dominoes in the bottom tail, which is connected and dark, plus a precise diagnostic tip. He lost a point because he offered to take the top tail but didn't push for it, leaving spare capacity unused while the critical gap stayed open."
+ }
+}
