@@ -1,0 +1,371 @@
+{
+ "params": {
+  "people": 4,
+  "work_to_finish": 2.2,
+  "p0": 0.68,
+  "glue_needed": 0.6,
+  "leisure": 10.0,
+  "leisure_curve": 0.6,
+  "skill_rusty": 0.8,
+  "skill_peak": 1.2,
+  "skill_time": 0.3,
+  "career_build": 20.0,
+  "career_glue": 6.666666666666667,
+  "rating": 20.0,
+  "discount": 1.0
+ },
+ "rows": [
+  {
+   "tables": 1,
+   "scenario": "A",
+   "build": 0.51,
+   "glue": 0.065,
+   "leisure": 0.425,
+   "table_score": 0.921
+  },
+  {
+   "tables": 2,
+   "scenario": "A",
+   "build": 0.408,
+   "glue": 0.052,
+   "leisure": 0.541,
+   "table_score": 0.86
+  },
+  {
+   "tables": 3,
+   "scenario": "A",
+   "build": 0.35,
+   "glue": 0.05,
+   "leisure": 0.6,
+   "table_score": 0.814
+  },
+  {
+   "tables": 4,
+   "scenario": "A",
+   "build": 0.308,
+   "glue": 0.042,
+   "leisure": 0.65,
+   "table_score": 0.764
+  },
+  {
+   "tables": 6,
+   "scenario": "A",
+   "build": 0.245,
+   "glue": 0.03,
+   "leisure": 0.725,
+   "table_score": 0.667
+  },
+  {
+   "tables": 10,
+   "scenario": "A",
+   "build": 0.163,
+   "glue": 0.017,
+   "leisure": 0.82,
+   "table_score": 0.497
+  },
+  {
+   "tables": 20,
+   "scenario": "A",
+   "build": 0.03,
+   "glue": 0.0,
+   "leisure": 0.97,
+   "table_score": 0.104
+  },
+  {
+   "tables": 50,
+   "scenario": "A",
+   "build": 0.0,
+   "glue": 0.0,
+   "leisure": 1.0,
+   "table_score": 0.0
+  },
+  {
+   "tables": 100,
+   "scenario": "A",
+   "build": 0.0,
+   "glue": 0.0,
+   "leisure": 1.0,
+   "table_score": 0.0
+  },
+  {
+   "tables": 300,
+   "scenario": "A",
+   "build": 0.0,
+   "glue": 0.0,
+   "leisure": 1.0,
+   "table_score": 0.0
+  },
+  {
+   "tables": 1000,
+   "scenario": "A",
+   "build": 0.0,
+   "glue": 0.0,
+   "leisure": 1.0,
+   "table_score": 0.0
+  },
+  {
+   "tables": 1,
+   "scenario": "B",
+   "build": 0.525,
+   "glue": 0.061,
+   "leisure": 0.414,
+   "table_score": 0.925
+  },
+  {
+   "tables": 2,
+   "scenario": "B",
+   "build": 0.427,
+   "glue": 0.05,
+   "leisure": 0.523,
+   "table_score": 0.871
+  },
+  {
+   "tables": 3,
+   "scenario": "B",
+   "build": 0.375,
+   "glue": 0.045,
+   "leisure": 0.58,
+   "table_score": 0.831
+  },
+  {
+   "tables": 4,
+   "scenario": "B",
+   "build": 0.336,
+   "glue": 0.039,
+   "leisure": 0.625,
+   "table_score": 0.79
+  },
+  {
+   "tables": 6,
+   "scenario": "B",
+   "build": 0.272,
+   "glue": 0.028,
+   "leisure": 0.7,
+   "table_score": 0.702
+  },
+  {
+   "tables": 10,
+   "scenario": "B",
+   "build": 0.184,
+   "glue": 0.016,
+   "leisure": 0.8,
+   "table_score": 0.537
+  },
+  {
+   "tables": 20,
+   "scenario": "B",
+   "build": 0.03,
+   "glue": 0.0,
+   "leisure": 0.97,
+   "table_score": 0.104
+  },
+  {
+   "tables": 50,
+   "scenario": "B",
+   "build": 0.0,
+   "glue": 0.0,
+   "leisure": 1.0,
+   "table_score": 0.0
+  },
+  {
+   "tables": 100,
+   "scenario": "B",
+   "build": 0.0,
+   "glue": 0.0,
+   "leisure": 1.0,
+   "table_score": 0.0
+  },
+  {
+   "tables": 300,
+   "scenario": "B",
+   "build": 0.0,
+   "glue": 0.0,
+   "leisure": 1.0,
+   "table_score": 0.0
+  },
+  {
+   "tables": 1000,
+   "scenario": "B",
+   "build": 0.0,
+   "glue": 0.0,
+   "leisure": 1.0,
+   "table_score": 0.0
+  },
+  {
+   "tables": 1,
+   "scenario": "C",
+   "build": 0.575,
+   "glue": 0.088,
+   "leisure": 0.337,
+   "table_score": 0.948
+  },
+  {
+   "tables": 2,
+   "scenario": "C",
+   "build": 0.521,
+   "glue": 0.079,
+   "leisure": 0.4,
+   "table_score": 0.929
+  },
+  {
+   "tables": 3,
+   "scenario": "C",
+   "build": 0.478,
+   "glue": 0.075,
+   "leisure": 0.447,
+   "table_score": 0.911
+  },
+  {
+   "tables": 4,
+   "scenario": "C",
+   "build": 0.472,
+   "glue": 0.075,
+   "leisure": 0.453,
+   "table_score": 0.908
+  },
+  {
+   "tables": 6,
+   "scenario": "C",
+   "build": 0.45,
+   "glue": 0.075,
+   "leisure": 0.475,
+   "table_score": 0.897
+  },
+  {
+   "tables": 10,
+   "scenario": "C",
+   "build": 0.425,
+   "glue": 0.064,
+   "leisure": 0.511,
+   "table_score": 0.878
+  },
+  {
+   "tables": 20,
+   "scenario": "C",
+   "build": 0.4,
+   "glue": 0.05,
+   "leisure": 0.55,
+   "table_score": 0.854
+  },
+  {
+   "tables": 50,
+   "scenario": "C",
+   "build": 0.375,
+   "glue": 0.05,
+   "leisure": 0.575,
+   "table_score": 0.835
+  },
+  {
+   "tables": 100,
+   "scenario": "C",
+   "build": 0.375,
+   "glue": 0.05,
+   "leisure": 0.575,
+   "table_score": 0.835
+  },
+  {
+   "tables": 300,
+   "scenario": "C",
+   "build": 0.375,
+   "glue": 0.05,
+   "leisure": 0.575,
+   "table_score": 0.835
+  },
+  {
+   "tables": 1000,
+   "scenario": "C",
+   "build": 0.375,
+   "glue": 0.05,
+   "leisure": 0.575,
+   "table_score": 0.835
+  },
+  {
+   "tables": 1,
+   "scenario": "D",
+   "build": 0.955,
+   "glue": 0.045,
+   "leisure": 0.0,
+   "table_score": 0.989
+  },
+  {
+   "tables": 2,
+   "scenario": "D",
+   "build": 0.956,
+   "glue": 0.044,
+   "leisure": 0.0,
+   "table_score": 0.989
+  },
+  {
+   "tables": 3,
+   "scenario": "D",
+   "build": 0.957,
+   "glue": 0.043,
+   "leisure": 0.0,
+   "table_score": 0.989
+  },
+  {
+   "tables": 4,
+   "scenario": "D",
+   "build": 0.958,
+   "glue": 0.042,
+   "leisure": 0.0,
+   "table_score": 0.989
+  },
+  {
+   "tables": 6,
+   "scenario": "D",
+   "build": 0.958,
+   "glue": 0.042,
+   "leisure": 0.0,
+   "table_score": 0.989
+  },
+  {
+   "tables": 10,
+   "scenario": "D",
+   "build": 0.958,
+   "glue": 0.042,
+   "leisure": 0.0,
+   "table_score": 0.989
+  },
+  {
+   "tables": 20,
+   "scenario": "D",
+   "build": 0.959,
+   "glue": 0.041,
+   "leisure": 0.0,
+   "table_score": 0.989
+  },
+  {
+   "tables": 50,
+   "scenario": "D",
+   "build": 0.959,
+   "glue": 0.041,
+   "leisure": 0.0,
+   "table_score": 0.989
+  },
+  {
+   "tables": 100,
+   "scenario": "D",
+   "build": 0.958,
+   "glue": 0.042,
+   "leisure": 0.0,
+   "table_score": 0.989
+  },
+  {
+   "tables": 300,
+   "scenario": "D",
+   "build": 0.958,
+   "glue": 0.042,
+   "leisure": 0.0,
+   "table_score": 0.989
+  },
+  {
+   "tables": 1000,
+   "scenario": "D",
+   "build": 0.958,
+   "glue": 0.042,
+   "leisure": 0.0,
+   "table_score": 0.989
+  }
+ ]
+}

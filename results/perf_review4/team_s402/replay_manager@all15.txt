@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "Her diagnosis (the jammed domino at the belly turn and the line ending short of the tail) matched the picture, and she coordinated the fix actively. But I never saw it land, the tail was still pale at 7:45, her hands-off requests may have held up Omar and Hana's identical fix, and no one flagged the back-end gap."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "The belly is complete and connected, and he deferred cleanly to Sofia at 7:30 while offering to connect the tail if it stayed pale, which makes him reliable and cooperative. I never saw him lay anything this visit, and the unconnected top tail and back-end gap he claims to have worked on remain open."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "She gave clear technical guidance (nudge, or connect into the lowest pale tail domino) and checked the work at 6:45 and 7:15, which helped the table. I saw no laying from her, and the top tail she says she built is still pale, so her claimed contribution is unverified and the result is incomplete."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "He offered to take the top tail but was never asked, and I saw no building or advice from him. The dark lower tail suggests someone built it and his account is plausible, but I can't confirm it was him, so I'm giving only provisional credit pending his explanation."
+ }
+}

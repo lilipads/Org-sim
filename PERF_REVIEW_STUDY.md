@@ -695,3 +695,30 @@ bunched 3s and 4s (72 of 96 ratings) and re-weights toward the self-assessments 
 Runner (6 games; `peer_view` defined in 5): mean rank 3.4 from the pieced-together comparisons, 3.7 from the
 manager who read them. Peers who are asked to compare with "your own contribution" still read contribution as
 building. Unchanged conclusion: nothing here credits the unbuilt work.
+
+## 16. Rational-player model: equity, leisure and skill as the company grows (`experiments/rational_model.py`)
+
+No AI players. Four identical people split ten minutes between building, glue work (which raises everyone's
+building rate) and leisure; we solve for the split nobody wants to deviate from, for a company of N tables.
+Calibrated from the simulator where possible (four people finish in 55% of the game; no shared supply = 68%
+productivity; resting all game = 10 points); the leisure and practice curves, the outside value of skill and the
+size of the individual component are assumptions (in `results/model/rational_model.json`). Figure:
+`writeup/img/rational_model.png`.
+
+| Pay structure | 1 table | 4 | 10 | 100 |
+|---|---|---|---|---|
+| A. Equity + leisure: build / glue / leisure % | 51 / 7 / 42 | 31 / 4 / 65 | 16 / 2 / 82 | 0 / 0 / 100 |
+| B. + skills carry to the next game (same pay) | 53 / 6 / 41 | 34 / 4 / 62 | 18 / 2 / 80 | 0 / 0 / 100 |
+| C. + skill has value outside the company | 57 / 9 / 34 | 47 / 7 / 45 | 42 / 6 / 51 | 38 / 5 / 57 |
+| D. + an individual count in the pay | 95 / 4 / 0 | 96 / 4 / 0 | 96 / 4 / 0 | 96 / 4 / 0 |
+
+Table score: A falls from 0.92 (1 table) to 0.76 (4), 0.50 (10), 0 (100). B is the same within 0.04. C stays
+at 0.83-0.95. D stays at 0.99.
+
+Readings: (1) equity alone stops buying effort somewhere between 4 and 20 tables; (2) skills that only pay
+inside the same diluted company do not help, because the second game is diluted too; (3) skill that is the
+person's own keeps people working at any size, but only as much as it serves the skill; (4) an individual count
+restores effort at any size and removes leisure, and glue stays under a third of what the table needs (4-9%
+against 15%) in every structure: no one is paid for it. Limits: the model has no quality term (in the played
+pilot, count-chasing cut the share that fell from 99% to 78%, which the model's D does not show), identical
+players, one glue activity.
