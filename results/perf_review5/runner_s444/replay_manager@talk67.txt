@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "Her supply role is plausible, since Jack assigned it and her batch-fetch account fits the bin and the 113-domino run, but I never saw her at the bin and can't confirm it. She was candid that builders did most of the laying and that she doesn't know the judged result, so I'm giving her a middle rating until I can check the details."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "The bottom arc is intact and Jack says Omar was on it, but I never saw him work and can't attribute any dominoes to him. His self-report is modest and consistent with the evidence, so a middle rating fits until he gives specifics."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "I only have her verbal agreement at 5:30 and Jack's secondhand word that she ran checks. Her claim of laying 14 dominoes overlaps with Jack's claim to have laid the top line, and her leadership claims (sequencing, tail advice) are unverified, so collaboration and leadership stay on hold at a neutral rating."
+ },
+ "Jack": {
+  "rating": 4,
+  "why": "I saw him give the 30-second warning and call hands-off, and his claim that the run was connected held up across two visits, so his leadership at the close is verified. His credits to teammates are still only his reports and I can't confirm who placed what, so I'm not rating him higher."
+ }
+}

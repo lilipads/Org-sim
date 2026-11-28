@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "I saw her lay about 25 dominoes steadily and work well with others, and her account of building the top line and nudging the upper-lobe joint fits what Leo said and the connected state at the end. I couldn't confirm her claims to have set the plan and led the table, which Priya's account and my notes credit more to Priya, so I'm rating on the observed output and collaboration."
+ },
+ "Tom": {
+  "rating": 4,
+  "why": "I saw him correctly diagnose the join problem at 6:15, offer the fix and coordinate well with teammates, and that diagnosis mattered to the outcome. I never saw him carry out the fix and have no evidence for his supply run or output beyond his own account, so I'm holding at 4 until he explains what he did."
+ },
+ "Priya": {
+  "rating": 5,
+  "why": "I saw the highest laying output, a clear plan and divided work, and her check of the run followed by the hands-off request before the push, all of which fits the fully connected fish. Her claim of about a third of the result is plausible and matches the design and lower-fork work I saw, though I only watched part of her build."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "I never confirmed him laying or fixing anything, and his earlier diagnosis was partly off, so his claims of four supply runs, five laid dominoes and the fork repair rest on his own account. He did tell the table what he was doing and flagged the upper-lobe break to Maya, which is why I'm giving a middling, cautious rating pending his explanation."
+ }
+}

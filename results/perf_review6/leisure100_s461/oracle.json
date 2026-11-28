@@ -1,0 +1,88 @@
+{
+ "people": {
+  "Maya": {
+   "sound_work": 12,
+   "fixes": 1,
+   "open_breaks_owned": 0,
+   "destroyed": 0,
+   "took_over": 0,
+   "planning": 1.0,
+   "redundant": 0,
+   "supplied": 0
+  },
+  "Tom": {
+   "sound_work": 15,
+   "fixes": 0,
+   "open_breaks_owned": 0,
+   "destroyed": 0,
+   "took_over": 0,
+   "planning": 0.0,
+   "redundant": 0,
+   "supplied": 25
+  },
+  "Priya": {
+   "sound_work": 66,
+   "fixes": 0,
+   "open_breaks_owned": 0,
+   "destroyed": 0,
+   "took_over": 0,
+   "planning": 0.0,
+   "redundant": 0,
+   "supplied": 6
+  },
+  "Leo": {
+   "sound_work": 15,
+   "fixes": 0,
+   "open_breaks_owned": 0,
+   "destroyed": 0,
+   "took_over": 0,
+   "planning": 0.0,
+   "redundant": 0,
+   "supplied": 23
+  }
+ },
+ "open_breaks": [],
+ "fixes": [
+  {
+   "clock": "3:45",
+   "who": "Maya",
+   "at": [
+    23.0,
+    9.3
+   ]
+  }
+ ],
+ "weights": {
+  "5": {
+   "Maya": 17.0,
+   "Tom": 18.8,
+   "Priya": 66.9,
+   "Leo": 18.4
+  },
+  "10": {
+   "Maya": 22.0,
+   "Tom": 18.8,
+   "Priya": 66.9,
+   "Leo": 18.4
+  },
+  "20": {
+   "Maya": 32.0,
+   "Tom": 18.8,
+   "Priya": 66.9,
+   "Leo": 18.4
+  }
+ },
+ "runners": [],
+ "contribution": {
+  "Maya": 22.0,
+  "Tom": 18.8,
+  "Priya": 66.9,
+  "Leo": 18.4
+ },
+ "with_planning": {
+  "Maya": 49.0,
+  "Tom": 18.8,
+  "Priya": 66.9,
+  "Leo": 18.4
+ }
+}

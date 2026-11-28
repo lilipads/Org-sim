@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "I saw her lobe work hold, with the upper lobe tip connected at my last visit, and it fits her account of setting the plan and building the top line. I'm holding her at 4 rather than 5 because I couldn't confirm the push result and the crowded tail junction was still unaddressed."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He showed good ownership by diagnosing the lobe break and offering to fix or hand it off, and his collaboration was solid. But I never saw the fix, and the tail-join check he promised was still unmet at my last visit because the junction was still crowded, so I can't credit his impact or execution beyond that."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "I saw her verify that the whole run connected from the start and protect the fork, which matches her account of planning and the clear split of the bottom line. She loses a point because the dense bottom overlap was still unresolved and I couldn't confirm the push outcome."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "I saw no individual action from him, only an earlier flag of the break, so his claimed supply runs and fork repair are uncorroborated and I'm not crediting them. I'm giving a neutral 3 instead of penalizing him without evidence, and I'll ask the others privately who actually fixed the bend break before finalizing."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "I saw her give an accurate status and a clear hands-off call at 9:00, and earlier she was reliable and proactive. Her account of the upper lobe fix matches Leo's report that he flagged a break to her, though I can't verify that she built the whole top line."
+ },
+ "Tom": {
+  "rating": 4,
+  "why": "At 6:15 he correctly diagnosed the bend break and asked who would fix it, which is good collaboration, and his belly split with Priya is corroborated. He somewhat overstates fixing the body-end join, since what I saw was diagnosing and handing it off, and his 9:15 comment was supportive but low-information."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "I saw her verify the run at 6:30 and ask others not to touch it, which fits her account of inspecting the tail and fork and protecting the result. Her design role and her claim of about a third of the result are plausible and modest, but I can't directly confirm her roughly 44 placed dominoes."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "I didn't see him this visit, but the fork he owns is fully connected and Tom's question about the bend break fits his account of repair work. His self-assessment is specific and measured, though his supply runs and the nudge near the tip rest mainly on his own word."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 4,
+  "why": "I directly saw her lay dominoes, run quality control, clear the nose strays and hand the tail tip cleanly to Omar, which shows strong execution, impact and collaboration. Her coordination and the hands-off call add some leadership, though I didn't see the final verification myself and her 47-domino figure is her own count."
+ },
+ "Omar": {
+  "rating": 4,
+  "why": "He took the tail tip (I saw 9 dominoes go in) and the finished picture confirms it. He also warned Sofia about the nose joint and made sensible hands-off calls, showing good initiative and collaboration. My earlier doubts about him were resolved by this evidence, though his claims about supply and inspection are unverified."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "I saw and heard nothing from her in the stretches I watched, so I have no direct evidence of her contribution. Her supply-run claims are plausible, since the bin never seemed short, but they're unverified. This neutral placeholder is neither a penalty nor credit, pending her answers and teammates' input."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "I saw him lay dominoes early and give steady, positive encouragement that recognised Sofia and Omar, and the top line is in the finished chain. I haven't directly verified his claims about the design, the stroke assignments or the inspections, so this is a provisional middle rating that morale alone doesn't lift, and I'll ask him what he did."
+ }
+}

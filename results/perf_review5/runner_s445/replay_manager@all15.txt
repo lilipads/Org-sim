@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "I saw her stand a domino back up and heard her volunteer that she'd nudged one near the lower tail tip, that the crossing was clean, and that she was going hands-off. That honest disclosure fits her account of finishing the crossing and lower tail, and the tail looked connected on both of my checks, though I didn't see her lay the stretch myself."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "I saw and heard nothing from or about him in either visit, and everything about his supply runs rests on his own account. His role is plausible and the table stayed stocked, but without corroboration I'm giving a neutral rating, not crediting unverified claims or penalizing him for being unseen."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "Her 5:15 check of the back line matched what I saw, and she backed hands-off, so she was steady and supportive. I have little direct evidence of what she built, and her claim to have called hands-off overlaps with what I saw from Maya and Leo, so I'm rating on the corroborated part only."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "I directly saw him set the tone twice (leave it alone, stay clear of the tail, call out any knock), which was good process leadership and risk management. I never saw him place dominoes, and his claim to have laid the start domino conflicts with Priya's, so I'm crediting the observed leadership and not his full self-reported build and design role."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "I watched her stand a domino back up, fix and check the lobe joint, offer Leo dominoes, and call the one-minute warning and hands-off, so her impact, execution and collaboration are well evidenced. Her leadership was modest because she accepted Leo's split rather than setting it, and I haven't seen the push, so the fall is unverified."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He gave a clear diagnosis of the bend gap and backed the hands-off call, which helped the group. I never saw him lay dominoes, and his claims of the 40-domino supply run, the front half of the bottom line, and the join fix are unverified, so I can't credit more until he explains who did what."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "I saw her lay about 12 dominoes and the lower fork, and her early report that the whole run falls from the start proved accurate, which shows reliable execution and good collaboration. I can't confirm her claims of about 44 dominoes, the sketched plan, or the bend fix, so I'm rating only what I saw."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He took the lead role early and Tom addressed him as owner of the bend repair, which suggests real leadership and responsibility. I didn't see him in the last stretch and can't confirm his supply runs or that he fixed the break, so his rating rests on earlier stretches and could change once he tells me who fixed it."
+ }
+}

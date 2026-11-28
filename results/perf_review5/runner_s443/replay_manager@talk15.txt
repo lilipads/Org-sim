@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "She was active and supportive, gave regular updates and asked others for status, which helped the table's communication. But she wrongly said the lower fork was Tom's after Priya had claimed it, and she reported the upper lobe as done when its last dominoes were still pale. That inaccuracy on the main risk area holds her back, even if she fixed it later."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He coordinated clearly and reliably and handed the lower fork to Priya without fuss, which kept the table organised. But he said he would check the tail joins and shout about gaps, and I never saw that happen: the upper lobe tip was still disconnected and the tail still crowded at 5:15, so his follow-through is unproven."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "She was clear and efficient, claimed the lower fork, split the work well and asked Tom to check the tail joins, and her fork looked connected all the way to the tip when I left. I didn't see who placed those dominoes, so I'm not crediting her with the build itself, but her coordination and the fork's state were the strongest I observed."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He joined late in my visits, but he spotted a break in the upper lobe and flagged it to Maya, which was useful. He offered to close a gap on the lower fork that I couldn't see, and I couldn't verify his supply runs or repairs, so I'm giving him a middle rating based on what I observed."
+ }
+}
