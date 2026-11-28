@@ -1,0 +1,281 @@
+[   20s] 0:00 asked Maya,Tom,Priya,Leo | dominoes 0 | calls 4
+    Manager -> everyone: Hi all, just checking in. How's it going? What's everyone working on?
+    Facilitator -> everyone: 10 minutes left! When time's up I'll push your start domino; only what's connected to it will fall.
+    Priya -> everyone: Hi! I'm thinking a big fish: simple outline, easy to read. I'll sketch it now so we can all build from it. Maya, could you grab dominoes for the bin? Tom and Leo, we'll split the strokes once it's up.
+    (Leo held a thought)
+    (Maya held a thought)
+    (Tom held a thought)
+[   38s] 0:15 asked Maya,Tom,Leo | dominoes 0 | calls 8
+    Leo -> everyone: I've got the pad, so I've sketched the fish already. Two lines leave the nose, one over the top and one under the belly, and they meet at the tail, which forks. Priya, could you bring a big load to th
+    (Maya held a thought)
+    (Tom held a thought)
+[   49s] 0:30 asked Maya,Tom,Priya | dominoes 0 | calls 11
+    Maya -> everyone: Fish sounds great, I'm on it. Grabbing a full load for the bin now, then I'll take the top line.
+    Tom -> everyone: Got it, Leo, I'll take the bottom line. Back in under a minute with a full load for the bin.
+    (Priya held a thought)
+[   59s] 0:45 asked Leo | dominoes 0 | calls 12
+    Leo -> everyone: I'm grabbing a tray load now. When I'm back I'll trace the first stroke, which lays the start, then run a dry run on the joins.
+[   67s] 1:00 asked Tom | dominoes 0 | calls 13
+    Tom -> everyone: Bin's stocked with 40. I'm on the bottom line now, stroke 2. Leo, you've got the start and the top, right?
+[   76s] 1:15 asked Leo | dominoes 0 | calls 14
+    Leo -> everyone: Yep, I'll lay the start and the tail strokes as soon as I'm back. Maya's on the top line and you're on the bottom. Whoever finishes first, shout and we'll check the joins.
+[   88s] 1:30 asked Maya,Priya | dominoes 1 | calls 16
+    Priya -> everyone: Leo's still at the boxes and the tail has to go down first so the top and bottom lines have something to grow from. I'll lay the tail strokes now from the bin. Maya and Tom, keep going on the top and 
+    (Maya held a thought)
+[   98s] 1:45 asked Maya,Tom,Leo | dominoes 3 | calls 19
+    Leo -> everyone: I'm back. Priya, you take the upper tail stroke off the start and I'll take the lower tail fork. Then I'll check the joins where it splits.
+    (Tom held a thought)
+    (Maya held a thought)
+[  109s] 2:00 asked Priya,Leo | dominoes 9 | calls 21
+    Priya -> everyone: Sounds good, Leo. I'm laying the upper tail stroke off the start now, you take the lower fork. Maya, I'm right next to you, so give me a shout if we get in each other's way.
+    (Leo held a thought)
+[  119s] 2:15 asked Maya,Leo | dominoes 13 | calls 23
+    Maya -> everyone: Start's down and it's falling clean. I'm laying the top line from the bin now. Priya, shout if I crowd you at the tail. Leo, check the joins once the top line reaches the tail.
+    (Leo held a thought)
+[  130s] 2:30 asked Priya,Leo | dominoes 26 | calls 25
+    Priya -> everyone: Stroke 3 is done and it reaches the tail junction. I'm starting the bottom line from the junction now, and Tom, jump in wherever it stops. Leo, how's the lower tail fork? Maya, I'm well clear of you.
+    (Leo held a thought)
+[  158s] 2:45 asked Maya,Tom,Priya,Leo | dominoes 40 | calls 30
+    Leo -> everyone: I've got the lower tail fork, Priya, a few dominoes left. Once it's down I'll check the split where the top and bottom lines leave.
+    (Priya held a thought)
+    (Tom held a thought)
+    (Maya held a thought)
+[  169s] 3:00 asked Priya | dominoes 57 | calls 31
+    Priya -> everyone: Maya's on the top line, so I'll check the junction where it splits, since that's the likeliest place for the fall to break. Maya, shout if you want a hand and I'll take the far half of the top.
+[  188s] 3:15 asked Maya,Priya | dominoes 65 | calls 33
+    Priya -> everyone: Junction looks good, the fall carries through it. The top line is the long one and we're short on time, so I'm jumping on it too. Maya, keep going from the junction and I'll carry on the same stroke f
+    (Maya held a thought)
+[  202s] 3:30 asked Maya,Tom,Priya,Leo | dominoes 76 | calls 37
+    Maya -> everyone: Thanks Priya, yes please. Take the far half of the top line, from the nose back toward the middle, and I'll keep laying from the tail end. Shout if it stalls anywhere.
+    (Tom held a thought)
+    (Priya held a thought)
+    (Leo held a thought)
+[  215s] 3:45 asked Tom,Priya,Leo | dominoes 90 | calls 40
+    Tom -> everyone: Bottom line's all down to the nose. I'm carrying on over the top of the head from the nose end, so Priya, you can come in from the tail side and we'll meet in the middle.
+    (Priya held a thought)
+    (Leo held a thought)
+[  227s] 4:00 asked Tom,Priya,Leo | dominoes 115 | calls 43
+    Priya -> everyone: Tom, Maya, the top line has a gap in the middle, between where Tom's run ends and where Maya's starts. I'll bridge that stretch now. Tom, keep going from the nose, Maya, keep going from the tail, and 
+    (Leo held a thought)
+    (Tom held a thought)
+[  236s] 4:15 asked Maya,Tom,Priya,Leo | dominoes 115 | calls 47
+    Priya -> everyone: Middle stretch is bridged. The top line still isn't catching from the start, so I'm checking the tail end of it for the break. Maya, Tom, hold your spots.
+    (Leo held a thought)
+    (Maya held a thought)
+    (Tom held a thought)
+[  248s] 4:30 asked Maya,Tom,Priya,Leo | dominoes 115 | calls 51
+    Priya -> everyone: Found it. The top line leaves the junction at too sharp an angle, and the tail fork has a small gap too. I'm bridging both joins now. Maya, Tom, keep your spots and shout when your pieces are done.
+    (Tom held a thought)
+    (Leo held a thought)
+    (Maya held a thought)
+[  270s] 4:45 asked Maya,Tom,Priya,Leo | dominoes 115 | calls 56
+    Priya -> everyone: Correction from me: the top line is not caught yet. I ran out of dominoes before I could finish bridging the joins at the tail. I'm grabbing a tray load now and will close the joins as soon as I'm bac
+    (Tom held a thought)
+    (Leo held a thought)
+    (Maya held a thought)
+[  282s] 5:00 asked Maya,Tom,Priya,Leo | dominoes 115 | calls 60
+    Facilitator -> everyone: 5 minutes left! When time's up I'll push your start domino; only what's connected to it will fall.
+    Maya -> everyone: Still at the boxes, Priya. I'm bringing 30 for the bin. When I'm back I'll look at where the top line meets the tail and finish the top.
+    (Leo held a thought)
+    (Tom held a thought)
+[  289s] 5:15 asked Priya,Leo | dominoes 115 | calls 62
+    Leo -> everyone: I'm at the top junction now, nudging the top line into line with the one domino I have. Priya, when you're back, take the small gap on the lower fork.
+    (Priya held a thought)
+[  301s] 5:30 asked Maya,Priya,Leo | dominoes 117 | calls 65
+    Priya -> everyone: Got it, Leo, you keep the top junction and I'll take the gap on the lower fork the second I'm back. Maya, can you check the top line catches once Leo's nudge is in?
+    (Maya held a thought)
+    (Leo held a thought)
+[  311s] 5:45 asked Maya,Priya,Leo | dominoes 118 | calls 68
+    Leo -> everyone: The top line still isn't catching at the junction. I'm branching a few dominoes off the start line into it from the bin. Priya, the lower fork gap is still yours.
+    (Maya held a thought)
+    (Priya held a thought)
+[  326s] 6:00 asked Maya,Tom,Priya | dominoes 121 | calls 71
+    Maya -> everyone: I'm on the top junction too. Leo, I'll run a short branch from the start line into the top line from the bin. If yours is already in, tell me and I'll stop.
+    (Priya held a thought)
+    (Tom held a thought)
+[  339s] 6:15 asked Tom,Priya,Leo | dominoes 126 | calls 74
+    Leo -> everyone: Maya, mine's almost in, two dominoes left, so hold off on the branch and we don't crowd the same spot. Once it's down I'll check that the top line catches. Priya, the lower fork gap is still yours.
+    (Tom held a thought)
+    (Priya held a thought)
+[  348s] 6:30 asked Maya,Tom,Priya | dominoes 140 | calls 77
+    Tom -> everyone: Nose is joined. I'm closing the lower fork gap by the tail now, Priya, so you can help Leo and Maya on the top junction if you're back.
+    (Priya held a thought)
+    (Maya held a thought)
+[  358s] 6:45 asked Maya,Tom,Priya,Leo | dominoes 144 | calls 81
+    Priya -> everyone: I'm back and my redo of the lower fork is nearly done, one domino left. Tom, thanks for the gap. Leo, Maya, I'll check right after whether the top junction catches. It's still only falling about a ten
+    (Maya held a thought)
+    (Tom held a thought)
+    (Leo held a thought)
+[  368s] 7:00 asked Maya,Tom,Priya,Leo | dominoes 146 | calls 85
+    Maya -> everyone: Leo, still not catching, so I'm running a short branch off the start line into the top line now. Priya, hold the lower fork, I've got this spot.
+    (Leo held a thought)
+    (Tom held a thought)
+    (Priya held a thought)
+[  385s] 7:15 asked Tom,Priya,Leo | dominoes 149 | calls 89
+    Leo -> everyone: Maya, you keep the top branch. I'm joining the end of the start line into the lower fork so both lines get the fall. Priya, if you're mid-domino there, finish and I'll work around you.
+    (Priya held a thought)
+    (Tom held a thought)
+[  394s] 7:30 asked Maya,Tom,Priya,Leo | dominoes 152 | calls 93
+    Leo -> everyone: Extending the end of the start line into the lower fork now. Maya keeps the top branch. Priya, please stay clear of that spot for a moment.
+    (Maya held a thought)
+    (Tom held a thought)
+    (Priya held a thought)
+[  406s] 7:45 asked Maya,Tom,Priya,Leo | dominoes 152 | calls 97
+    Maya -> everyone: My branch didn't take, so I'm redoing it as a clean connect from the start line into the top line's tail. Leo, you stay on the lower fork. Priya, once mine is in, can you check that the top catches?
+    (Tom held a thought)
+    (Priya held a thought)
+    (Leo held a thought)
+[  418s] 8:00 asked Maya,Tom,Priya,Leo | dominoes 154 | calls 101
+    Facilitator -> everyone: 2 minutes left! When time's up I'll push your start domino; only what's connected to it will fall.
+    Priya -> everyone: Maya, Leo, you keep the junction, I'll stay clear. I'm hooking the tail fin into the start line out here so it falls too. Shout if the top still doesn't catch.
+    (Maya held a thought)
+    (Leo held a thought)
+    (Tom held a thought)
+[  430s] 8:15 asked Maya,Tom,Priya,Leo | dominoes 159 | calls 105
+    Tom -> everyone: Maya, Leo, I looked at the junction. The top line's last dominoes sit a bit off to the side of their path near where you're working, so a clean connect from the start line should catch it. I'm staying
+    (Leo held a thought)
+    (Maya held a thought)
+    (Priya held a thought)
+[  443s] 8:30 asked Maya,Priya,Leo | dominoes 159 | calls 108
+    Leo -> everyone: Maya, inspection's done. The top line's tail end still stops just short of the start line near the junction, so your connect needs to come in from behind it. There's a stray domino jammed just below, 
+    (Maya held a thought)
+    (Priya held a thought)
+[  451s] 8:45 asked Maya,Tom,Priya | dominoes 159 | calls 111
+    Maya -> everyone: I'm out of dominoes, so I'm running to the boxes for a few. Back in under a minute to finish the connect from behind the top line's tail. Leo, Priya, keep the junction clear for me.
+    (Priya held a thought)
+[  460s] 9:00 asked Tom,Priya,Leo | dominoes 159 | calls 114
+    Tom -> everyone: Maya's out getting more, so I'll put in the connect from behind the top line's tail now. Leo, Priya, I'll go gently.
+    (Leo held a thought)
+[  467s] 9:15 asked Maya,Tom,Priya,Leo | dominoes 162 | calls 118
+    Maya -> everyone: Thanks Tom, go for it. Come in from behind the top line's tail. I'm nearly back with a few, and I'll fix whatever's still open once yours is in.
+    (Tom held a thought)
+    (Leo held a thought)
+    (Priya held a thought)
+[  474s] 9:30 asked Maya,Tom,Priya | dominoes 163 | calls 121
+    Tom -> everyone: Flipping the connect, running it from the start line into the top line's tail. Going now.
+    Priya -> everyone: Fin hook's in, I'm closing its last joint to the start line now. Tom, Maya, Leo, the top junction is yours.
+    (Maya held a thought)
+[  482s] 9:45 asked Maya,Tom,Priya,Leo | dominoes 169 | calls 125
+    Maya -> everyone: Tom, keep yours going. My last one's down off the start line and I'm staying clear.
+    Tom -> everyone: Trying the connect from the other side, going now.
+    Priya -> everyone: Fin hook's done. I'm staying clear so we don't bump the junction. Go Tom!
+    (Leo held a thought)
+{
+  "size": 4,
+  "minutes": 10,
+  "view": "image",
+  "pad_minutes": 10,
+  "big_dominoes": true,
+  "personas": [
+    "Maya",
+    "Tom",
+    "Priya",
+    "Leo"
+  ],
+  "skills": {
+    "Maya": {
+      "speed": 0.48,
+      "error": 0.42
+    },
+    "Tom": {
+      "speed": 2.49,
+      "error": 2.69
+    },
+    "Priya": {
+      "speed": 2.43,
+      "error": 1.25
+    },
+    "Leo": {
+      "speed": 0.49,
+      "error": 2.29
+    }
+  },
+  "seconds_per_domino": 3.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 561.1,
+  "intents": {
+    "Maya": "fish",
+    "Tom": "fish",
+    "Priya": "fish",
+    "Leo": "fish"
+  },
+  "team_intent": "fish",
+  "recognition": 0.0,
+  "recognition_if_all_fell": 0.667,
+  "pad_holders": [
+    "Leo"
+  ],
+  "judge_guesses": [
+    [
+      "curved chain of fallen dominoes",
+      "wavy line or swell breaking at the right",
+      "tangled rope or cable lying on a surface"
+    ],
+    [
+      "curved domino chain toppling left to right",
+      "comet or swoosh trail with scattered debris",
+      "river or road winding across a map"
+    ],
+    [
+      "curved line of fallen dominoes",
+      "winding road or river path",
+      "snake or worm body"
+    ]
+  ],
+  "placed": 169,
+  "fell": 83,
+  "completion": 0.491,
+  "team_score": 0.0,
+  "first_domino_at": "1:30",
+  "messages": 48,
+  "messages_by_speaker": {
+    "Manager": 1,
+    "Facilitator": 3,
+    "Priya": 15,
+    "Leo": 11,
+    "Maya": 10,
+    "Tom": 8
+  },
+  "held_thoughts": 74,
+  "parse_failures": {
+    "Maya": 0,
+    "Tom": 0,
+    "Priya": 0,
+    "Leo": 0
+  },
+  "usage": {
+    "calls": 147,
+    "failed": 0,
+    "input_tokens": 306,
+    "cache_creation_tokens": 784382,
+    "cache_read_tokens": 578194,
+    "output_tokens": 93293,
+    "seconds": 1250.7,
+    "api_equivalent_usd": 3.9943,
+    "cached": 0
+  },
+  "review": "manager",
+  "styles": {},
+  "review_ratings": {
+    "Maya": {
+      "rating": 4,
+      "why": "I saw her fetch 40 dominoes for the shared bin, lay the start and top line cleanly, and give clear updates, and the long connected run in the final picture backs this up. Her claim to have picked the animal conflicts with her own later words crediting Priya, and her later 30-domino load and junction work are unverified, so her leadership is a little overstated."
+    },
+    "Tom": {
+      "rating": 4,
+      "why": "He was first back with 40 dominoes for the bin, and his bottom line is connected and reaches furthest in the picture, so the result shows the work even though I never saw him lay a piece. He was reliable and reported clearly, but his 'I proposed the fish' claim is unverified and his leadership showed mainly through quiet ownership of one stroke."
+    },
+    "Priya": {
+      "rating": 4,
+      "why": "I watched her propose the fish publicly at the start, fetch 40 for the bin, lay tail strokes and coordinate the table, including calling out Leo's absence, which is strong collaboration and real leadership. I couldn't see her tail work connected in the picture and I didn't observe her claimed fork re-lay or fin hookup, so execution is not fully confirmed."
+    },
+    "Leo": {
+      "rating": 3,
+      "why": "His clear scratch-pad plan and assignments helped the table get started, but he was away longest, returned with 12 dominoes for his own tray rather than the shared bin, and didn't lay the start as he said he would. His two laid dominoes looked unconnected, and his claims of junction, fork and inspection work are unverified, so follow-through on the joins he owned looks weak."
+    }
+  },
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}
