@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "I saw her top-curve work and her hands-off call at 5:30, and the top curve is dark and connected, which fits her account of the plan and split of work. Her leadership claims are only partly verified, and the two loose pale dominoes at the join remain an open risk the team didn't resolve."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "The bottom curve is dark and connected and the others' work accounts for the rest, so it's plausible he built it, but I never saw him place anything and can't verify his claim. What I did see was him echoing status and suggesting the loose dominoes be left, which added little to the build and may have left risk at the join."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "I saw her finish the lower tail lobe, which is solid, visible work, and her coordination with the others on the tail is plausible. She offered to check the join, but the pale dominoes were still loose at 10:00, so I can't credit her with closing the gap."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "Maya and Tom thanked him for the lobe fix, which matches his report, so the upper lobe and its connection look like real, valuable work on the fiddliest part of the build. He overstates a little by saying he closed the connection, since two pale dominoes at the join were left loose and he wasn't seen resolving them."
+ }
+}

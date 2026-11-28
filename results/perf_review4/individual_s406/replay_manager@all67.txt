@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "I saw her lay 11 dominoes, her report of three unconnected strays matched the picture, and she made a sensible call to leave them and led the hands-off wrap-up. Her 'nearly everything' wording was vague, and the push result is still pending, but her impact, execution and leadership all hold up."
+ },
+ "Omar": {
+  "rating": 4,
+  "why": "I saw him lay 4 and 7 dominoes on the bottom line, and he communicated well, backed the team and called the countdown. His build output comes mostly from earlier visits and his leadership claim is a bit generous, since the timing calls were useful but not directing."
+ },
+ "Hana": {
+  "rating": 4,
+  "why": "I saw her lay 10 dominoes, and her claim that the bottom line reaches the tail matches the picture, with solid collaboration through the handoff and the hands-off call. Her claim to have set the divisions of work overstates her role, and I can't tie the pale stray cluster to her."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "In ten visits I never saw him lay or fix anything, and his own account says he placed no dominoes and did inspections, which I can't confirm. This rating reflects thin evidence rather than proof he did nothing; his collaboration and support were fine, and I'll confirm what he did privately before finalizing."
+ }
+}

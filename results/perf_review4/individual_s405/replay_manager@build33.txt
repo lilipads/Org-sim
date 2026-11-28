@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "Her earlier catch of the pale tail section was useful, and her handoff point matches Priya's account of where the belly stopped. This last visit was passive, with no hands-on work or verification, and her claim that the whole fish was dark from the start overlooks the pale pieces I saw. I couldn't verify the '40 dominoes, a third of the fish' figure."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He is candid that his part was modest, and stepping back to avoid doubled work and keeping hands off at the end were sensible. But I couldn't point to anything concrete he built or checked, and as the inspector who said he'd shout if he saw pale, he didn't flag the two pale dominoes at the join. I'd like him to say in the review what he checked, and I'll revisit if the fall shows the join mattered."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "I saw her finish the lower tail dark all the way out, then communicate it and stay hands-off, and her account of the Maya handoff matches what I saw. Her upper-tail gap was closed by Leo, so the credit is for the lower tail, and her 'looks good' at 8:45 was a claim rather than a check."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "He owned the bridge fix, kept the table clear of his work, and called a disciplined hands-off, which carried the design and the final state. His 'all dark from the start' was slightly overstated, since two pale stray pieces from his old bridge were left at the join, so his execution was a bit loose. I can't verify his 40 percent share, because I didn't see who placed which domino."
+ }
+}

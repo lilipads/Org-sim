@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She was a strong early collaborator, but I saw little output from her and never saw the whole-tail check she offered. She only cheered late on and showed little leadership, so I can't credit the impact she claims without the judges' result."
+ },
+ "Omar": {
+  "rating": 4,
+  "why": "He had the most observed laying (17), carried the critical path and closed the tail gap earlier, so he is the strongest on impact and execution. He ran the countdown without verifying the tip or fork, and I never saw the result, so this rating is provisional and rests on earlier work."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "She coordinated the group and set the hands-off line, which helped collaboration. I never saw the fork check she promised, and she says she left a tight domino near the fork unchecked, so the cost of that gap depends on the fall result."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He had strong observed output (15 laid) early on, which is solid execution on his own piece. Lately he only echoed the group, offered no checking or help, and showed little leadership, and the fall result is unconfirmed."
+ }
+}

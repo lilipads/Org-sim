@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 4,
+  "why": "I credit her with the early plan leadership and delegation I saw, and with keeping the table focused through the final countdown. I never saw the tail check she describes, so her verification claims count only as stated intent until I confirm them with her."
+ },
+ "Omar": {
+  "rating": 4,
+  "why": "I directly observed his accurate reporting, clean corner work and positive tone, and the fish was fully connected when I left, so his execution and reliability are the best verified on the team. I didn't see the push result, and he gave no new contribution in the final phase, so I'm holding at 4 rather than 5."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "Her friendly, accurate manner is clear, but I have no direct evidence of what she built, and she never answered my question about her own work. Her claim to have set the plan also conflicts with my notes, which credit Sofia, and Jack's credit for her tail work is secondhand, so this rating is provisional until I ask her directly."
+ },
+ "Jack": {
+  "rating": 4,
+  "why": "I verified his earlier ownership of his piece, and he was steady, generous and team-oriented throughout, including in the final phase. His praise of Omar and Hana is unverified, and I can't confirm which dominoes he placed or the push outcome, so I'm not going higher."
+ }
+}

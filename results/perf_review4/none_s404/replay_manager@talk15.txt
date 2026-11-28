@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She gave the team a clear, buildable plan and assigned strokes in the first minute, which is real leadership and collaboration value. But I never saw her check joints as she said she would, and she called 'all good, hands off' while a pale gap was still near START, and her self-report of confirming the whole fall is not supported by what I saw."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He committed to stroke 1 from the start and I heard him say so, but I never saw his work and he was silent on my second visit, so I can't credit or fault him on the evidence. The gap sits near START by his stroke, though I can't tie it to him, and his claim of a 30% share is unverified; I'll ask him directly."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "Her 7:00 call for the team to point out pale stretches was good process, and her account of diagnosing the nose joint is plausible. However, I saw none of that work, she said nothing on my first visit, and she went hands-off without catching the pale dominoes, so her claimed output is still unverified."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "He was upbeat and said early that he was starting the tail, but twice told the table the fish was 'solid from nose to tail' when a pale gap remained, which was inaccurate. His hands-off calls may have discouraged a fix, and I can't confirm he built the tail, so unchecked claims outweigh the positive energy."
+ }
+}

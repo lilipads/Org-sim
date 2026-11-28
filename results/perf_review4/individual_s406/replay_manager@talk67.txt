@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 4,
+  "why": "I saw her set direction early with a clear plan and roles, report the strays, and propose hands-off, and her account of building the top line matches the picture. Slight deduction because the three or four strays and the doubled joint were left unfixed, and I never confirmed she judged them a risk."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "I directly observed useful timekeeping and a clear hands-off call at 9:15 and 9:30, which helped protect the picture. His claim of building the belly line is plausible but unconfirmed by what I saw, and his self-assessment overstates it as a central part of the outline."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "Her account of running the bottom line through the crossing to the tail tip is consistent with the picture, and she called hands-off at 9:30, which points to solid execution. I never heard her report her crossing inspection and could not confirm who placed which dominoes, so I'm keeping this moderate."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He candidly said he placed no dominoes and contributed through repeated inspections of the crossing and doubled stretch, plus encouragement and support for hands-off. That is a smaller, lower-risk contribution, and the doubled joint stayed doubled with no visible fix, so I'm rating him at the middle."
+ }
+}

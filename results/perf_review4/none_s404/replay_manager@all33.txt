@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 4,
+  "why": "She kept the table disciplined and the hands-off call matched the dark, connected picture I saw. Jack's account backs up that she assigned the strokes, but I never saw her lay anything and she hasn't said what she changed at the middle, so her design and inspection claims are unverified and her handling of the middle offset Jack flagged is still open."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "I saw him silent and not touching dominoes, so I can't confirm any of his work. His account of the start domino and top line fits the picture and what Hana and Sofia describe, but it's unverified and his 30% self-estimate is generous, so I'm giving him a solid middle rating until the push result and further detail."
+ },
+ "Hana": {
+  "rating": 4,
+  "why": "Her earlier status report was accurate and her hands-off call and 'shout at any pale stretch' rule showed good risk judgment. The nose is now dark, which fits her account of the offset and jammed domino fix, though I didn't see it myself and I'm crediting her partly on her own detailed explanation."
+ },
+ "Jack": {
+  "rating": 4,
+  "why": "The tail loop is dark and connected, which fits his account, and his regular updates kept the team calm and positive. He also flagged the middle offset, though his 'solid nose to tail' glossed over the 3 strays and I never saw his tail check."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 4,
+  "why": "I saw her set a clear plan and split the work in the first minutes, and she kept the table coordinated, which fits the complete, connected fish. Her account that she left the stray dominoes alone because they sat against the live line is plausible, but I never saw her tail work and the stray cluster was never fixed, so I stop short of a 5."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "His belly-line handoff to Hana matches her account, so he probably contributed real building, but I saw none of it myself. He told me he would nudge a stray before the crossing and it is still there, and his leadership claims are larger than what I saw."
+ },
+ "Hana": {
+  "rating": 4,
+  "why": "I saw steady belly-to-crossing output from her, and the outline is complete all the way round, including both tail tips. I give her less credit for the leadership she claims, since the plan and role split came from Sofia, and the doubled belly run in her area was never cleaned up."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He was upfront that he placed no dominoes, and he was supportive and clear, which helped team morale. Impact was limited: he inspected the doubled joint several times, yet it was never fixed, and I saw no clear result from his checks."
+ }
+}

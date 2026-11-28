@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "I saw good coordination and communication from her, including confirming both lobes dark, thanking Leo and setting the hands-off rule, and her earlier top-curve work was solid. I haven't seen her build recently, so I'm not going higher than 4."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "I saw no laying from him in seven visits, so I can't confirm his claim of building the bottom curve, and his impact is low on what I observed. His visit 6 check was accurate and partly offsets his earlier wrong 'looks fine', and his collaboration was fine."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "She was silent for four visits, I have no evidence she checked the join, and she missed the lobe gap earlier, so I have little to rate her on. I'm not penalizing her for what I couldn't see, and I'll adjust after asking what she checked and who laid the upper lobe."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "I saw him fix the disconnected lobe at 4:15 myself, and both Maya and Tom thanked him, which shows strong execution, ownership and communication. I still need to ask him who built the lobe originally and why it was disconnected, so I'm holding at 4 for now."
+ }
+}

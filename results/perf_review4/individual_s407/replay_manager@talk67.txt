@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "I saw her verify the top lobe and the join near the start with nothing broken, and the lobe is solid in the final picture. Her claims about proposing the fish and the work split are unconfirmed, so I'm not crediting them, and I stopped at 4 because I never saw what she personally built."
+ },
+ "Tom": {
+  "rating": 4,
+  "why": "I saw him keep people on the critical path, check the whole run from the start and offer a last look at the tail, which shows real collaboration and leadership. The bottom line credit comes mostly from earlier visits, and his claim to have set the stroke assignments overlaps with others' claims, so I'm holding at 4 until the team confirms."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "I saw her nose line and countdown earlier, and she checked the nose joint and confirmed the run carries, which fits her account of the top line and the handoff. I can't verify her claims about the sketch, the assignments or the final stretch, so I'm not rating above 4 on that basis."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He reported the lower lobe down and connected from the join to the tip, and the picture matches, which is good, careful reporting at the join. That is second-hand, though, and I haven't asked him what he built or whether anything blocked him, so I'm rating conservatively until that private chat and the push result."
+ }
+}

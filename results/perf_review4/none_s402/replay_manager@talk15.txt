@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She was silent during both of my visits, so I have no direct evidence. Her claims about the bottom line and flagging the stalled top run are partly backed by Hana's and Omar's accounts, but they're still unverified, so I'm giving a neutral 3 until I've checked with her and the others."
+ },
+ "Omar": {
+  "rating": 4,
+  "why": "His upper tail was finished and the notch closed, so the outline came together as a clean fish shape, and his updates were steady and appropriately hands-off. His earlier 'halfway' claim was optimistic and I saw little leadership beyond updates, which keeps this at 4 rather than higher."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "I saw almost nothing of her work, but Jack, Omar and Sofia all describe her sketch, stroke split and no-join advice, so her planning role looks real. Because that evidence is secondhand and her own messages were minimal, I'm giving a cautious 3 and will confirm her contribution with her directly."
+ },
+ "Jack": {
+  "rating": 4,
+  "why": "I saw his lower tail and fork closed and connected, and his updates were positive and team-focused, with hands-off called at the right time. The credit he gave Omar and Hana is his own claim, and the push result isn't confirmed, so I'm holding at 4."
+ }
+}

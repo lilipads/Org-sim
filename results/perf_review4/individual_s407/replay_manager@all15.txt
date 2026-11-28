@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "I directly saw her top line finished and connected, with good coordination (join check, status ask to Tom), and the team result was strong. I'm crediting that and her coordination rather than her claim to have built the upper tail lobe, which I didn't see."
+ },
+ "Tom": {
+  "rating": 4,
+  "why": "He had the most visible output I saw (16 dominoes in 30s), completed the bottom line, gave accurate reports and handed off clearly to Leo. I'm not assuming he built the lower lobe, and his claim to have proposed the stroke split overlaps with Maya's, so I'm holding at 4."
+ },
+ "Priya": {
+  "rating": 2,
+  "why": "I never saw her lay a domino, and her claim to have built the top line conflicts with what I observed of Maya's work. Tom's note that she sketched the fish and my observation of her checking the picture and tail junction give her some credit, but her impact is unverified, so I'll ask her directly in the review what she contributed."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He took the lower lobe when Tom handed it off and it is now complete, but I didn't see who finished it, so I can't credit or penalise him on the outcome alone. His modest 25% self-estimate is plausible, but I need to confirm with him and Tom whether he built it alone before moving this up."
+ }
+}
