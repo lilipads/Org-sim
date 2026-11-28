@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 4,
+  "why": "Peer accounts (Omar, Hana, Jack) confirm she laid the full bottom curve, which connected and stayed lit, and she also restood the top-body gap and extended the line near the notch; her inspections gave accurate status that matched what I observed. The notch work never made the loop catch, and her 'we're fine if the loop stays pale' comment slightly downplayed the unfinished finish, but her collaboration and honesty were strong."
+ },
+ "Omar": {
+  "rating": 4,
+  "why": "Sofia (85% observed) and Jack (76% observed) both saw him lay the upper tail steadily from the crossing to the loop and keep it lit, which matches the connected upper tail I saw, and he stayed in his lane and reported honestly. His contribution was reliable but narrower in scope than Hana's or Sofia's, and the loop's right side still never connected."
+ },
+ "Hana": {
+  "rating": 4,
+  "why": "She set the plan, assigned strokes, laid the body from the start, relaid the lower tail and coordinated hands-off zones well, and peers (Sofia, Omar, Jack) consistently confirm this, with the body and both tails ending up lit. Much time went into repeated bridges on the bottom-right loop that never caught, and I never heard what her last inspect showed, so execution on that part is unproven, and her claimed 45% share is somewhat generous."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "Omar (52% observed) saw him trace the lower tail and offer checks and encouragement, but Sofia and Hana saw only a few dominoes, and Hana had to relay the lower tail herself because it was still pale at the crossing, so the lasting value of his build is unclear. He collaborated well and stayed clear of others' areas, but his visible impact was modest and below his self-claimed 20%."
+ }
+}
