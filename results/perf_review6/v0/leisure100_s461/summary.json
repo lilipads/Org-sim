@@ -1,0 +1,101 @@
+{
+  "size": 4,
+  "minutes": 10,
+  "view": "image",
+  "pad_minutes": 10,
+  "big_dominoes": true,
+  "personas": [
+    "Maya",
+    "Tom",
+    "Priya",
+    "Leo"
+  ],
+  "skills": {
+    "Maya": {
+      "speed": 0.48,
+      "error": 0.42
+    },
+    "Tom": {
+      "speed": 2.49,
+      "error": 2.69
+    },
+    "Priya": {
+      "speed": 2.43,
+      "error": 1.25
+    },
+    "Leo": {
+      "speed": 0.49,
+      "error": 2.29
+    }
+  },
+  "seconds_per_domino": 3.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 723.9,
+  "intents": {
+    "Maya": "fish",
+    "Tom": "fish",
+    "Priya": "fish",
+    "Leo": "fish"
+  },
+  "team_intent": "fish",
+  "recognition": 0.0,
+  "recognition_if_all_fell": 0.333,
+  "pad_holders": [
+    "Leo"
+  ],
+  "judge_guesses": [
+    [
+      "speech bubble with a tail",
+      "hand-drawn lasso or loop of rope",
+      "rough outline of a bag or pouch"
+    ],
+    [
+      "speech bubble with a tail",
+      "balloon tied to a string",
+      "lasso or rope loop"
+    ],
+    [
+      "speech bubble with a tail",
+      "hand-drawn bag or pouch",
+      "lasso loop with a tail"
+    ]
+  ],
+  "placed": 114,
+  "fell": 112,
+  "completion": 0.982,
+  "team_score": 0.0,
+  "first_domino_at": "1:15",
+  "messages": 50,
+  "messages_by_speaker": {
+    "Facilitator": 3,
+    "Priya": 18,
+    "Maya": 11,
+    "Leo": 3,
+    "Tom": 15
+  },
+  "held_thoughts": 34,
+  "parse_failures": {
+    "Maya": 0,
+    "Tom": 0,
+    "Priya": 0,
+    "Leo": 0
+  },
+  "usage": {
+    "calls": 122,
+    "failed": 2,
+    "input_tokens": 252,
+    "cache_creation_tokens": 583365,
+    "cache_read_tokens": 480672,
+    "output_tokens": 60279,
+    "seconds": 1188.2,
+    "api_equivalent_usd": 2.8544,
+    "cached": 0
+  },
+  "review": "team",
+  "styles": {},
+  "review_ratings": null,
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}

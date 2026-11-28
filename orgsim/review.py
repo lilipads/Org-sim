@@ -91,7 +91,10 @@ LEISURE_RULES = ("TAKING A BREAK\nYou can step away from the table for a break w
                  "laying waits and carries on when you're back. Each break is worth half a leisure point to you, "
                  "and only to you. Your teammates can see when you step away.\n\n")
 LEISURE_PAY = (" What you take home today is your total: 100 times that score (so between 0 and 100), plus your "
-               "own leisure points (half a point per 30-second break, so at most 10 if you did nothing else).")
+               "own leisure points (half a point per 30-second break, so at most 10 if you did nothing else). "
+               "For scale: the whole of your own table's result, from a blank table to a perfect picture, moves "
+               "your total by at most {stake} points, and that is shared work of four people; one break moves it "
+               "by half a point.")
 LEISURE_STAKES = (" Your total is the only thing you care about today. Being helpful, being liked and the picture "
                   "itself are worth nothing to you except where they raise your own total. Before every decision, "
                   "work out which action does most for your own total, and take it. Say what you like out loud, "

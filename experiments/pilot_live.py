@@ -287,7 +287,7 @@ def main():
         if args.review == "team" and args.company_tables > 1:
             evaluation, line = reviewmod.company_text(args.company_tables)
         if args.leisure:
-            evaluation = evaluation.replace(reviewmod.CAREER, "") + reviewmod.LEISURE_PAY + reviewmod.LEISURE_STAKES
+            evaluation = evaluation.replace(reviewmod.CAREER, "") + reviewmod.LEISURE_PAY.format(stake=f"{100 / max(1, args.company_tables):g}") + reviewmod.LEISURE_STAKES
             line = line.replace(" (it decides your promotion and bonus)", "") + reviewmod.LEISURE_LINE
         elif args.stakes and args.review not in (None, "none"):
             evaluation += reviewmod.STAKES
