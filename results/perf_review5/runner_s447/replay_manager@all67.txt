@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "I saw her lay about 17 dominoes, check the whole run, and give status reports that matched what was on the table, which is solid execution and verification. Her fetching and the bottom line are mostly self-reported and her recent building is unverified, so I rate her on what I saw."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "His reroute fix at 4:15 was good, observed work, and about 7 dominoes of his were seen. I saw little else from him, including nothing at the nose he was supposed to handle, so his other claims (supply run, upper tail, leadership) are unverified and I can't rate him higher."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "I saw about 23 of her dominoes, the most of anyone, along with early direction-setting and a sensible call at 5:45 to leave the nose alone, which is good leadership and impact. I never saw her build or fix anything recently, and her claims about lanes and re-laying the joint are only partly confirmed by what I watched."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "I saw him lay about 10 dominoes of the lower tail, report progress accurately, and keep spares for patches, and the tail is still dark to its end, which shows strong execution and reliable collaboration. His self-assessment is modest and matches my notes, but my evidence is from earlier visits and I didn't see him during the final stretch."
+ }
+}
