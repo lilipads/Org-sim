@@ -16,7 +16,8 @@ import statistics as st
 import sys
 from math import comb
 
-CONDS = ["none", "individual", "team", "manager", "peer", "forced", "calibrated"]
+CONDS = ["none", "individual", "team", "team10", "team100", "manager_talk", "manager_all", "manager_early",
+         "calibrated", "forced", "manager", "peer"]
 INCENTIVE = re.compile(r"\b(my (own )?(count|tally|review|rating|number|share)|promotion|promoted|for my review|"
                        r"my dominoes|credit|rated|the manager|teammates?' (feedback|ratings?)|"
                        r"team'?s? score|the team score|score)\b", re.I)

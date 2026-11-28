@@ -81,6 +81,13 @@ def main():
                          "watched; narrow = within 5 units and no outcome")
     ap.add_argument("--peer-nominate", action="store_true",
                     help="calibrated review: also ask each person which teammate should review them")
+    ap.add_argument("--manager-window", choices=["random", "early"], default="random",
+                    help="early: the manager is at the table for the first 2:30 only")
+    ap.add_argument("--explain-review", action="store_true",
+                    help="players are told the review's details: when the manager is there and what the manager "
+                         "can see, how peers are consulted")
+    ap.add_argument("--company-tables", type=int, default=1,
+                    help="team outcome is the average over this many tables (the others are elsewhere)")
     ap.add_argument("--stakes", action="store_true",
                     help="the review is each player's only goal (same wording in every review condition)")
     ap.add_argument("--reviews-only", action="store_true",
@@ -188,6 +195,8 @@ def main():
         low = args.manager_visibility == "low"
         cfg.manager_schedule = reviewmod.manager_schedule(args.seed, cfg.duration, cfg.beat,
                                                           share=(args.manager_share or (0.2 if low else 1 / 3)))
+        if args.manager_window == "early":
+            cfg.manager_schedule = [[0.0, 150.0]]
         manager = reviewmod.Manager(names, cfg.manager_schedule, calls, args.model, f"seed{args.seed}",
                                     forced=(args.review == "forced"), low_visibility=low, sees=args.manager_sees)
     agents = []
@@ -264,6 +273,13 @@ def main():
         if fetch_policy.get(n):
             persona += " " + reviewmod.FETCH_POLICIES[fetch_policy[n]]
         evaluation = reviewmod.EVALUATIONS[args.review] if args.review else args.evaluation
+        line = reviewmod.REMINDERS.get(args.review, "")
+        if args.explain_review and args.review in reviewmod.HAS_MANAGER:
+            evaluation, line = reviewmod.manager_text(
+                args.manager_sees, args.manager_window, args.manager_share or 1 / 3,
+                peers=(args.review == "calibrated"), forced=(args.review == "forced"))
+        if args.review == "team" and args.company_tables > 1:
+            evaluation, line = reviewmod.company_text(args.company_tables)
         if args.stakes and args.review not in (None, "none"):
             evaluation += reviewmod.STAKES
         if args.review in reviewmod.HAS_MANAGER:
@@ -272,7 +288,7 @@ def main():
         agents.append(LiveLLMAgent(n, "table", persona, rules, evaluation, calls, **extra))
         agents[-1].extra_format = fmt
         if args.review:
-            agents[-1].eval_line = reviewmod.REMINDERS[args.review]
+            agents[-1].eval_line = line
             if args.stakes and args.review != "none":
                 agents[-1].eval_line += reviewmod.STAKES_LINE
         agents[-1].cache_salt = f"seed{args.seed}"
