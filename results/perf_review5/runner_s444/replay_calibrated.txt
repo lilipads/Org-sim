@@ -1,18 +1,18 @@
 {
  "Sofia": {
   "rating": 3,
-  "why": "Sofia's supply work is confirmed by all three peers: three trips, 120 dominoes, and regular bin updates, so builders never stalled. However, the bin ended up well beyond what was needed, she built nothing, and her leadership was limited to echoing the hands-off call. The role was reliable but narrower in impact than the building roles."
+  "why": "Omar, Hana and Jack all independently saw her make three 40-domino runs and report bin levels, so the supply role is well corroborated and the builders never ran short. But she laid almost nothing, the supply was arguably more than needed, and her contribution isn't visible in the fallen picture, so she lands at a fair, middle 3."
  },
  "Omar": {
   "rating": 4,
-  "why": "Omar took the bottom line, roughly half the outline, and worked steadily from the plan. Jack watched him lay it and no peer reported fixes, and the whole line stood and fell. I never saw his work myself and he showed little collaboration or leadership beyond staying in his lane, so I stop at 4."
+  "why": "Jack watched about 43% of Omar's building and saw him lay roughly 20 bottom-line dominoes steadily and unprompted, all of which stood and fell, and the bottom line is fully connected in the picture I saw. Sofia and Hana didn't watch him so their remarks are second-hand, and I can't confirm his claim that the bottom line is half the outline, so I'm holding at 4 rather than higher."
  },
  "Hana": {
   "rating": 3,
-  "why": "Hana gave real value through checking the run from the start and flagging the tail corner risk, and she also laid some top-line dominoes (8 to 14 by the peer counts, which disagree). Her building share was the smallest of the builders, and she brought nothing for the shared bin. Peers also differ on who first spotted the tail problem, so her checking and coordinating earn a solid but not standout rating."
+  "why": "Jack, who watched all of her building, confirms about 14 top-line dominoes that fell, plus repeated checks from the start and a correct call that the sharp tail corner would not take a connect, which prompted Jack's successful re-lay. Her hands-on building was modest and she brought nothing to the bin, so solid collaboration and checking earn a 3, with the check itself backed only by peers' accounts rather than anything I saw."
  },
  "Jack": {
-  "rating": 5,
-  "why": "Jack proposed the fish, sketched the plan and assigned roles, and all three peers independently say he laid the most dominoes (about 29-37, including most of the top line). He also re-laid the sharp tail corner as a smooth curve and fixed the misaligned tip, and I saw him run the clock and call hands-off. His self-account matches what the others saw, and the final picture was fully connected."
+  "rating": 4,
+  "why": "Jack's lead is corroborated first-hand by Hana (62% of his building) and Omar (48%): he laid the most dominoes (~31-37, mostly the top line and tail), re-laid the failed tail tip as a smooth curve, and nudged a misaligned domino so the run connected, and I saw him run time and call hands-off myself. Not a 5 because the fall is still unproven, his tail re-lay was slow, and his self-account of laying 'a large share' is only partly backed up."
  }
 }

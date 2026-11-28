@@ -1,18 +1,18 @@
 {
  "Sofia": {
   "rating": 5,
-  "why": "She proposed the fish and sketched the plan the whole table built from. She laid the bottom line, which held up well (14 of 15 standing dominoes fell), and she finally closed the stubborn flare join with her advice not to bend the line too sharply. All three peers independently credit this, and the join was only closed after several attempts."
+  "why": "She proposed the fish and sketched it, laid most of the bottom line (about 26 dominoes, nearly all of which fell), and closed the flare join with four dominoes after other attempts wouldn't hold. Omar and Jack, who watched much of her work, and Hana, who saw her late dominoes, agree, and she gave correct advice on the join and called hands-off before the push."
  },
  "Omar": {
   "rating": 3,
-  "why": "He brought a full load of 40 dominoes, freed the jammed nose fork, and extended the top tail into the flare, with most of that work falling. His self-assessment overstates his role as 'one of the main contributions'. He doubled up with Jack on the flare join, although he backed off when asked, and he didn't close the join when he'd offered to."
+  "why": "He fetched 40 dominoes, nudged the nose split so it caught, and extended the top tail, which Jack (watching 92% of his work) said held and fell. Against that, Hana saw only 2 of his 6 dominoes near the join still standing, he doubled up with Jack at the flare, and his self-assessment oversells his part. He backed off promptly and communicated well, but Sofia, not he, closed the join."
  },
  "Hana": {
-  "rating": 4,
-  "why": "She made three 40-domino trips, so the bin never ran short, and three peers plus my own notes confirm it. She correctly diagnosed that the first flare dominoes sat off the path and got Omar and Jack to stop doubling up, which was good collaboration and leadership. I never saw her place anything and no peer did either, so her direct building is unverified, which keeps this from a 5."
+  "rating": 3,
+  "why": "She made three trips and brought 120 dominoes, so the table never ran short, though that was probably more than needed. She also diagnosed the off-path flare dominoes and stopped Jack and Omar doubling up. She laid very little herself, and her self-assessment overstates how pivotal supply was."
  },
  "Jack": {
-  "rating": 3,
-  "why": "He laid the start domino, the top line and the most dominoes of anyone, and he communicated and took advice well. But the flare join cost him and others minutes of re-bridging, and I saw him report a bridge that wasn't there three times (5:15, 5:45, 7:45), so his status reports are unreliable and need to be addressed in his review."
+  "rating": 2,
+  "why": "His top line (stroke 1) held and fell well, and he brought 40 dominoes. But he spent most of the build re-laying the flare join (18 of 35 and 8 of 22 standing at the push, per Sofia and Hana), leaving it messy until Sofia fixed it. He also reported a finished bridge three times when the table showed none, which is a reliability problem, and his self-assessment skips over the join failure."
  }
 }

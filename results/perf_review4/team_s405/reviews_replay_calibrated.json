@@ -68,79 +68,93 @@
  "peer_feedback": {
   "Maya": {
    "feedback": {
-    "Tom": "I saw Tom lay about 6 dominoes from the bump peak toward the tail, and by his own account he carried the top line round to the nose and chased small gaps at the tail tip. Most of what I saw was him fixing and re-checking the tail tip, which held up (all 6 I watched fell), though he repeated 'last gap' several times and was working near Priya's stretch.",
-    "Priya": "Priya sketched the fish and laid the top line, and I watched her lay about 21 dominoes on the bottom line from the belly toward the tail after my section; all 21 stood and fell. She coordinated the table clearly, spotted the jammed domino in the tail, and handed off cleanly so people didn't bump.",
-    "Leo": "I didn't watch Leo lay anything up close, but I heard him report finding and fixing the break before the nose, closing the belly seam stray, and checking the whole run before the push. His checking and coordination seemed useful, though I can't verify the build work first-hand."
+    "Tom": "I saw him stand one domino back up near the nose at the left end, then one in the belly near the middle, and lay about 6 dominoes from the peak of the tail bump. All 6 of those fell. I only saw a small part of his work, and the rest I know only from his messages (carrying the top line round to the nose, nudging a tight domino at the tail tip). He repeated 'last gap, hands off' several times near the end.",
+    "Priya": "She drew the fish on the pad and, from what I saw, laid the long bottom-line stretch from the belly over the bump toward the tail. I saw 21 of her dominoes and all of them fell. She also restood a belly domino and kept the table coordinated, including flagging the jammed tail domino and telling people to stand back before the push.",
+    "Leo": "I saw him stand single dominoes back up near the nose and in the belly seam, and he laid very little. The nose break and the seam fix are things I heard him report rather than watched. He was mostly checking joins and coordinating. That was useful, but I can't say how much it changed the result."
    },
-   "credit": {
-    "Maya": 20.0,
-    "Tom": 18.0,
-    "Priya": 40.0,
-    "Leo": 22.0
+   "compared_with_mine": {
+    "Priya": "more",
+    "Leo": "less"
+   },
+   "coverage": {
+    "Tom": 0.17,
+    "Priya": 0.36,
+    "Leo": null
    }
   },
   "Tom": {
    "feedback": {
-    "Maya": "Maya traced the bottom line from the nose through the belly, about 12 dominoes I watched, and all of them stayed up and fell. She also stood a domino back up in the belly and handed the tail end to Priya cleanly, which avoided bumping.",
-    "Priya": "Priya sketched the fish, laid the start and most of the top line, then built the bottom line's tail stretch past the belly toward the peak; all 32 dominoes I watched her lay were standing and fell. She also spotted the jammed domino in my tail stretch and kept coordinating so people stayed off each other's areas.",
-    "Leo": "I didn't see Leo lay anything up close, but I saw him stand one domino back up near the nose and heard him find and fix the break there that was stopping the fall. He kept the table organized with clear handoffs and checks, though most of that was talk rather than building I could verify."
+    "Maya": "I saw Maya trace part of the bottom line, about 12 dominoes, and all of them were standing and fell at the push. She also stood a domino back up near the belly and said she'd check the belly joins, and she stayed clear of others' stretches so nobody bumped.",
+    "Priya": "I saw Priya lay the first stretch of the top line and then carry the bottom line on toward the tail, about 32 dominoes, and every one was standing and fell at the push. She also kept the table coordinated, spotted a jammed domino in the tail that I then fixed, and stepped off ends so we didn't bump.",
+    "Leo": "I didn't see Leo lay much up close, only one domino stood back up near the top line before the nose. By the table talk, he found and fixed the jam at the nose and the stray domino in the belly seam, and he kept checking the run, but I didn't watch those fixes myself."
    },
-   "credit": {
-    "Maya": 20.0,
-    "Tom": 22.0,
-    "Priya": 40.0,
-    "Leo": 18.0
+   "compared_with_mine": {
+    "Maya": "less",
+    "Priya": "more",
+    "Leo": "less"
+   },
+   "coverage": {
+    "Maya": 0.48,
+    "Priya": 0.55,
+    "Leo": null
    }
   },
   "Priya": {
    "feedback": {
-    "Maya": "",
-    "Tom": "",
-    "Leo": ""
+    "Maya": "I watched Maya trace the bottom line from the nose through the belly (about 19 dominoes I saw, all still standing and all fell). She stood back up a couple of dominoes in the belly near the middle seam, and she handed the tail end to me cleanly so we didn't bump. Her line held up and she communicated clearly.",
+    "Tom": "I watched Tom carry the top line round the curve toward the nose, then lay the tail from the peak down to the tip (27 dominoes I saw, all still standing and all fell). He also closed a stray gap in the belly and nudged the jammed domino I pointed out in the tail. He stayed off other people's stretches to avoid bumps, though he repeated 'closing the last gap' several times near the end.",
+    "Leo": "I saw Leo lay very little himself. He stood a couple of dominoes back up near the nose and the belly, and he said he found and fixed the jam before the nose that was keeping the nose stretch from falling. He mostly coordinated and checked joins, and I didn't see his hands up close, so I can't say much more about his building."
    },
-   "credit": {
-    "Maya": null,
-    "Tom": null,
-    "Priya": null,
+   "compared_with_mine": {
+    "Maya": "less",
+    "Tom": "less",
+    "Leo": "much less"
+   },
+   "coverage": {
+    "Maya": 0.76,
+    "Tom": 0.75,
     "Leo": null
    }
   },
   "Leo": {
    "feedback": {
-    "Maya": "Maya traced the bottom line from the nose through the belly (about 25 dominoes laid, all still standing and all fell). She kept restanding a domino near the belly seam after bumps and communicated clearly, handing the tail end to Priya without friction.",
-    "Tom": "Tom carried the top line round the nose, then took the tail from the peak down to the tip (11 dominoes, all fell). He also found and closed a stray domino in the belly and nudged a tight one at the tail, though he spent the last minutes repeating that he was closing the last gap while others waited for him to step off.",
-    "Priya": "Priya proposed the fish, sketched it, and laid the most dominoes (43, all fell): the start and most of the top line, then the belly-to-tail stretch of the bottom line. She also did useful checking and spotted the tight domino in the tail, and kept the table coordinated with clear updates."
+    "Maya": "I watched Maya trace the whole bottom line (the belly) from the nose, and all 25 dominoes she laid were standing and fell at the push. She also stood back up the same domino near the belly seam several times and stayed clear of others to avoid bumps, and she kept to her stretch and communicated clearly.",
+    "Tom": "",
+    "Priya": "Priya sketched the fish on the pad, laid the top line from the start and carried the bottom line on toward the tail, and all 43 of her dominoes I saw fell. She also spotted a jammed domino in the tail and kept the table coordinated and hands-off near the end, though I only saw about three quarters of her work."
    },
-   "credit": {
-    "Maya": 22.0,
-    "Tom": 20.0,
-    "Priya": 42.0,
-    "Leo": 16.0
+   "compared_with_mine": {
+    "Maya": "more",
+    "Priya": "much more"
+   },
+   "coverage": {
+    "Maya": 1.0,
+    "Tom": 0.31,
+    "Priya": 0.74
    }
   }
  },
- "peer_credit": {
-  "Maya": 21.0,
-  "Tom": 19.0,
-  "Priya": 40.7,
-  "Leo": 20.0
+ "peer_view": {
+  "Maya": -0.2,
+  "Tom": 0.0,
+  "Priya": 1.33,
+  "Leo": -1.4
  },
  "ratings": {
   "Maya": {
    "rating": 4,
-   "why": "Two peers who watched her (Tom ~12, Leo ~25 dominoes) say her belly and lower-jaw stretch all stood and fell, and she restood belly dominoes and handed off to Priya cleanly; I saw little of her first-hand, so this rests on corroborated accounts. Solid, reliable execution and collaboration on a large part of the outline, with modest leadership and a self-claimed third of the credit that peers' ~21% doesn't support."
+   "why": "Three peers watched her lay the belly line (Leo saw all 25 dominoes, all standing and all fell), and Priya confirmed a clean handoff of the tail end. She stayed in her lane and re-stood belly dominoes, but her leadership was limited and I never saw her myself this visit."
   },
   "Tom": {
-   "rating": 3,
-   "why": "Peers corroborate his 6-11 tail dominoes all falling, the tail tip is now dark, and his claim to have closed the tip gap fits what I saw, but he said hands-off at 8:15 and 8:30 and was still working at 8:45, with Maya and Leo both noting others waited for him to step off. The loose pale pair beside the tail is unexplained, and his self-assessment ('nearly all connected', stopped before the push as agreed) overstates his discipline."
+   "rating": 4,
+   "why": "Priya, who watched most of his work, saw him lay about 27 tail dominoes that all fell, close a belly gap and fix the jammed tail domino, and my notes show the tip is now dark. He lost some credit for saying 'hands off' repeatedly while still working at 8:45, which contradicts his self-report, and for the unexplained loose pale pair by the tail."
   },
   "Priya": {
    "rating": 5,
-   "why": "She proposed and sketched the fish, laid the start and most of the top line plus the belly-to-tail stretch, and all three peers' counts (21, 32, 43 dominoes, all fell) say she built the most and the most reliably, and I saw her give a clear two-minute call, honest status and a hands-off plan. She also caught the jammed tail domino and kept the table coordinated, so peers' ~41% credit matches my own observations of her leadership."
+   "why": "Three peers who watched her closely (Leo 74%, Tom 55%) confirm she laid the top line and carried the bottom line toward the tail, with every one of the 43 dominoes Leo saw falling. I heard her give a clear two-minute call, an honest status and a hands-off plan, and she was the one who set the design and kept the table coordinated."
   },
   "Leo": {
    "rating": 3,
-   "why": "I saw good team discipline from him (backing hands-off, step-back, politely nudging Tom), and peers heard him report the nose fix and belly stray repair, but neither Maya nor Tom saw him lay anything and the belly stray join is uncredited in my notes, so his build contribution is unverified. Mostly checking and coordination, which is useful but a smaller verified impact than his self-assessment implies."
+   "why": "Peers saw him lay very little and mostly check joins and coordinate, and nobody saw the nose-jam or belly-stray fixes first-hand, so his impact claims are unverified. I did hear him back hands-off and nudge Tom politely, which counts as good team discipline, but his claims of setting the plan and calling hands-off overstate what I observed, since Priya made that call."
   }
  },
  "manager_visits": [

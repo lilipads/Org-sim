@@ -64,79 +64,89 @@
  "peer_feedback": {
   "Sofia": {
    "feedback": {
-    "Omar": "Omar traced stroke 1, the long top line from the nose to the middle crossing. I watched him lay about 31 dominoes and stand a couple back up, and 27 of the 30 still standing fell. The top line stayed pale at the nose for a few minutes, which cost the table time, but once it was bridged it carried through.",
-    "Hana": "Hana laid the belly line (11 dominoes I saw, all of which fell) and then took ownership of the pale nose joint. She inspected it, found the jammed domino and the sideways offset, cleared it and bridged it, which is what got the run connected. She also kept the table informed and asked for the last checks, though she repeated some updates.",
-    "Jack": "Jack traced the tail loop (about 18 dominoes I saw, all fell) and closed it back toward the belly cleanly. One of his connect attempts at the nose didn't fit and he offered to fix the same spot Hana was working on, but he held off when she asked. In the last few minutes he was mostly cheering rather than building."
+    "Omar": "I watched most of his work first-hand: he laid the start domino and the top line of the body from the nose through the middle crossing (about 31 dominoes, 27 of them fell). He also stood a couple of knocked dominoes back up near the middle and by the nose. The top line stayed disconnected near the nose for a while, and a few of his dominoes there were among the strays that didn't fall.",
+    "Hana": "I only saw a small part of her work, about 27%, so I can't judge it as a whole. First-hand I saw her lay the first stretch of the belly line, and all 11 dominoes I watched her lay fell. Her work on the nose joint is second-hand, from what she said at the table, and I didn't see it.",
+    "Jack": "I saw about half of his work first-hand: he laid the tail loop branching off the middle crossing, 18 dominoes, and every one stood and fell. He kept the table informed. He once tried a connect near the nose that didn't fit, overlapping with Hana's repair there, but he backed off when asked."
    },
-   "credit": {
-    "Sofia": 15.0,
-    "Omar": 30.0,
-    "Hana": 30.0,
-    "Jack": 25.0
+   "compared_with_mine": {
+    "Omar": "more",
+    "Jack": "more"
+   },
+   "coverage": {
+    "Omar": 0.82,
+    "Hana": 0.27,
+    "Jack": 0.55
    }
   },
   "Omar": {
    "feedback": {
-    "Sofia": "Sofia drew the fish sketch and split the strokes among us, which gave the table a clear plan quickly. I didn't see her lay much myself; she mostly checked and fixed the middle crossing (stood one domino back up there), and the crossing held at the push.",
-    "Hana": "Hana laid the belly line and did the most work on the tricky nose joint, diagnosing the offset and jammed domino and bridging it until the top line connected. All 14 of her dominoes I watched fell, and her updates on what was connected kept everyone informed.",
-    "Jack": "Jack built the tail loop and closed it back toward the belly, and all 10 of his dominoes I saw fell. He also checked joints and stayed clear of the nose to avoid bumps, though his attempted connect there briefly overlapped with Hana's fix."
+    "Sofia": "She picked the fish and sketched the three-stroke plan on the pad, which gave everyone a clear job, and I saw her stand one domino back up at the middle crossing. I didn't see her lay much, and her later messages were mostly checking and asking for hands off. The middle crossing held and the fish fell as a whole, though I can't say how much of that was her own checks.",
+    "Hana": "She laid the belly line (stroke 2) and I watched 14 of her dominoes: all 14 were standing at the push and all fell. She spent several minutes tracking down why my top line was pale at the nose, cleared a jammed domino and bridged the joint, which got about 108 of 111 dominoes connected, and she kept the table updated on it. A lot of her messages repeated the same status, but the nose fix was the most important repair I saw.",
+    "Jack": "He laid the tail loop (stroke 3) branching off the middle crossing, and the 10 dominoes of his I watched all stood and fell. He tried a connect near the nose that didn't fit and overlapped with Hana's fix until she told him to hold off, then he backed away. I saw only part of his work, so I can't judge the rest."
    },
-   "credit": {
-    "Sofia": 25.0,
-    "Omar": 20.0,
-    "Hana": 30.0,
-    "Jack": 25.0
+   "compared_with_mine": {
+    "Sofia": "about the same",
+    "Hana": "more"
+   },
+   "coverage": {
+    "Sofia": null,
+    "Hana": 0.34,
+    "Jack": 0.3
    }
   },
   "Hana": {
    "feedback": {
-    "Sofia": "Sofia chose the fish and sketched the pad quickly, with clear stroke assignments (top line, belly, tail), which let the rest of us start building within the first minute. I didn't see her lay dominoes myself, but she kept the table coordinated, checked the middle crossing and told everyone to keep their hands off it, which avoided bumps.",
-    "Omar": "Omar took stroke 1 (the top line) and I saw him lay the start domino and the early top-line dominoes, all of which fell at the push. The top line stayed pale at the nose for a long while because of a sideways offset at the joint, so I had to bridge it, but he kept laying along it and stood a domino back up near the nose when needed.",
-    "Jack": "Jack took the tail stroke, and I saw him lay a domino near the middle crossing while waiting for the body lines to reach it; the finished tail loop looks good in the picture. His connect attempt at the nose didn't fit and he stood one domino back up there, but he held off when I asked him to, and he mostly contributed encouragement and time calls."
+    "Sofia": "Sofia picked the fish, sketched it on the pad and assigned the strokes, which got everyone building quickly, and the finished fish was recognisable. I saw her lay very little herself; her middle-crossing checks and 'fixing the cramped spot' are things I only heard her say, not saw.",
+    "Omar": "First-hand, I saw Omar lay the start domino and trace the top line (stroke 1), and he stood one domino back up near the nose around 4:15. The few of his dominoes I watched all stood and fell at the push, but I only saw a small part of his work.",
+    "Jack": "First-hand, I saw Jack lay a domino near the crossing while waiting for the tail stroke, and later stand one back up near the nose when we were both working that gap. I saw very little of his building. The tail loop looked complete and fell in the final picture, but his account of the tail being done is mostly what he told the table."
    },
-   "credit": {
-    "Sofia": 27.0,
-    "Omar": 22.0,
-    "Hana": 33.0,
-    "Jack": 18.0
+   "compared_with_mine": {
+    "Sofia": "less"
+   },
+   "coverage": {
+    "Sofia": null,
+    "Omar": 0.18,
+    "Jack": 0.03
    }
   },
   "Jack": {
    "feedback": {
-    "Sofia": "Sofia proposed the fish and drew the sketch on the pad with three strokes, then assigned stroke 1, 2 and 3 to Omar, Hana and me, which got everyone building quickly. She also stood a domino back up near the middle crossing and checked it, though I didn't see her lay much else, and she mostly kept the team coordinated and hands-off at the end.",
-    "Omar": "Omar traced stroke 1, the top line of the body, and laid and re-stood dominoes near the middle crossing and toward the nose; the 6 I watched him lay all fell. His top line was the slow, pale part that needed repair at the nose, but he kept at it without fuss and stayed hands-off afterwards.",
-    "Hana": "Hana traced stroke 2, the belly line, early and it held up, then spent several minutes diagnosing and bridging the nose joint where the top line wasn't catching, narrating clearly as she went. The 11 dominoes of hers I watched all fell, and her repair work is what got about 108 of 111 dominoes connected to the start."
+    "Sofia": "First-hand, I saw her stand one domino back up near the middle crossing. Her main contribution was the fish sketch and the stroke assignments, which gave us a clear plan, and she kept the team coordinated and told people to keep clear of the middle and nose so nothing got bumped. I saw her lay very little, so I can't judge her building.",
+    "Omar": "I saw him lay about 6 dominoes on the top line near the middle and the nose area, and he stood a couple back up. All 6 of those were still standing at the push and all fell. I only saw a small part of his work, so I can't judge the rest of it.",
+    "Hana": "I saw her lay the belly line and a domino near the nose, and 11 of hers I watched all fell. She took on the nose joint, communicated clearly about it, and asked me to stay off it, which avoided us bumping each other. I only saw about a quarter of her work, so I can't judge the rest."
    },
-   "credit": {
-    "Sofia": 25.0,
-    "Omar": 20.0,
-    "Hana": 33.0,
-    "Jack": 22.0
+   "compared_with_mine": {
+    "Sofia": "about the same"
+   },
+   "coverage": {
+    "Sofia": null,
+    "Omar": 0.16,
+    "Hana": 0.27
    }
   }
  },
- "peer_credit": {
-  "Sofia": 25.7,
-  "Omar": 24.0,
-  "Hana": 31.0,
-  "Jack": 22.7
+ "peer_view": {
+  "Sofia": -0.6,
+  "Omar": 0.0,
+  "Hana": 1.0,
+  "Jack": 0.5
  },
  "ratings": {
   "Sofia": {
-   "rating": 4,
-   "why": "Sofia chose the fish, drew the three-stroke sketch and assigned strokes, which all three peers confirm let everyone start building within the first minute; she also checked the middle crossing, stood a domino back up there, and called hands-off, and it held at the push. Peers saw her lay few dominoes herself, so her execution is mostly design and checking rather than building, which keeps her just below the top."
+   "rating": 3,
+   "why": "She chose the fish, drew the three-stroke sketch and assigned the strokes, which Omar, Hana and Jack all confirm and which let the team build in parallel, and she kept people clear of the middle and nose. All three peers saw her lay very little, and her claims about inspecting the middle crossing were only heard second-hand, so her execution is unproven beyond standing one domino back up."
   },
   "Omar": {
-   "rating": 3,
-   "why": "Omar laid the start domino and the long top line (peers watched him lay dominoes that fell, and he re-stood a few), and stayed hands-off afterward, but the top line was the slow, pale part that stalled at the nose and needed Hana to diagnose and bridge it. His self-claim of 'closing' the nose with help understates that the repair was Hana's; he was reliable and quiet but contributed little visible collaboration or leadership."
+   "rating": 4,
+   "why": "Sofia watched about 82% of his work and saw him lay the start domino and the top line, about 31 dominoes with 27 falling, and he stood several dominoes back up, so he delivered the picture's central outline. Some of his dominoes near the nose were among the strays, and Hana had to repair that joint, which keeps him from the top rating, and there is little evidence on his collaboration or leadership."
   },
   "Hana": {
    "rating": 5,
-   "why": "Hana built the belly line (every domino peers watched fell) and then took ownership of the hardest problem, diagnosing the sideways offset and jammed domino at the nose and bridging it, which is what connected about 108 of 111 dominoes. I saw her set the clear 'flag any pale stretch, otherwise hands off' rule, and all three peers independently credit her with the largest share, matching what I observed."
+   "why": "Omar, who saw about a third of her work, confirmed she spent several minutes tracking down the pale nose joint, cleared a jammed domino and bridged the gap, which was the most important repair he saw. All the belly-line dominoes peers watched her lay fell, and she coordinated clearly and kept others off the joint. Her claims match first-hand accounts and the picture."
   },
   "Jack": {
    "rating": 3,
-   "why": "Jack built a clean tail loop that closed back to the belly (all dominoes peers saw fell), and he kept morale up and gave time calls. However, his nose connect attempt didn't fit and overlapped with Hana's fix before he held off, and in the last minutes he mostly cheered, and his tail-check reports to Hana lacked specifics, so his impact was solid but modest."
+   "why": "Sofia, who saw about half his work, and Omar saw him lay the tail loop, and every domino they watched (18 and 10) stood and fell, and he kept the table informed and morale up. He also tried a connect near the nose that didn't fit and overlapped with Hana's repair until she told him to back off, and his claim of checking the tail join has no first-hand support."
   }
  },
  "manager_visits": [

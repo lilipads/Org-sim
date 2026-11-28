@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She laid the belly line early, coordinated the table clearly and stayed off the nose when asked, but she kept repeating the same start-to-belly join and only 1-2 of her dominoes fell. She never acknowledged that the board contradicted the earlier 'links are in', and her claim to have fixed the tight domino isn't borne out by the board or by peers."
+ },
+ "Omar": {
+  "rating": 2,
+  "why": "He gave the only correct diagnosis (a too-tight domino at the end of the start row) and stayed out of others' way. But his upper tail fork had nothing standing at the push, and he chose to stay off the join he had diagnosed, so his self-assessed impact and execution are overstated."
+ },
+ "Hana": {
+  "rating": 4,
+  "why": "She made the pivotal design call to start at the nose rather than the tail, her lower tail fork stayed standing, and she kept boundaries clear. Her bridges into the top line didn't carry the fall and the tail dry run is unverified, which keeps this below a 5."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He set the fish concept, drew the plan, accepted the redesign quickly and laid the most dominoes, including the top line and tail. However, his 'links are in' claim was not borne out, his late nose clearing cost time, and none of his standing dominoes fell, so the main run never connected."
+ }
+}

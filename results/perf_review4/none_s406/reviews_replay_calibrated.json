@@ -68,79 +68,93 @@
  "peer_feedback": {
   "Sofia": {
    "feedback": {
-    "Omar": "I watched him extend the top line out from near the middle of the body toward the nose (about 9 dominoes I saw, all still standing and all fell). He also stood a few back up near the nose and closed the small nose gap, and he kept checking the join and the belly, which helped.",
-    "Hana": "She chose the fish and put the sketch on the pad, which gave us a clear plan. She laid the start and the first part of the top line from the tail (what I saw of it held up and fell), then fixed a kink and jammed spots in the bottom line near the nose. She also kept the table coordinated, including telling people to stay off the tail.",
-    "Jack": "I didn't see him lay much up close. I saw him stand one domino back up near the nose at about 6:30 and heard him offer to take the top line and check the tail and belly. Most of what I saw from him was coordination talk, and I can't point to much that he built."
+    "Omar": "I watched Omar extend the top line from the middle of the body toward the nose (9 dominoes, all still standing and all fell), and later stand a few back up near the nose. He also closed a small gap at the nose and stayed off other people's lines when asked, but I only saw part of his work.",
+    "Hana": "Hana drew the fish on the pad and laid the start and the first stretch of the top line from the tail (16 dominoes I watched, all fell). She also stood a few dominoes back up near the body and the nose and kept the table's roles clear. I can't speak to how much of the top line she laid beyond what I saw, and I did not see Jack's work up close, so I'm not judging it.",
+    "Jack": ""
    },
-   "credit": {
-    "Sofia": 40.0,
-    "Omar": 20.0,
-    "Hana": 30.0,
-    "Jack": 10.0
+   "compared_with_mine": {
+    "Omar": "less",
+    "Hana": "less"
+   },
+   "coverage": {
+    "Omar": 0.41,
+    "Hana": 0.39,
+    "Jack": 0.0
    }
   },
   "Omar": {
    "feedback": {
-    "Sofia": "Sofia laid the bulk of the fish, about 107 dominoes along the bottom line from tail to nose. 106 of them fell, and she kept the table updated on progress and recovered spare dominoes from the strays near the tail when supply ran low. She was the most productive builder at the table.",
-    "Hana": "Hana made the plan (a fish), sketched the pad, laid the start domino and the top line, and did most of the coordinating. About 35 of her dominoes fell, and she stood up a few fallen ones near the body and nose. Her direction was clear, though she held Jack back for a while, which slowed the top line.",
-    "Jack": "Jack laid only 3 dominoes that I saw, and none of them were standing at the push, so his building made no difference to the picture. He mostly offered to help and checked in by message, and he went toward the tail pale bits after being asked to keep away."
+    "Sofia": "Sofia laid the bottom line of the fish from the tail all the way to the nose, about 107 dominoes by my count, and nearly all of them fell at the push. She also lifted stray pale dominoes near the tail to free up supply and closed a small kink near the nose, and she communicated clearly about status and about not needing the nose join to pass the fall.",
+    "Hana": "Hana came up with the fish idea, drew the sketch on the pad, and laid the start domino and the top line from the tail toward the body, about 35 dominoes that all fell. She also stood fallen dominoes back up and fixed jammed spots along the body and bottom line, and she kept the table organized by assigning who traced which stroke and telling people to keep off the tail.",
+    "Jack": "I only saw Jack lay a few dominoes on the top line near the tail early on, and none of those were still standing at the push, so I can't judge his work as a whole. Second-hand, he offered to take the top line and checked the tail and belly for gaps, but I didn't see enough first-hand to say more."
    },
-   "credit": {
-    "Sofia": 45.0,
-    "Omar": 17.0,
-    "Hana": 33.0,
-    "Jack": 5.0
+   "compared_with_mine": {
+    "Sofia": "much more",
+    "Hana": "more"
+   },
+   "coverage": {
+    "Sofia": 0.59,
+    "Hana": 0.85,
+    "Jack": 0.27
    }
   },
   "Hana": {
    "feedback": {
-    "Sofia": "Sofia laid the whole bottom line (about 73 dominoes) from the tail to the nose, and nearly all of it fell. She also shouted when she reached the nose, lifted stray pale dominoes to recover supply when we ran low, and closed the kink at the nose.",
-    "Omar": "Omar ran the top line from mid-body out to the nose (about 22 dominoes), and every one of them fell. He also checked the nose join and closed a small gap there, and he was reliable about staying off other people's work.",
-    "Jack": "Jack laid only a handful of dominoes on the top line near the tail, and most of those were not standing at the push, so his contribution to the picture was small. He was keen and offered to take the top line, but mostly waited or hovered, and he was slow to carry it on, so I ended up reassigning the top line to Omar."
+    "Sofia": "I saw about 40% of her work first-hand: she laid the bottom line from the tail toward the nose (73 dominoes standing at the push, 72 fell) and reached the nose, and I saw her lift stray dominoes to recover supply when we ran low. Her build held up well, and she kept the table updated on progress and told people to keep hands off at the end.",
+    "Omar": "I watched all of his work: he extended the top line from mid-body out to the nose (22 dominoes, all fell), then closed a small gap and stood up a domino at the nose. His work was reliable and he was responsive to my requests, checking the doubled belly area and reporting it was connected.",
+    "Jack": "I saw about 64% of his work: he laid only a handful of dominoes (7, with 3 standing at the push and 1 of those falling), mostly around the top of the tail, and some of it was stray pale pieces that didn't connect. He was cooperative and offered to help, but his contribution to the finished picture was small."
    },
-   "credit": {
-    "Sofia": 40.0,
-    "Omar": 25.0,
-    "Hana": 27.0,
-    "Jack": 8.0
+   "compared_with_mine": {
+    "Sofia": "more",
+    "Omar": "less",
+    "Jack": "much less"
+   },
+   "coverage": {
+    "Sofia": 0.4,
+    "Omar": 1.0,
+    "Jack": 0.64
    }
   },
   "Jack": {
    "feedback": {
-    "Sofia": "I saw Sofia lay the whole bottom line from the tail to the nose, about 93 dominoes, and all of them fell with the push. She also lifted stray dominoes to recover supply and kept calling out progress, which made the nose join easy for others to check.",
-    "Omar": "I saw Omar carry the top line on from where it stopped near the middle of the body out to the nose, about 15 dominoes, and all of them fell. He also checked the doubled belly section and closed a small gap at the nose, and he was reliable at staying off other people's work.",
-    "Hana": "I saw Hana sketch the fish plan, lay the start domino and the top line from the tail to the middle of the body, about 35 dominoes, all of which fell. She also fixed kinks near the nose and kept the table coordinated, though she held me back from the top line for a while, which slowed that part down."
+    "Sofia": "I saw Sofia lay the whole bottom line from the tail toward the nose, about 93 dominoes, and all of them were standing and fell at the push. She also lifted stray dominoes near the tail to get supply back and closed a kink at the nose, and she kept the table updated on progress. I only saw about half of her work, so I can't speak to the rest.",
+    "Omar": "I saw Omar extend the top line from the middle of the body out to the nose, about 15 dominoes, and all of them stayed up and fell. He also checked the doubled belly section and the nose join, closed a small gap there, and kept his hands off afterwards as agreed.",
+    "Hana": "I saw Hana sketch the fish, lay the start domino and trace the top line from the tail to the middle of the body, about 35 dominoes that all fell. She also fixed a few kinks and coordinated who built what. She asked me to hold off at one point, which I accepted, but her direction kept the table from doubling up and the fish came out as a clear shape."
    },
-   "credit": {
-    "Sofia": 40.0,
-    "Omar": 20.0,
-    "Hana": 35.0,
-    "Jack": 5.0
+   "compared_with_mine": {
+    "Sofia": "much more",
+    "Omar": "much more",
+    "Hana": "much more"
+   },
+   "coverage": {
+    "Sofia": 0.51,
+    "Omar": 0.68,
+    "Hana": 0.85
    }
   }
  },
- "peer_credit": {
-  "Sofia": 41.7,
-  "Omar": 21.7,
-  "Hana": 32.7,
-  "Jack": 7.7
+ "peer_view": {
+  "Sofia": 1.4,
+  "Omar": -0.6,
+  "Hana": 0.67,
+  "Jack": -2.0
  },
  "ratings": {
   "Sofia": {
-   "rating": 4,
-   "why": "All three peers independently say she laid the whole bottom line from tail to nose, nearly all of it fell, and she recovered spare dominoes from the strays and called out progress. I couldn't attribute any placement myself, so this rests on that consistent peer account. I also saw no follow-through on the strays during my visits, and her claim that the outline closed conflicts with the open nose I saw at 8:00."
+   "rating": 5,
+   "why": "Three peers independently saw her lay the whole bottom line from tail to nose (73-107 dominoes by their counts, nearly all fell), recover supply by lifting strays, and close a kink at the nose. This is the largest single contribution on the table, and her communication was clear, though her self-description of leadership is a bit inflated."
   },
   "Omar": {
-   "rating": 3,
-   "why": "Peers agree he carried the top line from mid-body to the nose, with all his dominoes falling, closed a small nose gap, and stayed off others' work. But he told me twice the nose fix was closed when I saw it still open, so his status reporting was inaccurate or unverified, and his self-assessment overstates the result."
+   "rating": 4,
+   "why": "Hana watched all of his work: he laid 22 dominoes finishing the top line to the nose, all of which fell, and he checked the belly and closed a small nose gap. I deduct a point because his 'nose closed' reports weren't borne out by what I saw at 8:00, though the gap may have been closed after I left, and he didn't verify his claims."
   },
   "Hana": {
    "rating": 4,
-   "why": "She set a clear fish plan, laid the start and the first half of the top line (about 35 dominoes that all fell), fixed kinks, and kept the table coordinated, which peers confirm. She loses a point for signing off 'looks good' on my last visit with the nose still open, relying on Omar's report without checking it, and for holding Jack back and then reassigning his stretch."
+   "why": "She designed the fish, laid the start and about 35 dominoes of top line (confirmed by Omar and Jack, who each watched 85% of her work), and organised roles to prevent doubled-up work. Her leadership was clear, but she signed off 'looks good' at 8:00 with the nose still open and relied on Omar's report without checking it herself."
   },
   "Jack": {
    "rating": 2,
-   "why": "Peers say he laid only a handful of dominoes, most not standing at the push, so his effect on the picture was small, and he hovered and offered help rather than delivering. He also went toward the pale bits after being asked to stay away, and his self-assessment (a dozen dominoes, confirmed checks) isn't supported by anyone; he was silent in my last four visits. He was keen and stayed hands-off at the end, which keeps this from being a 1."
+   "why": "The only substantial first-hand account (Hana, 64% watched) shows about 7 dominoes laid, 3 standing at the push and 1 that fell, some of them stray pale pieces that didn't connect. He was cooperative, but he was silent across my visits and his self-assessment overstates his contribution, so his impact on the finished picture was small."
   }
  },
  "manager_visits": [

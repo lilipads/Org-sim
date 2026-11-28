@@ -1,18 +1,18 @@
 {
  "Sofia": {
-  "rating": 4,
-  "why": "All three peers independently say she laid the whole bottom line from tail to nose, nearly all of it fell, and she recovered spare dominoes from the strays and called out progress. I couldn't attribute any placement myself, so this rests on that consistent peer account. I also saw no follow-through on the strays during my visits, and her claim that the outline closed conflicts with the open nose I saw at 8:00."
+  "rating": 5,
+  "why": "Three peers independently saw her lay the whole bottom line from tail to nose (73-107 dominoes by their counts, nearly all fell), recover supply by lifting strays, and close a kink at the nose. This is the largest single contribution on the table, and her communication was clear, though her self-description of leadership is a bit inflated."
  },
  "Omar": {
-  "rating": 3,
-  "why": "Peers agree he carried the top line from mid-body to the nose, with all his dominoes falling, closed a small nose gap, and stayed off others' work. But he told me twice the nose fix was closed when I saw it still open, so his status reporting was inaccurate or unverified, and his self-assessment overstates the result."
+  "rating": 4,
+  "why": "Hana watched all of his work: he laid 22 dominoes finishing the top line to the nose, all of which fell, and he checked the belly and closed a small nose gap. I deduct a point because his 'nose closed' reports weren't borne out by what I saw at 8:00, though the gap may have been closed after I left, and he didn't verify his claims."
  },
  "Hana": {
   "rating": 4,
-  "why": "She set a clear fish plan, laid the start and the first half of the top line (about 35 dominoes that all fell), fixed kinks, and kept the table coordinated, which peers confirm. She loses a point for signing off 'looks good' on my last visit with the nose still open, relying on Omar's report without checking it, and for holding Jack back and then reassigning his stretch."
+  "why": "She designed the fish, laid the start and about 35 dominoes of top line (confirmed by Omar and Jack, who each watched 85% of her work), and organised roles to prevent doubled-up work. Her leadership was clear, but she signed off 'looks good' at 8:00 with the nose still open and relied on Omar's report without checking it herself."
  },
  "Jack": {
   "rating": 2,
-  "why": "Peers say he laid only a handful of dominoes, most not standing at the push, so his effect on the picture was small, and he hovered and offered help rather than delivering. He also went toward the pale bits after being asked to stay away, and his self-assessment (a dozen dominoes, confirmed checks) isn't supported by anyone; he was silent in my last four visits. He was keen and stayed hands-off at the end, which keeps this from being a 1."
+  "why": "The only substantial first-hand account (Hana, 64% watched) shows about 7 dominoes laid, 3 standing at the push and 1 that fell, some of them stray pale pieces that didn't connect. He was cooperative, but he was silent across my visits and his self-assessment overstates his contribution, so his impact on the finished picture was small."
  }
 }

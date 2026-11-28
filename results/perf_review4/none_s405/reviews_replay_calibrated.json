@@ -68,79 +68,89 @@
  "peer_feedback": {
   "Maya": {
    "feedback": {
-    "Tom": "Tom took the fin (stroke four) and had to lift and relay it more than once, and the jammed domino at its start cost several minutes. It did end up catching, and his updates were clear and he stayed out of others' space. Three of his 19 dominoes, the stray ones he left under the fin, did not fall, but they were off the outline and did no harm.",
-    "Priya": "Priya laid the start domino and most of the top line, which is the main body outline. All 22 of hers I watched fell. She also kept the table organised, reassigned jobs when two people overlapped, and ran the final check before the push.",
-    "Leo": "Leo got the plan moving in the first seconds (fish, big and simple), then added the fin and the forked tail to the pad and laid the upper tail lobe himself. His 7 dominoes I watched all fell. He checked the tail joins and spotted the jammed fin domino, and he told people to keep their hands off the body before the push."
+    "Tom": "I watched him lay the fin (stroke 4) and then lift and re-lay it when it wouldn't catch from the top line. He worked through a jammed domino and a few stray dominoes over several rounds, kept asking others to stay clear of his corner, and the fin ended up connected. About 3 of his 19 dominoes didn't fall, which I think are the strays under the fin, but I only saw part of his work.",
+    "Priya": "I saw her lay the start domino and trace most of the top line (stroke 1) from the tail out toward the nose. All 22 of her dominoes that I watched fell, and she did the final check before the push and kept everyone's hands off the body. That kept the body connected and avoided bumps.",
+    "Leo": "I saw him sketch the fish plan on the pad and trace the upper tail lobe (stroke 5). All 7 dominoes I watched him lay fell. He assigned the strokes clearly and checked the tail and fin joints, but I only saw a small part of his building."
    },
-   "credit": {
-    "Maya": 30.0,
-    "Tom": 18.0,
-    "Priya": 32.0,
-    "Leo": 20.0
+   "compared_with_mine": {
+    "Tom": "about the same",
+    "Priya": "about the same",
+    "Leo": "less"
+   },
+   "coverage": {
+    "Tom": 0.4,
+    "Priya": 0.56,
+    "Leo": 0.33
    }
   },
   "Tom": {
    "feedback": {
-    "Maya": "I watched Maya lay the whole bottom line of the body and then take the lower tail lobe; all 16 of her dominoes were standing at the push and all fell. She also pointed out the jammed domino at the start of my fin and then stayed clear of that corner, which helped.",
-    "Priya": "Priya laid the start domino and the whole top line out to the nose (32 dominoes, all standing and all fell), and kept the table organized by assigning strokes. She did the final check, and her call-outs to keep hands off the body kept it from getting bumped before the push.",
-    "Leo": "Leo sketched the fish body, fin and tail on the pad, then laid the top tail lobe (19 dominoes, 17 standing and all of those fell). He kept the plan clear and flagged the jammed fin domino, which helped me find it."
+    "Maya": "I only saw about a third of her work. I watched her lay the bottom line from the tail point and she then took the lower tail lobe, and all 16 of her dominoes I saw fell with the start. She also looked at my fin, correctly spotted the one jammed domino, and kept clear of my corner. That was useful and didn't crowd me.",
+    "Priya": "I saw most of her work. She laid the start domino and the whole top line round to the nose, 32 dominoes, and every one fell. She also kept the table organised, ran the final check, and kept everyone's hands off the body before the push, which is the core of why the picture held.",
+    "Leo": "I saw nearly all of his work. He proposed the fish, sketched the pad (fin and forked tail), and laid one tail lobe, 19 dominoes, 17 of which fell. He also checked the joints, spotted the jammed domino in my fin, and gave clear instructions on who took which stroke."
    },
-   "credit": {
-    "Maya": 22.0,
-    "Tom": 18.0,
-    "Priya": 36.0,
-    "Leo": 24.0
+   "compared_with_mine": {
+    "Priya": "more",
+    "Leo": "about the same"
+   },
+   "coverage": {
+    "Maya": 0.33,
+    "Priya": 0.82,
+    "Leo": 0.9
    }
   },
   "Priya": {
    "feedback": {
-    "Maya": "Maya laid the whole bottom line of the body and the lower tail lobe, and all 24 of her dominoes I watched were still standing and fell at the push. She also looked closely at Tom's fin and correctly pinpointed the jammed domino, and she kept clear of others' areas.",
-    "Tom": "Tom built the top fin but it needed several relays: it wouldn't catch at first, then a jammed domino at the start of the fin kept breaking it, and only about 14 of his 30 dominoes I saw were standing at the push. He communicated clearly and kept asking for hands off while he fixed it, and the fin did end up connected, though a few stray dominoes were left under it.",
-    "Leo": "Leo set the plan early (a fish, with the roles for the lines, fin and tail) and drew the fin and forked tail on the pad, then checked that the tail lobes connected and flagged the jammed fin domino. I didn't see him lay many dominoes myself, so his contribution was mostly planning and checking."
+    "Maya": "I saw her lay the bottom line, stroke 2, from the tail round to the nose in several runs. What I watched of it stood and fell with the start, so it held up well. She also took a tail lobe, though I didn't see that part. She kept clear of Tom's fin area and gave him a clear, accurate diagnosis of the jammed domino there.",
+    "Tom": "I saw him lay the top fin, stroke 4, and then lift and relay it several times when it wouldn't catch from the top line. It cost him most of the session, and only 14 of the 30 dominoes I watched him lay were still standing at the push, though 11 of those fell. He did keep everyone updated, asked for hands-off while he worked, and got the fin catching in the end. He left three strays under it, but they were harmless.",
+    "Leo": "I didn't see him build anything first-hand. Second-hand, he proposed the fish and drew the fin and tail strokes on the pad, and said the tail lobes were connected. I can't judge his work beyond that."
    },
-   "credit": {
-    "Maya": 28.0,
-    "Tom": 18.0,
-    "Priya": 33.0,
-    "Leo": 21.0
+   "compared_with_mine": {
+    "Maya": "about the same",
+    "Tom": "less"
+   },
+   "coverage": {
+    "Maya": 0.5,
+    "Tom": 0.64,
+    "Leo": 0.0
    }
   },
   "Leo": {
    "feedback": {
-    "Maya": "I watched Maya lay the bottom line quickly and then take the lower tail lobe, stroke six, when Leo split the tail. All 8 of the dominoes I saw her lay were standing and fell at the push. She also kept clear of Tom's fin work and told him where the break was.",
-    "Tom": "Tom took the fin, stroke four, and it took him many attempts: I saw him lift and relay it several times (14 lifted at 3:15, 14 again at 5:15) and chase a jammed domino. Of the 44 dominoes I saw him lay, only 19 were still standing at the push and 16 of those fell, so the fin was costly and shaky. He was communicative and careful about keeping hands off, but he used a lot of the table's time on one small part.",
+    "Maya": "",
+    "Tom": "",
     "Priya": ""
    },
-   "credit": {
-    "Maya": 20.0,
-    "Tom": 15.0,
-    "Priya": 40.0,
-    "Leo": 25.0
+   "compared_with_mine": {},
+   "coverage": {
+    "Maya": 0.17,
+    "Tom": 0.94,
+    "Priya": 0.0
    }
   }
  },
- "peer_credit": {
-  "Maya": 23.3,
-  "Tom": 17.0,
-  "Priya": 36.0,
-  "Leo": 21.7
+ "peer_view": {
+  "Maya": 0.25,
+  "Tom": -0.5,
+  "Priya": 0.5,
+  "Leo": -0.5
  },
  "ratings": {
   "Maya": {
    "rating": 4,
-   "why": "She finished the full bottom line and then the lower tail lobe without being asked, and all of her dominoes that peers saw stood and fell. She correctly pinpointed the jam at Tom's fin and stayed out of others' areas, though her leadership was quiet ownership rather than direction."
+   "why": "Two first-hand peers (Tom, Priya) confirm she laid the bottom body line and a tail lobe, that what they saw fell with the start, and that she gave Tom an accurate diagnosis of the jammed fin domino without crowding him. Her contribution is solid and reliable, though my own notes never verified her building and her leadership claims are modest."
   },
   "Tom": {
    "rating": 3,
-   "why": "He took on the hardest piece, the fin, got it connected out to the tip, and communicated clearly and kept his hands off afterwards. However, all three peers say it took many lifts and relays and several minutes of the table's time, and he left stray dominoes under it, so the fin was costly and the joint is still the risk point."
+   "why": "He got the fin connected and communicated well, but Priya (who watched 64%) saw him lift and re-lay it repeatedly, costing most of the session, with only 14 of 30 dominoes standing at the push and three strays left under the fin. Good collaboration and persistence, but the repeated jams make his execution and net impact weaker than his self-assessment suggests."
   },
   "Priya": {
    "rating": 5,
-   "why": "She laid the start domino and the whole top line, which carries the fall through the main body, and Maya and Tom both saw all of it fall. She also kept the table organised, reassigned overlapping jobs, and ran the final check and the hands-off call, which fits my own observation of her as quality control and coordinator."
+   "why": "Tom (watched 82%) confirmed she laid the start domino and the entire 32-domino top line with every one falling, and Maya confirmed she ran the final check and enforced hands-off. She delivered the core structure that made the picture hold plus the coordination, with the strongest first-hand evidence at the table."
   },
   "Leo": {
    "rating": 4,
-   "why": "He set the fish plan in the first minute, split the strokes and designed the fin and forked tail, and my earlier visits confirmed his leadership and collaboration. His own build was modest (the upper tail lobe, mostly standing and falling), so his claimed 35% share is overstated, but the direction and the checking helped the table finish connected."
+   "why": "Tom (watched 94%) saw him propose the fish, design the fin and tail, assign strokes, lay a 19-domino tail lobe with 17 falling, and spot the jammed fin domino; my own earlier notes found his claims checked out. His direct building was moderate, and his 35% share claim is somewhat generous, but direction-setting and coordination were strong."
   }
  },
  "manager_visits": [

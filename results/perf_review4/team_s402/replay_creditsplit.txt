@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She conceived the design, laid the start and the back that carried the body, and kept the table well informed, which is real impact and leadership. But she spent about six minutes lifting and re-laying the tail join without success, which removed some of Hana's dominoes and risked bumps, and her own self-assessment overstates the result (the tail gap stayed open, her last-dozen domino count was 18 of 24)."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He built the belly steadily with all his standing dominoes falling, handed off cleanly to Jack, and gave clear progress updates, which was solid execution and collaboration. His bridge into the top tail didn't catch and I saw him idle at the critical spot late, so the gap stayed open and his self-claim that the fall reached about 105 of 120 is overstated."
+ },
+ "Hana": {
+  "rating": 2,
+  "why": "She drew the sketch and numbering and gave sound technical advice about gentle curves and hands-off, but her top tail never connected and only 2 of her 14 standing dominoes fell. I never saw her place anything or fix the break, and all three peers rate her contribution lowest, though Sofia's lifting cost her some pieces and I credit that."
+ },
+ "Jack": {
+  "rating": 4,
+  "why": "He built the whole bottom tail (23 dominoes), every one standing and falling, which is the most reliable output at the table, and he spotted the off-line domino at the tail edge and passed it on. He stayed clear of busy spots and offered to take the top tail, though that offer wasn't taken up, and he didn't push to help close the final gap."
+ }
+}

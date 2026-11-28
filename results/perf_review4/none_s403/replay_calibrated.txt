@@ -1,18 +1,18 @@
 {
  "Maya": {
   "rating": 4,
-  "why": "All three peers independently confirm she chose the fish, drew the plan, laid the start domino and the whole top curve (the longest run), and it all fell at the push. She also coordinated the split of work and kept her hands off the fragile join, though her 40% self-estimate is above the roughly 30% peers credit and the plan went on the pad a bit late."
+  "why": "Tom, Leo and Priya each saw her lay stretches of the top curve, and all of those dominoes fell (23, 11 and 7 respectively). She also proposed the fish, sketched the plan, laid the start domino, split the work, and stayed hands-off at the end. First-hand views of her work were partial, and her 40% self-estimate is generous, so I stop at 4."
  },
  "Tom": {
-  "rating": 3,
-  "why": "He laid the bottom curve quickly and connected, and peers confirm everything they saw him lay fell, which is a substantial contribution. His 3:00 claim that the whole fish was connected while the upper tail lobe was still pale was wrong and was caught only by Leo, although he accepted the correction promptly and stayed clear of the join."
+  "rating": 4,
+  "why": "Two peers watched him lay the long bottom curve from the nose to the tail end, and all the dominoes they saw fell (14 and 17). He claimed the stroke early so nobody duplicated it. He wrongly called the whole fish connected while the upper lobe was still pale, but he accepted Leo's correction at once and kept his hands off, and his self-assessment overstates his inspection and leadership role."
  },
  "Priya": {
   "rating": 3,
-  "why": "Peers agree she designed the tail on the pad and laid the full lower lobe cleanly, with all 13 dominoes falling, and she stayed off the join. Her total build was the smallest and her early claim to the bottom curve duplicated Tom's work, so her impact is solid but modest."
+  "why": "Tom and Leo, who watched all of her work, say she sketched the tail and laid the lower lobe cleanly, and all 13 dominoes fell. She offered help without crowding the join, but her share was smaller than the body curves and I never saw her work myself. That makes it a solid, reliable but limited contribution."
  },
  "Leo": {
   "rating": 3,
-  "why": "He took the tricky upper tail lobe, correctly spotted it was unconnected when Tom said otherwise, and relaid it so the lobe fell at the push, which was important. The fix cost a failed nudge, a failed bridge and about 11 lifted dominoes, and he left two strays at the join, so his self-account of careful execution leaves out the inefficiency."
+  "why": "Tom and Priya watched all of his work. His upper lobe came out disconnected, and after a nudge and a bridge failed he relaid it, which worked and made the lobe fall at the push. He was honest about the break and called hands-off clearly, but the rework cost time and left two stray dominoes, so his net contribution is somewhat smaller."
  }
 }

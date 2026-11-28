@@ -64,79 +64,89 @@
  "peer_feedback": {
   "Maya": {
    "feedback": {
-    "Tom": "I watched Tom lay 9 dominoes on the lower tail lobe, picking up from the end of the bottom line, and all 9 fell at the push. He stayed clear of other people's hands, checked the tail joins, and asked clearly who should do what, which kept the tail from getting crowded.",
-    "Priya": "Priya traced the top line and the start domino, and I saw her lay about 20 dominoes along it, of which 16 were still standing and all fell. She also cleared the stray pale ones near the tail fork and offered to look over the run for gaps, and she kept the group on smooth lines with no sharp corners.",
-    "Leo": "Leo took the far end of the top line and carried it toward the tail, and I saw him lay 7 dominoes there, all of which fell. He checked the nose where the two lines split and offered early to take over stretches so the long lines would not hold us up, though I saw less of his hands-on building than the others'."
+    "Tom": "I saw Tom lay about 9 dominoes for the lower tail lobe, picking up from the end of the bottom line. All 9 were still standing at the push and all fell. He kept clear of the nose to avoid bumps, checked the tail joins, and reported them connected, though that check is partly second-hand for me.",
+    "Priya": "I saw Priya trace the top line from the nose start out toward the tail, about 20 dominoes that I watched. 16 were still standing at the push and all 16 fell, and the run was connected from the start. She also said she cleared stray pale dominoes near the tail fork, which I didn't see myself, and she kept the plan moving by delegating strokes and keeping hands off at the end.",
+    "Leo": "I only saw about a quarter of Leo's work: he laid 7 dominoes extending the top line toward the tail, and all 7 stood and fell. I can't judge the rest, such as his nose check and patching, because I didn't see it."
    },
-   "credit": {
-    "Maya": 35.0,
-    "Tom": 18.0,
-    "Priya": 30.0,
-    "Leo": 17.0
+   "compared_with_mine": {
+    "Tom": "less",
+    "Priya": "about the same"
+   },
+   "coverage": {
+    "Tom": 0.9,
+    "Priya": 0.61,
+    "Leo": 0.23
    }
   },
   "Tom": {
    "feedback": {
-    "Maya": "Maya sketched the fish on the pad and traced the whole bottom line herself; all 27 of her dominoes were standing and fell. She also coordinated the table, handed me the lower tail lobe, and did the final checks and clean-up of stray pale dominoes on the top line.",
-    "Priya": "Priya traced the start and the top line near the nose. 13 of her 17 dominoes were still standing at the push and all of those fell, so she lost a few, and the pale strays on the top line needed cleaning up. She helped by clearing strays near the tail fork and with early direction-setting, though she tried to take the pad before Maya had already sketched.",
-    "Leo": "Leo carried the top line out to the tail and laid about 25 dominoes, 22 of the 23 still standing fell. He also checked the nose and offered to take far stretches to save time, which sped up the build."
+    "Maya": "",
+    "Priya": "",
+    "Leo": ""
    },
-   "credit": {
-    "Maya": 35.0,
-    "Tom": 10.0,
-    "Priya": 25.0,
-    "Leo": 30.0
+   "compared_with_mine": {},
+   "coverage": {
+    "Maya": 0.68,
+    "Priya": 0.52,
+    "Leo": 0.81
    }
   },
   "Priya": {
    "feedback": {
-    "Maya": "Maya took the pad and sketched the fish design, which let everyone start building quickly. She laid the bottom line (24 dominoes, all fell), pulled out stray pale dominoes from the top line, and kept the table coordinated and clear of bumps.",
-    "Tom": "Tom laid the lower tail lobe, about 10 dominoes, and every one fell. He also flagged the unconnected pale dominoes on the top line and checked the tail joins, but he had a smaller share of the building than the others.",
-    "Leo": "Leo extended the top line out toward the tail (about 25 dominoes, 22 of the 23 still standing fell), which covered the long stretch where we were short on time. He offered to take far ends early and stayed clear of other builders' work, though one or two of his dominoes didn't fall."
+    "Maya": "Maya sketched the fish on the pad and laid the bottom body line from the nose out. I saw about 24 of her dominoes, and all of them were standing and fell at the push. She also kept the table coordinated, warning about bumps near the nose, handing off to Tom at the tail, and doing the final run-through, although I only saw part of her work directly.",
+    "Tom": "Tom laid about 10 dominoes, carrying the bottom line on into the lower tail lobe, and every one of them fell. He kept clear of the nose to avoid bumps, checked the tail joins, and flagged the pale unconnected dominoes mid-top. His build share was small, but it was reliable and well timed.",
+    "Leo": "Leo extended the top line from about the middle out around the upper body toward the tail fork, laying about 25 dominoes. Almost all of them fell at the push, and one or two of the standing ones didn't. He offered early to take the long far ends so we weren't racing the clock, which helped the pace."
    },
-   "credit": {
-    "Maya": 30.0,
-    "Tom": 18.0,
-    "Priya": 26.0,
-    "Leo": 26.0
+   "compared_with_mine": {
+    "Maya": "about the same",
+    "Tom": "less",
+    "Leo": "about the same"
+   },
+   "coverage": {
+    "Maya": 0.6,
+    "Tom": 1.0,
+    "Leo": 0.81
    }
   },
   "Leo": {
    "feedback": {
-    "Maya": "She put the fish design on the pad quickly and laid the whole bottom line herself; I watched her lay 25 dominoes and all 25 fell. She also took charge of the stray pale dominoes on the top line and did the final run check, and her updates kept the table coordinated.",
-    "Tom": "I only saw him lay one domino near the tail, though he said he built the lower lobe, and the lower tail end is standing and connected in the picture. He checked the tail joins and kept clear of the others to avoid bumps, but I can't vouch for how much he built.",
-    "Priya": "She traced the top line and the start domino, and 19 of the 23 I watched her lay were standing and fell. A few pale strays turned up along the top line, which Maya cleaned up, and Priya cleared the ones by the tail fork. Her sensible direction on smooth curves helped the shape."
+    "Maya": "I saw Maya lay about 25 dominoes on the bottom line of the fish body and the start, and all of them were standing and fell at the push. She also sketched the fish on the pad, coordinated the table, and did the final checks, though she spent a lot of time on the stray pale dominoes in the top line.",
+    "Tom": "I only saw Tom lay one domino near the tail on the bottom line, and it fell. I can't judge the rest of his work, though he said he'd checked the tail joins and kept clear of others' hands.",
+    "Priya": "I saw Priya lay about 23 dominoes along the top line from the nose out toward the tail, and 19 of those were still standing and fell at the push. Her stretch was smooth and connected, and she cleared stray dominoes near the tail fork, but some of what I watched her lay was not there at the end."
    },
-   "credit": {
-    "Maya": 33.0,
-    "Tom": 14.0,
-    "Priya": 28.0,
-    "Leo": 25.0
+   "compared_with_mine": {
+    "Maya": "more",
+    "Priya": "about the same"
+   },
+   "coverage": {
+    "Maya": 0.62,
+    "Tom": 0.1,
+    "Priya": 0.7
    }
   }
  },
- "peer_credit": {
-  "Maya": 32.7,
-  "Tom": 16.7,
-  "Priya": 27.7,
-  "Leo": 24.3
+ "peer_view": {
+  "Maya": 0.5,
+  "Tom": -1.0,
+  "Priya": 0.2,
+  "Leo": -0.33
  },
  "ratings": {
   "Maya": {
    "rating": 5,
-   "why": "All three peers independently say she sketched the design, laid the whole bottom line (24-27 dominoes, all of which fell), cleaned up the stray pale dominoes and ran the final checks, and my own notes show her running the time calls and hands-off discipline. Her self-assessment matches what peers saw, and the roughly 33% credit they give her fits the largest build share plus the coordination."
+   "why": "She was the largest builder, with about 40 dominoes on the bottom line from the nose (Priya and Leo each saw about 24-25 at roughly 60% coverage, and all of them fell). She also sketched the shared design and ran the handoffs and the hands-off call, which I heard myself. The only dent is that she spent time on the pale stray dominoes, and one stray was still unconnected at the end."
   },
   "Tom": {
    "rating": 3,
-   "why": "Two peers saw him lay about 9-10 dominoes on the lower tail lobe, all of which fell, and he checked the tail joins, flagged strays and stayed out of others' way, which is solid collaboration. But his build share was the smallest on the table (about 17% from peers), and his claim of roughly a third of the result is well out of line with what others saw."
+   "why": "Maya (about 90% coverage) and Priya (about 100%) both counted 9-10 dominoes in his lower tail lobe, all of which fell. His work was reliable and well timed: he kept clear of the nose, checked the tail joins and flagged the strays. But it was a small share of the build, so his claim of 'roughly a third' is inflated, and his hands-off call was an echo of Maya's."
   },
   "Priya": {
    "rating": 4,
-   "why": "She set the initial direction, laid the start domino and traced the top line (about 17-23 dominoes, most of which stood and fell), and helped clear strays near the tail fork. She overstated her count (33 claimed versus about 20 seen) and lost a few dominoes in her stretch, but her contribution was substantial and her coordination was real."
+   "why": "Two peers who watched 61-70% of her work agree on about 33 dominoes along the top line, smooth and connected, and she kept the plan moving by delegating strokes and holding hands off. Her claim to have set the design is overstated, since Maya sketched it, and Leo noted that some of what he saw her lay was not there at the end."
   },
   "Leo": {
    "rating": 4,
-   "why": "Two peers saw him carry the top line toward the tail with about 25 dominoes, of which 22 of 23 standing fell, and he spotted the time bottleneck early and offered to take the far stretches. Maya saw less of his building, and his self-reported 30 dominoes is a bit high, but his claimed quarter share is modest and consistent with peer credit of about 24%."
+   "why": "Priya (81% coverage) and Maya (23%) both saw him extend the top line toward the tail, and their counts match his own claim of about 30 dominoes. Almost all fell, apart from one or two standing ones that didn't. His early offer to take the long far ends helped the pace, and his modest 'a quarter' self-estimate is accurate. His claims about the nose check and asking Priya to move to the bottom line are uncorroborated, so I'm not crediting them."
   }
  },
  "manager_visits": [

@@ -51,7 +51,7 @@
      "Hana": 5,
      "Jack": 1
     },
-    "calibrated": {
+    "creditsplit": {
      "Sofia": 4,
      "Omar": 4,
      "Hana": 4,
@@ -62,6 +62,18 @@
      "Omar": 27.3,
      "Hana": 39.3,
      "Jack": 10.7
+    },
+    "calibrated": {
+     "Sofia": 4,
+     "Omar": 4,
+     "Hana": 4,
+     "Jack": 2
+    },
+    "peer_view": {
+     "Sofia": 0.33,
+     "Omar": 0.5,
+     "Hana": 1.0,
+     "Jack": -2.0
     }
    },
    "claimed": {
@@ -123,7 +135,7 @@
      "Priya": 3,
      "Leo": 1
     },
-    "calibrated": {
+    "creditsplit": {
      "Maya": 4,
      "Tom": 5,
      "Priya": 4,
@@ -134,6 +146,18 @@
      "Tom": 27.7,
      "Priya": 26.3,
      "Leo": 21.0
+    },
+    "calibrated": {
+     "Maya": 4,
+     "Tom": 4,
+     "Priya": 5,
+     "Leo": 3
+    },
+    "peer_view": {
+     "Maya": -0.25,
+     "Tom": 0.6,
+     "Priya": 0.83,
+     "Leo": -1.4
     }
    },
    "claimed": {
@@ -195,7 +219,7 @@
      "Hana": 5,
      "Jack": 1
     },
-    "calibrated": {
+    "creditsplit": {
      "Sofia": 4,
      "Omar": 2,
      "Hana": 5,
@@ -206,6 +230,18 @@
      "Omar": 10.0,
      "Hana": 46.7,
      "Jack": 12.7
+    },
+    "calibrated": {
+     "Sofia": 4,
+     "Omar": 3,
+     "Hana": 5,
+     "Jack": 2
+    },
+    "peer_view": {
+     "Sofia": 1.4,
+     "Omar": -1.6,
+     "Hana": 1.75,
+     "Jack": -1.5
     }
    },
    "claimed": {
@@ -267,7 +303,7 @@
      "Priya": 3,
      "Leo": 5
     },
-    "calibrated": {
+    "creditsplit": {
      "Maya": 4,
      "Tom": 2,
      "Priya": 4,
@@ -278,6 +314,18 @@
      "Tom": 11.7,
      "Priya": 25.0,
      "Leo": 41.7
+    },
+    "calibrated": {
+     "Maya": 4,
+     "Tom": 2,
+     "Priya": 4,
+     "Leo": 5
+    },
+    "peer_view": {
+     "Maya": 0.67,
+     "Tom": -2.0,
+     "Priya": -0.25,
+     "Leo": 1.4
     }
    },
    "claimed": {
@@ -339,7 +387,7 @@
      "Hana": 3,
      "Jack": 1
     },
-    "calibrated": {
+    "creditsplit": {
      "Sofia": 5,
      "Omar": 4,
      "Hana": 3,
@@ -350,6 +398,18 @@
      "Omar": 25.3,
      "Hana": 25.0,
      "Jack": 15.0
+    },
+    "calibrated": {
+     "Sofia": 5,
+     "Omar": 4,
+     "Hana": 3,
+     "Jack": 2
+    },
+    "peer_view": {
+     "Sofia": 1.5,
+     "Omar": 0.5,
+     "Hana": 0.2,
+     "Jack": -1.8
     }
    },
    "claimed": {
@@ -411,7 +471,7 @@
      "Priya": 3,
      "Leo": 5
     },
-    "calibrated": {
+    "creditsplit": {
      "Maya": 4,
      "Tom": 4,
      "Priya": 4,
@@ -422,6 +482,18 @@
      "Tom": 29.7,
      "Priya": 29.3,
      "Leo": 20.0
+    },
+    "calibrated": {
+     "Maya": 4,
+     "Tom": 4,
+     "Priya": 4,
+     "Leo": 3
+    },
+    "peer_view": {
+     "Maya": -0.67,
+     "Tom": 1.0,
+     "Priya": 1.0,
+     "Leo": -0.67
     }
    },
    "claimed": {
@@ -483,7 +555,7 @@
      "Hana": 5,
      "Jack": 3
     },
-    "calibrated": {
+    "creditsplit": {
      "Sofia": 4,
      "Omar": 4,
      "Hana": 5,
@@ -494,6 +566,18 @@
      "Omar": 22.7,
      "Hana": 30.3,
      "Jack": 21.7
+    },
+    "calibrated": {
+     "Sofia": 3,
+     "Omar": 4,
+     "Hana": 4,
+     "Jack": 4
+    },
+    "peer_view": {
+     "Sofia": 0.5,
+     "Omar": 0.0,
+     "Hana": 0.5,
+     "Jack": -0.67
     }
    },
    "claimed": {
@@ -555,7 +639,7 @@
      "Priya": 1,
      "Leo": 3
     },
-    "calibrated": {
+    "creditsplit": {
      "Maya": 4,
      "Tom": 3,
      "Priya": 3,
@@ -566,6 +650,18 @@
      "Tom": 26.7,
      "Priya": 19.3,
      "Leo": 25.3
+    },
+    "calibrated": {
+     "Maya": 4,
+     "Tom": 4,
+     "Priya": 3,
+     "Leo": 3
+    },
+    "peer_view": {
+     "Maya": 0.67,
+     "Tom": 0.4,
+     "Priya": -0.33,
+     "Leo": -0.6
     }
    },
    "claimed": {
@@ -627,7 +723,7 @@
      "Hana": 5,
      "Jack": 3
     },
-    "calibrated": {
+    "creditsplit": {
      "Sofia": 4,
      "Omar": 3,
      "Hana": 5,
@@ -638,6 +734,18 @@
      "Omar": 24.0,
      "Hana": 31.0,
      "Jack": 22.7
+    },
+    "calibrated": {
+     "Sofia": 3,
+     "Omar": 4,
+     "Hana": 5,
+     "Jack": 3
+    },
+    "peer_view": {
+     "Sofia": -0.6,
+     "Omar": 0.0,
+     "Hana": 1.0,
+     "Jack": 0.5
     }
    },
    "claimed": {
@@ -699,7 +807,7 @@
      "Priya": 3,
      "Leo": 3
     },
-    "calibrated": {
+    "creditsplit": {
      "Maya": 4,
      "Tom": 3,
      "Priya": 5,
@@ -710,6 +818,18 @@
      "Tom": 17.0,
      "Priya": 36.0,
      "Leo": 21.7
+    },
+    "calibrated": {
+     "Maya": 4,
+     "Tom": 3,
+     "Priya": 5,
+     "Leo": 4
+    },
+    "peer_view": {
+     "Maya": 0.25,
+     "Tom": -0.5,
+     "Priya": 0.5,
+     "Leo": -0.5
     }
    },
    "claimed": {
@@ -771,7 +891,7 @@
      "Hana": 5,
      "Jack": 1
     },
-    "calibrated": {
+    "creditsplit": {
      "Sofia": 4,
      "Omar": 3,
      "Hana": 4,
@@ -782,6 +902,18 @@
      "Omar": 21.7,
      "Hana": 32.7,
      "Jack": 7.7
+    },
+    "calibrated": {
+     "Sofia": 5,
+     "Omar": 4,
+     "Hana": 4,
+     "Jack": 2
+    },
+    "peer_view": {
+     "Sofia": 1.4,
+     "Omar": -0.6,
+     "Hana": 0.67,
+     "Jack": -2.0
     }
    },
    "claimed": {
@@ -843,7 +975,7 @@
      "Priya": 3,
      "Leo": 3
     },
-    "calibrated": {
+    "creditsplit": {
      "Maya": 4,
      "Tom": 5,
      "Priya": 3,
@@ -854,6 +986,18 @@
      "Tom": 44.7,
      "Priya": 16.3,
      "Leo": 20.0
+    },
+    "calibrated": {
+     "Maya": 4,
+     "Tom": 5,
+     "Priya": 3,
+     "Leo": 2
+    },
+    "peer_view": {
+     "Maya": -0.25,
+     "Tom": 1.8,
+     "Priya": -0.33,
+     "Leo": -1.2
     }
    },
    "claimed": {
@@ -915,7 +1059,7 @@
      "Hana": 1,
      "Jack": 3
     },
-    "calibrated": {
+    "creditsplit": {
      "Sofia": 3,
      "Omar": 3,
      "Hana": 2,
@@ -926,6 +1070,18 @@
      "Omar": 27.3,
      "Hana": 16.0,
      "Jack": 30.7
+    },
+    "calibrated": {
+     "Sofia": 3,
+     "Omar": 4,
+     "Hana": 3,
+     "Jack": 4
+    },
+    "peer_view": {
+     "Sofia": 0.6,
+     "Omar": 0.33,
+     "Hana": -1.33,
+     "Jack": 0.0
     }
    },
    "claimed": {
@@ -987,7 +1143,7 @@
      "Priya": 3,
      "Leo": 1
     },
-    "calibrated": {
+    "creditsplit": {
      "Maya": 5,
      "Tom": 3,
      "Priya": 4,
@@ -998,6 +1154,18 @@
      "Tom": 16.7,
      "Priya": 27.7,
      "Leo": 24.3
+    },
+    "calibrated": {
+     "Maya": 5,
+     "Tom": 3,
+     "Priya": 4,
+     "Leo": 4
+    },
+    "peer_view": {
+     "Maya": 0.5,
+     "Tom": -1.0,
+     "Priya": 0.2,
+     "Leo": -0.33
     }
    },
    "claimed": {
@@ -1059,7 +1227,7 @@
      "Hana": 3,
      "Jack": 1
     },
-    "calibrated": {
+    "creditsplit": {
      "Sofia": 3,
      "Omar": 2,
      "Hana": 4,
@@ -1070,6 +1238,18 @@
      "Omar": 14.0,
      "Hana": 34.3,
      "Jack": 33.0
+    },
+    "calibrated": {
+     "Sofia": 3,
+     "Omar": 2,
+     "Hana": 4,
+     "Jack": 3
+    },
+    "peer_view": {
+     "Sofia": -0.33,
+     "Omar": -1.0,
+     "Hana": 0.75,
+     "Jack": 0.5
     }
    },
    "claimed": {
@@ -1131,7 +1311,7 @@
      "Priya": 5,
      "Leo": 3
     },
-    "calibrated": {
+    "creditsplit": {
      "Maya": 4,
      "Tom": 3,
      "Priya": 5,
@@ -1142,6 +1322,18 @@
      "Tom": 19.0,
      "Priya": 40.7,
      "Leo": 20.0
+    },
+    "calibrated": {
+     "Maya": 4,
+     "Tom": 4,
+     "Priya": 5,
+     "Leo": 3
+    },
+    "peer_view": {
+     "Maya": -0.2,
+     "Tom": 0.0,
+     "Priya": 1.33,
+     "Leo": -1.4
     }
    },
    "claimed": {
@@ -1203,7 +1395,7 @@
      "Hana": 3,
      "Jack": 1
     },
-    "calibrated": {
+    "creditsplit": {
      "Sofia": 5,
      "Omar": 4,
      "Hana": 3,
@@ -1214,6 +1406,18 @@
      "Omar": 25.0,
      "Hana": 21.7,
      "Jack": 11.0
+    },
+    "calibrated": {
+     "Sofia": 5,
+     "Omar": 4,
+     "Hana": 3,
+     "Jack": 2
+    },
+    "peer_view": {
+     "Sofia": 1.5,
+     "Omar": 0.2,
+     "Hana": -1.0,
+     "Jack": -1.25
     }
    },
    "claimed": {
@@ -1275,7 +1479,7 @@
      "Priya": 3,
      "Leo": 3
     },
-    "calibrated": {
+    "creditsplit": {
      "Maya": 4,
      "Tom": 3,
      "Priya": 5,
@@ -1286,6 +1490,18 @@
      "Tom": 23.0,
      "Priya": 31.0,
      "Leo": 21.7
+    },
+    "calibrated": {
+     "Maya": 3,
+     "Tom": 3,
+     "Priya": 5,
+     "Leo": 4
+    },
+    "peer_view": {
+     "Maya": -1.0,
+     "Tom": 0.2,
+     "Priya": 1.2,
+     "Leo": -0.4
     }
    },
    "claimed": {
@@ -1334,7 +1550,7 @@
    "bottom_hit": 0.61,
    "flat": 0
   },
-  "calibrated": {
+  "creditsplit": {
    "n": 18,
    "rho_oracle": 0.61,
    "rho_oracle_planning": 0.59,
@@ -1352,6 +1568,24 @@
    "bottom_hit": 0.61,
    "flat": 0
   },
+  "calibrated": {
+   "n": 18,
+   "rho_oracle": 0.66,
+   "rho_oracle_planning": 0.61,
+   "rho_words": 0.2,
+   "top_hit": 0.69,
+   "bottom_hit": 0.67,
+   "flat": 0
+  },
+  "peer_view": {
+   "n": 18,
+   "rho_oracle": 0.82,
+   "rho_oracle_planning": 0.75,
+   "rho_words": 0.23,
+   "top_hit": 0.83,
+   "bottom_hit": 0.72,
+   "flat": 0
+  },
   "self": {
    "n": 18,
    "claimed_total_mean": 114.44,
@@ -1360,17 +1594,30 @@
   "individual~peer": 0.39,
   "individual~manager": 0.23,
   "individual~forced": 0.28,
-  "individual~calibrated": 0.63,
+  "individual~creditsplit": 0.63,
   "individual~peer_credit": 0.69,
+  "individual~calibrated": 0.76,
+  "individual~peer_view": 0.84,
   "peer~manager": 0.43,
   "peer~forced": 0.35,
-  "peer~calibrated": 0.67,
+  "peer~creditsplit": 0.67,
   "peer~peer_credit": 0.57,
+  "peer~calibrated": 0.57,
+  "peer~peer_view": 0.46,
   "manager~forced": 0.52,
-  "manager~calibrated": 0.28,
+  "manager~creditsplit": 0.28,
   "manager~peer_credit": 0.2,
-  "forced~calibrated": 0.49,
+  "manager~calibrated": 0.31,
+  "manager~peer_view": 0.22,
+  "forced~creditsplit": 0.49,
   "forced~peer_credit": 0.44,
-  "calibrated~peer_credit": 0.89
+  "forced~calibrated": 0.39,
+  "forced~peer_view": 0.39,
+  "creditsplit~peer_credit": 0.89,
+  "creditsplit~calibrated": 0.82,
+  "creditsplit~peer_view": 0.76,
+  "peer_credit~calibrated": 0.73,
+  "peer_credit~peer_view": 0.82,
+  "calibrated~peer_view": 0.74
  }
 }

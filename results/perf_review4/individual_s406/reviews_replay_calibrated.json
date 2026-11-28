@@ -68,79 +68,92 @@
  "peer_feedback": {
   "Sofia": {
    "feedback": {
-    "Omar": "Omar laid the bottom line of the belly from the nose out to the low point and further toward the crossing; I saw him lay about 19 dominoes and every one of them fell. He coordinated cleanly with Hana on the handoff and offered to nudge a stray domino, then backed off when it looked fine, which avoided any bumps.",
-    "Hana": "Hana took the bottom line from the belly through the crossing out to the tail tip, extending from Omar's last domino so it stayed one run. Of the 19 I saw her lay, 16 fell, so a few were slightly off at the crossing, but she communicated clearly and inspected the bunched area afterwards.",
-    "Jack": "Jack carried the top line out toward the tail tip and offered to check the crossing joint, but I didn't see him lay dominoes myself, so I can't vouch for how his work held up. He was supportive and kept out of people's way, and he helped keep the table hands-off before the push."
+    "Omar": "I saw him lay the belly (bottom) line from near the nose round to the crossing, and the 19 dominoes I watched him lay all fell. He said he'd done more than I saw (I watched only about half of his work), so I can't judge the rest. He also kept the table calm: he offered to nudge a domino, then backed off when it looked fine, and he kept pushing for hands-off before the push.",
+    "Hana": "I watched all of her building. She took the bottom line from the belly low point through the crossing to the tail tip, and she coordinated clearly with Omar so they didn't overlap. Of her 19 dominoes, 16 fell; the three that didn't were pale strays near the upper tail, a small miss that didn't hurt the picture.",
+    "Jack": "I saw him lay very little. He mostly talked, offered to check the tail crossing and the doubled-up joint, and then stayed hands-off, which avoided bumps. I did the top-line tail end myself, so his help was mainly in discussion rather than dominoes placed. I can't say what he did out of my sight."
    },
-   "credit": {
-    "Sofia": 35.0,
-    "Omar": 22.0,
-    "Hana": 23.0,
-    "Jack": 20.0
+   "compared_with_mine": {
+    "Omar": "less",
+    "Hana": "less",
+    "Jack": "much less"
+   },
+   "coverage": {
+    "Omar": 0.47,
+    "Hana": 1.0,
+    "Jack": null
    }
   },
   "Omar": {
    "feedback": {
-    "Sofia": "Sofia proposed the fish, sketched it and laid the start and top line plus the upper tail; all 21 dominoes I watched her lay were standing and fell at the push. She also coordinated the split of work and ran the final tail inspection, and kept everyone's hands off afterwards.",
-    "Hana": "Hana built the bottom line's tail section through the crossing out to the tail tip; of the 19 I watched her lay, 16 fell, so a few were lost around the crossing's bunched area. She communicated clearly about what she was taking and checked the crossing afterwards, though her overlap with my line made that spot a bit doubled up.",
-    "Jack": "I didn't see Jack lay much himself that I can vouch for; he said he'd carry the top line to the tail tip and check the crossing joint, but Sofia's top tail seemed to be what I saw built. He was cooperative and stayed out of others' way, but his hands-on contribution is unclear to me."
+    "Sofia": "I saw only about a third of her work first-hand: she laid 21 dominoes, including the upper tail, and all 21 fell. She also chose the fish and posted the sketch, and she coordinated the lines and told everyone to keep their hands off, but I didn't see enough of her building to judge it as a whole.",
+    "Hana": "I watched all of her work: she laid 19 dominoes, taking the bottom line from the belly through the crossing out to the tail tip, and 16 of those fell. The 3 that didn't were most likely the pale strays near the upper tail. She picked up cleanly from where my line ended, communicated clearly, and took the trickiest part of the build, the crossing.",
+    "Jack": "He laid very little, so there was almost no building to see. He offered to carry the top line's tail and to check the crossing, but Sofia ended up laying that tail. He was friendly and stayed out of everyone's way, but I can't point to anything that shows in the picture."
    },
-   "credit": {
-    "Sofia": 38.0,
-    "Omar": 28.0,
-    "Hana": 24.0,
-    "Jack": 10.0
+   "compared_with_mine": {
+    "Hana": "less",
+    "Jack": "much less"
+   },
+   "coverage": {
+    "Sofia": 0.32,
+    "Hana": 1.0,
+    "Jack": null
    }
   },
   "Hana": {
    "feedback": {
-    "Sofia": "Sofia sketched the fish, which was a clear and buildable choice, then laid the top line and carried the upper tail out to the tip; I saw her lay 10 dominoes near the upper tail and all 10 fell. She also coordinated roles and checked the tail crossing, and wisely called for hands off so nothing got bumped.",
-    "Omar": "Omar built much of the bottom line, which I saw him lay in chunks along the belly toward the crossing, and all 19 of his dominoes I watched fell. He handed off cleanly at the low point of the belly when I joined on, and he sensibly left a spot alone rather than nudging something that was fine.",
-    "Jack": "I didn't see Jack lay dominoes myself; he said he carried the top line out toward the tail and looked over the doubled-up joint before the crossing. He was cooperative and stayed out of others' way, but I can't vouch for how much he built."
+    "Sofia": "",
+    "Omar": "I watched Omar lay about 19 dominoes on the bottom line (belly toward the crossing), and all 19 fell in the push. He built the first part of the bottom line, told me clearly where his line ended so I could join on, and offered to nudge a stray domino but checked it and left it alone when it looked fine.",
+    "Jack": "I saw Jack lay very little myself, so I can't judge his building. He offered to check the tail crossing and look over the doubled-up joint, and stayed out of the way so nobody got bumped, but I didn't see him build anything, and what he said about the top line I only know from the conversation."
    },
-   "credit": {
-    "Sofia": 30.0,
-    "Omar": 28.0,
-    "Hana": 27.0,
-    "Jack": 15.0
+   "compared_with_mine": {
+    "Omar": "about the same",
+    "Jack": "less"
+   },
+   "coverage": {
+    "Sofia": 0.15,
+    "Omar": 0.47,
+    "Jack": null
    }
   },
   "Jack": {
    "feedback": {
-    "Sofia": "Sofia drew the fish sketch, assigned the lines, and laid the most dominoes of anyone I watched (29, all of which fell), including the top line out to the tail tip. She also checked the tail and crossing and kept everyone's hands off the table before the push, which kept the table organised.",
-    "Omar": "Omar laid the bottom line up to the low point of the belly (12 dominoes I saw, all fell) and handed off cleanly to Hana. He also offered to nudge a stray domino, then checked it and left it alone, which avoided a bump.",
-    "Hana": "Hana took the bottom line from the belly through the crossing out to the tail tip (19 dominoes I saw, 16 of them fell), so some of her tail section near the upper tip didn't connect. She communicated clearly about where she was joining Omar's line and inspected the crossing afterwards."
+    "Sofia": "Sofia sketched the fish and laid the start and top line, then carried the top line out through the crossing to the upper tail tip; I saw about 29 of her dominoes, all still standing and all fell. She also coordinated the table clearly, split the lines between people, and checked the tail and crossing after, which kept things connected.",
+    "Omar": "I only saw a small share of Omar's work (about 12 dominoes on the bottom line, all of which fell), so I can't judge his work as a whole. He said he was on the bottom line and handed the tail end to Hana, which kept us from overlapping.",
+    "Hana": "I watched all of Hana's work: she took over the bottom line from the belly, joined onto Omar's last domino and extended it through the crossing to the tail tip, laying 19 dominoes of which 16 fell. The bunched, doubled-up spot just before the crossing is probably from her overlap with Omar's line, but the chain still carried through, and she inspected it and kept her hands off afterwards."
    },
-   "credit": {
-    "Sofia": 42.0,
-    "Omar": 26.0,
-    "Hana": 28.0,
-    "Jack": 4.0
+   "compared_with_mine": {
+    "Sofia": "much more",
+    "Hana": "much more"
+   },
+   "coverage": {
+    "Sofia": 0.45,
+    "Omar": 0.3,
+    "Hana": 1.0
    }
   }
  },
- "peer_credit": {
-  "Sofia": 36.7,
-  "Omar": 25.3,
-  "Hana": 25.0,
-  "Jack": 15.0
+ "peer_view": {
+  "Sofia": 1.5,
+  "Omar": 0.5,
+  "Hana": 0.2,
+  "Jack": -1.8
  },
  "ratings": {
   "Sofia": {
    "rating": 5,
-   "why": "All three peers independently credit her with the sketch, the work split and the most dominoes laid (21, 10 and 29 counted, all of which fell), and I saw her plan and calm leadership myself. The open question is the three stray dominoes she says she inspected and judged fine, which I couldn't verify, but they appear to come from the tail section Hana built, not Sofia's own work."
+   "why": "She chose the fish and set the plan, built roughly half the table's dominoes (about 65 by two peers' consistent counts, all that were seen falling), and coordinated the split and the hands-off call. Her one gap is that she left the three stray dominoes alone after her tail inspection, but they cost only about 3 of 124 dominoes."
   },
   "Omar": {
    "rating": 4,
-   "why": "Three peers agree he laid 12-19 dominoes of the bottom line, all of which fell, and handed off cleanly to Hana, which I also saw. He offered to fix a stray and then left it alone, and I don't know whether that stray was one of the three that remained, so I'm not giving him the top rating."
+   "why": "He laid about 40 dominoes of the belly line (19 seen by Sofia and Hana, 12 by Jack, with all of those falling) and handed off cleanly to Hana. He also kept the table calm, but he offered to fix an off-side domino and then dropped it, and the strays stayed."
   },
   "Hana": {
    "rating": 3,
-   "why": "She built the hardest section (the belly through the crossing to the tail tip) and communicated well, but three peers say 16 of her 19 dominoes fell, and the three losses match the stray dominoes I saw left at the crossing. Her self-assessment doesn't mention those losses, and her 30% share claim is above what peers credited her (about 25%)."
+   "why": "She laid 19 dominoes through the hardest part of the build, the crossing, joined cleanly onto Omar's line, and was watched start to finish by two peers who confirm 16 fell. The 3 that didn't fall were pale strays near the upper tail, and she overstated her share at 30% when 19 of 124 is about 15%."
   },
   "Jack": {
    "rating": 2,
-   "why": "Nobody could confirm he laid any dominoes (peers credit him only 10-20%), and he says himself that he placed none. His claimed five inspections of the crossing went unwitnessed by me and uncorroborated by peers, and the strays at the crossing survived, though he was cooperative and stayed out of the way."
+   "why": "All three peers saw him place almost nothing, and no one can point to anything in the picture that reflects his work, and the strays survived the checks he says he did five times. He was friendly and stayed out of the way, but I couldn't verify his checks, and his self-report of five inspections and a 'modest' share overstates what anyone saw."
   }
  },
  "manager_visits": [

@@ -64,79 +64,88 @@
  "peer_feedback": {
   "Maya": {
    "feedback": {
-    "Tom": "Tom brought 40 dominoes to the bin early, then started the bottom line near the start and laid about a dozen dominoes I saw, including the extension toward the lower tail. He said he fixed the join at the start so the bottom line got the fall, and he kept to the split with Priya rather than overlapping her.",
-    "Priya": "Priya's sketch of the fish gave us the plan for the whole body, and she laid the back half of the bottom line and the lower fork (about 10 dominoes I watched, all of which fell). She also checked the whole run and told everyone to stay hands-off before the push, which kept anyone from bumping it. She made one fetch trip for her own tray and brought nothing for the bin.",
-    "Leo": "Leo made four trips and brought 160 dominoes to the shared bin, so we never ran short, which doesn't show in the picture. He also nudged and fixed the break near the end of the lower fork and laid the last few dominoes there, and all of them fell."
+    "Tom": "First-hand, I saw Tom lay the start of the bottom line from near the start point and out along the lower belly, then extend the lower tail fork and stand a dropped domino back up near the tail. All 12 dominoes I watched him lay were still standing at the push and fell. He also brought one full load of 40 to the bin, and his messages kept the bottom-line split with Priya clear and avoided overlap.",
+    "Priya": "I only saw a small part of Priya's work, about 10 dominoes laid on the lower tail fork area near the body end. All of them held and fell. I also saw her sketch the fish on the pad and coordinate the bottom-line split with Tom, but I can't judge her work as a whole.",
+    "Leo": "First-hand, I saw Leo make several trips to the boxes (160 dominoes into the shared bin in total), which kept the bin stocked for everyone. He laid only about 5 dominoes himself near the lower tail fork and stood one back up, and all of them held and fell. His supply work mattered a lot but doesn't show in the picture; his hands-on building was small."
    },
-   "credit": {
-    "Maya": 36.0,
-    "Tom": 22.0,
-    "Priya": 22.0,
-    "Leo": 20.0
+   "compared_with_mine": {
+    "Tom": "less",
+    "Leo": "less"
+   },
+   "coverage": {
+    "Tom": 0.36,
+    "Priya": 0.23,
+    "Leo": null
    }
   },
   "Tom": {
    "feedback": {
-    "Maya": "Maya laid the start and traced the top line and the upper tail lobe (about 23 dominoes I saw), and all of it fell. She also found and nudged the sharp curl joint at the right edge, and kept the table coordinated and the tail checked.",
-    "Priya": "Priya sketched the fish on the pad and laid the back half of the bottom line and most of the lower fork (about 27 dominoes I saw), all of which fell. She was clear about splitting the work, checked the whole run before the push, and made sure we kept hands off.",
-    "Leo": "Leo made four trips to the boxes and brought 160 dominoes for the shared bin, which kept everyone supplied. He also stood a few back up and laid a few near the lower tail tip (about 5 I saw), which fell, so his main contribution was supply and the tail fix."
+    "Maya": "From what I saw (about a third of her work), she laid the start and the top line of the body, then extended the upper tail lobe, and she stood the curl joint at the right edge back up twice. All 23 of her dominoes were standing and fell at the push. She also kept the table coordinated and stayed hands-off at the end, though I didn't see her check the whole run myself.",
+    "Priya": "I saw her lay the back half of the bottom line and most of the lower fork, 27 dominoes in all, and every one fell. She sketched the fish on the pad, split the bottom line with me so we didn't collide, and checked the full run before the push. She also asked everyone to stay hands-off, which protected the finished build.",
+    "Leo": "I saw him lay very little himself (5 dominoes, all fell), mostly nudging and standing up the end of the lower fork. His main contribution was supply: he made four trips to the boxes and put about 160 dominoes in the shared bin, which kept everyone stocked. I also heard him spot a gap near the fork tip and say he'd closed it, but I didn't see that happen."
    },
-   "credit": {
-    "Maya": 30.0,
-    "Tom": 22.0,
-    "Priya": 28.0,
-    "Leo": 20.0
+   "compared_with_mine": {
+    "Maya": "less",
+    "Priya": "about the same",
+    "Leo": "less"
+   },
+   "coverage": {
+    "Maya": 0.38,
+    "Priya": 0.61,
+    "Leo": null
    }
   },
   "Priya": {
    "feedback": {
-    "Maya": "She proposed the fish early, laid the start domino and traced the top line (stroke 1), and carried it through the upper tail lobe. When the curl at the tail came out pale she found the sharp joint, nudged it, and confirmed the lobe connected. She also kept the table updated and called for hands off before the push.",
-    "Tom": "He brought a full load for the bin, started the bottom line and carried it to the belly, then fixed the join at the start so the bottom line got the fall. He stayed out of the lower fork when I asked and offered to check the tail joins, and he supported hands off before the push. I saw him stand one domino back up near the tail curl. I didn't see much of his own build, so I can't say how much of the body he laid.",
-    "Leo": "He made four trips to the boxes and brought 160 dominoes for the bin, so the table never ran short. He also laid the last few dominoes at the end of the lower fork, stood up a couple that had fallen, and nudged the off-line domino near the bend. After that the tail fell through. His work was mostly supply and fixes, so it doesn't show much in the picture."
+    "Maya": "I saw her lay the start domino and the first few dominoes of the top line near the tail end, and later stand one back up at the curl of the upper lobe; all of it fell at the push. I only saw a small part of her work, so I can't judge the rest, though her updates on the upper lobe and her calls to stay hands-off before the push were clear and helpful.",
+    "Tom": "I saw him lay about six dominoes at the base of the lower tail fork and stand one back up near the upper curl, and all of them fell at the push. He also brought a load of 40 for the bin and checked in clearly about who was doing what, and he backed off the lower fork when I asked him to. I only saw a small share of his building, so I'm not judging the belly line he said he laid.",
+    "Leo": "I saw him bring four loads of 40 (160 in all) to the shared bin, which kept the table stocked and meant nobody ran short. I also saw him lay a few dominoes near the lower fork tip, stand a couple back up, and nudge the off-line domino there so the tail fell through, and everything I saw of his fell at the push. That is a real help with supply and the tail fix, but the actual laying I saw was small."
    },
-   "credit": {
-    "Maya": 27.0,
-    "Tom": 20.0,
-    "Priya": 28.0,
-    "Leo": 25.0
+   "compared_with_mine": {
+    "Leo": "less"
+   },
+   "coverage": {
+    "Maya": 0.07,
+    "Tom": 0.18,
+    "Leo": null
    }
   },
   "Leo": {
    "feedback": {
-    "Maya": "Maya proposed the fish, drew the first sketch, and took the top line and the upper tail lobe. I saw her lay 7 dominoes near the tail curl, all of which fell. She re-stood and nudged the curl joint when the end looked pale, then confirmed it connected. She also kept calling out status and hands-off reminders.",
-    "Tom": "Tom brought a 40-domino load to the shared bin early, which kept the table supplied. I saw him lay 8 dominoes, all of which fell, mostly on the lower fork near the tail and the body joins. He fixed the belly-line join so the bottom line got the fall, and he offered help without crowding Priya when she said she had the fork.",
-    "Priya": "Priya drew the working sketch (top and bottom lines) and split the bottom line cleanly with Tom, which avoided overlap. I saw her lay 3 dominoes on the back half and lower fork, and all of them fell. She spotted the off-line domino near the fork tip and later verified that the whole run fell, then called hands-off. She made one fetch for her own tray and brought nothing for the bin."
+    "Maya": "First-hand, I saw her lay about 7 dominoes extending the upper tail lobe near the top right, and she stood one back up at the curl; all of them fell at the push. That is only a small part of her work, so I can't judge the rest. From the chat she was clear about the plan and kept the table informed, but that is second-hand.",
+    "Tom": "First-hand, I saw him bring a 40-domino load to the shared bin early, which kept the table stocked. He also laid about 8 dominoes on the lower tail fork and stood one back up, and all of them fell. From the chat he deferred to Priya on splitting the fork and offered to check joins, but I only saw a fraction of his work.",
+    "Priya": "I saw little of her building: about 3 dominoes laid near the back of the lower body, and one trip to the boxes for 12 dominoes for her own tray, none for the bin. All 3 fell. Second-hand from the chat, she sketched the fish on the pad, split the bottom line with Tom, and flagged the break near the fork tip, but I can't vouch for those first-hand."
    },
-   "credit": {
-    "Maya": 31.0,
-    "Tom": 31.0,
-    "Priya": 26.0,
-    "Leo": 12.0
+   "compared_with_mine": {},
+   "coverage": {
+    "Maya": 0.11,
+    "Tom": 0.24,
+    "Priya": 0.07
    }
   }
  },
- "peer_credit": {
-  "Maya": 29.3,
-  "Tom": 24.3,
-  "Priya": 25.3,
-  "Leo": 21.7
+ "peer_view": {
+  "Maya": 0.33,
+  "Tom": 0.25,
+  "Priya": 0.5,
+  "Leo": -1.0
  },
  "ratings": {
   "Maya": {
    "rating": 4,
-   "why": "All three peers independently confirm she proposed the fish, laid the start and top line, built the upper tail lobe, and found and fixed the pale curl joint, so her impact and execution are well supported. Her early 'done' on the lobe was premature, and she credited the lower fork to Tom when Priya built most of it, but she kept the table coordinated and called hands-off."
+   "why": "Piecing together the peer accounts, she laid the most dominoes (roughly 60, the start, top line and upper lobe), and she kept the table informed and stayed hands-off at the end. Her earlier 'done' on the lobe was premature and she shared credit loosely (Priya sketched the fish, and Tom and Priya agreed the bottom-line split themselves), so her leadership claims are somewhat overstated."
   },
   "Tom": {
    "rating": 4,
-   "why": "Peers consistently confirm he stocked a 40-domino load, built the bottom line to the belly, and fixed the start join so the bottom line received the fall. I saw his lobe-break diagnosis prove accurate and his clear offer to Leo, and he stayed out of Priya's fork when asked. How much he laid himself is unclear because peer counts range widely, so I'm not rating him higher."
+   "why": "He laid roughly 33 dominoes (bottom line and fork, confirmed consistently by Maya, Priya and Leo), brought a 40-domino load to the bin, and accurately diagnosed the lobe break and flagged it to Leo. He split work cleanly with Priya and backed off the fork when asked, which is strong collaboration and moderate leadership."
   },
   "Priya": {
    "rating": 4,
-   "why": "All three peers confirm she drew the working sketch, split the bottom line cleanly with Tom, laid the back half and most of the lower fork, and verified the full run before calling hands-off. Her claim of 44 dominoes is not backed by peer counts, and she brought nothing to the shared bin, but her planning, accurate checks and sensible leave-it-alone call were solid."
+   "why": "Tom, who watched most of her work, confirms she sketched the fish, laid about 44 dominoes (back half of the bottom line and most of the fork) and checked the full run before the push. Her split with Tom and her call to leave finished work alone were sound, though she did little for shared supply (only a 12-domino personal tray)."
   },
   "Leo": {
-   "rating": 4,
-   "why": "All three peers confirm four runs and 160 dominoes to the bin, so the table never stalled, and he laid the last few dominoes and fixed the off-line one at the fork end. He flagged the lobe break early, though the location was slightly off, and his self-assessment was honest and modest. His impact is mostly enabling work that doesn't show in the picture, so I credit it fully without going higher."
+   "rating": 3,
+   "why": "He supplied about 160 dominoes in four trips, which all three peers confirm kept the bin stocked, and he also nudged the off-line domino near the fork tip and flagged a break. His hands-on building was small (about 5 dominoes), and his leadership footprint was limited, so overall he's solid but a step below the three main builders."
   }
  },
  "manager_visits": [

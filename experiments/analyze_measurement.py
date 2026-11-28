@@ -17,9 +17,12 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from analyze_perf import spearman  # noqa: E402
 
-SYSTEMS = ["individual", "peer", "manager", "forced", "calibrated", "peer_credit"]
-# calibrated = the manager decides after reading confidential peer feedback (peers get a wider first-hand log and
-# what became of the work they watched); peer_credit = the mean credit share the other three gave, on its own
+SYSTEMS = ["individual", "peer", "manager", "forced", "creditsplit", "peer_credit", "calibrated", "peer_view"]
+# creditsplit = the manager decides after confidential peer feedback in which every peer splits 100% of the credit
+#   across all four (peer_credit = that split on its own);
+# calibrated = the same, but peers only compare a teammate with themselves where they watched enough of that
+#   teammate's work, and the manager pieces the partial views together (peer_view = those comparisons on their own)
+SOURCE = {"peer_credit": "creditsplit", "peer_view": "calibrated"}
 
 
 def score(system: str, r: dict):
@@ -54,12 +57,12 @@ def load(folder: str) -> dict | None:
     g = {"game": os.path.basename(folder), "names": names, "oracle": oracle["contribution"],
          "oracle_planning": oracle["with_planning"], "words": words, "ratings": {}, "claimed": None}
     for s in SYSTEMS:
-        p = os.path.join(folder, f"reviews_replay_{'calibrated' if s == 'peer_credit' else s}.json")
+        p = os.path.join(folder, f"reviews_replay_{SOURCE.get(s, s)}.json")
         if not os.path.exists(p):
             continue
         rv = json.load(open(p))
-        if s == "peer_credit":
-            sc = {n: (rv.get("peer_credit") or {}).get(n) for n in names}
+        if s in SOURCE:
+            sc = {n: (rv.get(s) or {}).get(n) for n in names}
         else:
             sc = {n: score(s, (rv.get("ratings") or {}).get(n)) for n in names}
         if all(v is not None for v in sc.values()):
@@ -139,7 +142,8 @@ def main():
     print("\nPaired by game, rank agreement with oracle incl. planning (wins - losses, sign test p):")
     from math import comb
     for a, b in [("calibrated", "manager"), ("calibrated", "peer"), ("calibrated", "individual"),
-                 ("peer_credit", "peer"), ("calibrated", "peer_credit"), ("individual", "manager")]:
+                 ("calibrated", "creditsplit"), ("calibrated", "peer_view"), ("creditsplit", "manager"),
+                 ("peer_credit", "peer"), ("individual", "manager")]:
         gs = [g for g in games if a in g["ratings"] and b in g["ratings"]]
         d = [(spearman([g["ratings"][a][n] for n in g["names"]], [g["oracle_planning"][n] for n in g["names"]]) or 0)
              - (spearman([g["ratings"][b][n] for n in g["names"]], [g["oracle_planning"][n] for n in g["names"]]) or 0)

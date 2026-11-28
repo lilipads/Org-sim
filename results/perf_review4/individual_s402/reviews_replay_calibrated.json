@@ -64,79 +64,94 @@
  "peer_feedback": {
   "Sofia": {
    "feedback": {
-    "Omar": "Omar laid the upper tail, about 31 dominoes, and I watched it light up and carry through to the loop. 29 of them fell, and he kept it steady and stayed hands-off at the end so nothing got bumped.",
-    "Hana": "Hana set the fish plan and assigned strokes. She laid the start and the top of the body, and she kept working the crossing and the loop, relaying the lower tail after Jack's version failed to catch. The loop at the bottom right never connected despite repeated bridges, but her body work carried a lot of the picture and she kept the table coordinated.",
-    "Jack": "Jack started the lower tail early, about 16 dominoes, but none of his dominoes were standing at the push, since Hana lifted and relaid that tail when it wouldn't catch at the crossing. His support in chat was friendly, but I didn't see him contribute standing work or fix anything that held."
+    "Omar": "I watched Omar lay the upper tail (stroke 3) from the crossing around the top of the tail loop. It stayed connected and lit, and 29 of his 31 dominoes fell. He also stood one back up near the loop and kept clear of the crowded crossing once the fish was lit, which helped.",
+    "Hana": "I watched Hana lay the start domino and the top of the body, close a gap near the nose, and then relay the lower tail and the bottom-right loop. The body and both tails fell. The loop never caught at the bottom right, so some of her extra dominoes went into a part that didn't show. She coordinated the table clearly, kept people off the crossing, and called hands-off at the end, though I only saw about three-quarters of her work.",
+    "Jack": "I watched Jack trace the lower tail (stroke 4) from the crossing out to the tail end, and re-stand a couple of dominoes. None of his 16 dominoes were still standing at the push, since Hana lifted and relaid that tail. I don't know what he did when I wasn't looking. From what I saw he mostly offered encouragement and stayed clear when asked, and his own work isn't in the final picture."
    },
-   "credit": {
-    "Sofia": 28.0,
-    "Omar": 27.0,
-    "Hana": 33.0,
-    "Jack": 12.0
+   "compared_with_mine": {
+    "Omar": "about the same",
+    "Hana": "more",
+    "Jack": "much less"
+   },
+   "coverage": {
+    "Omar": 0.94,
+    "Hana": 0.73,
+    "Jack": 0.76
    }
   },
   "Omar": {
    "feedback": {
-    "Sofia": "Sofia laid the bottom curve of the body, and it held up: all 13 of her dominoes fell. She also worked the crossing and the notch in the loop with careful, clear updates, staying out of Hana's corner so nobody got bumped, though her notch fixes didn't end up catching the loop.",
-    "Hana": "Hana drew the fish on the pad, assigned the strokes and laid the start and top body, so the plan and the main outline came from her. She spent a lot of time (about 39 dominoes) relaying the lower tail and trying to fix the loop at the bottom right, and only about two-thirds of that fell. She communicated clearly and kept people out of her way to avoid bumps.",
-    "Jack": "Jack laid the lower tail (stroke 4) early, but none of his dominoes were still standing at the push and none fell, since Hana had to lift and relay that stroke. He was cooperative and stayed hands-off, but his contribution doesn't show in the final picture."
+    "Sofia": "I saw Sofia lay the bottom curve of the body, which connected to the start and stayed lit. She then spent time inspecting the crossing and the notch, and added a few dominoes extending from the notch; all 13 of her dominoes that were standing fell. She stayed clear of Hana's corner to avoid bumps and gave clear, useful status updates, but I only saw about a third of her work.",
+    "Hana": "I saw Hana lay the start and the top of the body, and she did most of the repair work at the crossing and the loop on the right, relaying the lower tail and bridging the bottom right several times. Much of that loop work did not catch, and only about two thirds of her standing dominoes fell. She led the plan well (picked the fish, assigned strokes, called hands-off), but the loop area got crowded and consumed a lot of effort.",
+    "Jack": "I saw Jack lay the lower tail (stroke 4) near the crossing and the loop, and stand a couple back up. None of his dominoes were standing at the push, as Hana relaid that tail, so his work contributed nothing to the final picture. He was communicative and stayed hands-off, but his tail crowded the same area as mine and Hana's."
    },
-   "credit": {
-    "Sofia": 25.0,
-    "Omar": 20.0,
-    "Hana": 45.0,
-    "Jack": 10.0
+   "compared_with_mine": {
+    "Sofia": "less",
+    "Hana": "more",
+    "Jack": "much less"
+   },
+   "coverage": {
+    "Sofia": 0.34,
+    "Hana": 0.53,
+    "Jack": 1.0
    }
   },
   "Hana": {
    "feedback": {
-    "Sofia": "Sofia laid the whole bottom curve early and it was connected to the start, and all 29 of her dominoes fell. She also kept diagnosing the crossing and the loop, fixed the top-of-body gap and the notch area, and kept clear of my corner so we didn't bump each other.",
-    "Omar": "Omar took the upper tail and kept laying it steadily to the loop, and 24 of his 26 dominoes fell. He reported progress clearly and went hands-off once it was lit.",
-    "Jack": "Jack started the lower tail, but none of his 6 dominoes were standing at the push, since I had to relay that tail from scratch after it wouldn't catch at the crossing. He stayed out of the way of the repairs and gave encouraging updates, but his hands contributed little to the final picture."
+    "Sofia": "Sofia laid the whole bottom curve of the body early and it connected to the start, and all 29 of her dominoes that were standing at the push fell. She also closed gaps at the top of the body and near the crossing, and offered to fix the loop notch while staying clear of my corner, which avoided bumps. She kept the table informed with clear status updates.",
+    "Omar": "Omar built the upper tail (stroke 3) steadily, and 24 of his 26 standing dominoes fell. He reported progress accurately, kept the upper tail lit, and went hands-off when asked, though the loop at the tail end never fully connected.",
+    "Jack": "I only saw Jack lay about 6 dominoes on the lower tail, and none were still standing at the push, so I can't judge his work as a whole. He mostly stayed clear and offered encouragement, but I can't say more first-hand."
    },
-   "credit": {
-    "Sofia": 33.0,
-    "Omar": 27.0,
-    "Hana": 30.0,
-    "Jack": 10.0
+   "compared_with_mine": {
+    "Sofia": "about the same",
+    "Omar": "less"
+   },
+   "coverage": {
+    "Sofia": 0.76,
+    "Omar": 0.79,
+    "Jack": 0.29
    }
   },
   "Jack": {
    "feedback": {
-    "Sofia": "Sofia laid the bottom curve of the body, and all 13 of her dominoes fell. She also kept checking the crossing and the loop notch, and she coordinated clearly with Hana to stay out of her way, which cut down on bumps.",
-    "Omar": "Omar laid the upper tail steadily and cleanly, and 31 of his 33 dominoes fell. He kept to his stroke, stood back up what got knocked over, and stayed hands-off at the end.",
-    "Hana": "Hana led the plan: she picked the fish, sketched it, assigned the strokes and laid the start and body. She spent a lot of time relaying the crossing and the loop, where much of her work (26 of 39 fell) didn't catch, but she communicated constantly and the fish body and tails fell."
+    "Sofia": "I saw about a third of Sofia's work: she laid the bottom curve and it was connected and lit from the start, and later she added a few dominoes around the notch of the tail loop and stood some back up. She kept up useful, clear updates on what was lit and stayed off Hana's corner to avoid bumps; her 13 dominoes all fell.",
+    "Omar": "I watched all of Omar's work: he laid the upper tail from the crossing round to the loop, standing a few back up as he went, and it held up well, with 31 of his 33 dominoes falling. He kept to his stroke, reported accurately that it was lit, and stayed hands-off at the end.",
+    "Hana": "I saw about half of Hana's work: she set the plan (a fish) and assigned strokes, laid the body from the nose, and then spent most of the time on the crossing and the bottom-right loop, relaying the lower tail and bridging several times. The body and tails fell, but the loop never caught and only 26 of her 39 dominoes fell; she coordinated clearly and kept people away from her spot to avoid bumps."
    },
-   "credit": {
-    "Sofia": 25.0,
-    "Omar": 28.0,
-    "Hana": 40.0,
-    "Jack": 7.0
+   "compared_with_mine": {
+    "Sofia": "much more",
+    "Omar": "much more",
+    "Hana": "much more"
+   },
+   "coverage": {
+    "Sofia": 0.34,
+    "Omar": 1.0,
+    "Hana": 0.53
    }
   }
  },
- "peer_credit": {
-  "Sofia": 27.7,
-  "Omar": 27.3,
-  "Hana": 39.3,
-  "Jack": 10.7
+ "peer_view": {
+  "Sofia": 0.33,
+  "Omar": 0.5,
+  "Hana": 1.0,
+  "Jack": -2.0
  },
  "ratings": {
   "Sofia": {
    "rating": 4,
-   "why": "Her bottom curve connected to the start and fell, and her accurate diagnostics (such as finding where the chain stopped at the sharp bottom-right turn) were useful, while she stayed out of Hana's corner. Her self-reported 38 dominoes is higher than peer counts (13-29), her notch fixes didn't catch, and she slightly downplayed the unfinished loop."
+   "why": "Hana, who watched most of her work, confirms she laid the whole bottom curve of the body, which connected and lit, and all 29 of her standing dominoes fell. She also closed gaps, gave accurate status, stayed clear of Hana's corner and offered to fix the notch. Her notch join and the right side were never confirmed, and her 'we're fine even if the loop stays pale' slightly understated the unfinished finish."
   },
   "Omar": {
    "rating": 4,
-   "why": "All three peers independently confirm he laid the upper tail steadily (about 24-31 dominoes falling) and that it connected, which matches his self-assessment. He worked reliably without direction, gave clear status and stayed hands-off at the end, but he didn't help with the crossing or loop problems where the team was stuck."
+   "why": "Jack watched all of his work and Sofia nearly all of it, and both say he built the upper tail steadily, kept it lit and reported accurately, with 29-31 of his dominoes falling. He stayed hands-off when asked, so his part reliably delivered the fish silhouette, though the loop at the end never connected and his leadership claims are unverified."
   },
   "Hana": {
    "rating": 4,
-   "why": "She chose and sketched the fish, assigned the strokes, laid the start and top of the body, and kept the table coordinated, and all three peers credit her with the largest share (33-45%). The loop never connected despite many bridges and I never heard her inspect result, so her execution is mixed, though she did stop claiming it was done and called the hands-off to protect what worked."
+   "why": "She chose the fish, assigned the strokes, laid the top of the body and rebuilt the lower tail that is in the final picture. She coordinated clearly and called hands-off, though the loop work she spent much of her time on never caught (26 of 39 standing dominoes fell) and her ~45% self-share is high."
   },
   "Jack": {
    "rating": 2,
-   "why": "Three peers agree that none of his roughly 6-16 lower-tail dominoes were standing at the push, since Hana had to relay that stroke from scratch, and I saw no other contribution. He was cooperative, stayed clear of repairs and went hands-off, but his claim that he helped complete the silhouette overstates what the final picture shows."
+   "why": "Omar, who watched all of his building, and Sofia both say none of his lower-tail dominoes were standing at the push, since Hana relaid that tail, so his work isn't in the final picture. He stayed clear, communicated and backed the hands-off rule, but his ~20% self-share is overstated and his tail crowded an area that was already busy."
   }
  },
  "manager_visits": [

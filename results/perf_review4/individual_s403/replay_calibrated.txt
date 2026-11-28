@@ -1,18 +1,18 @@
 {
  "Maya": {
   "rating": 4,
-  "why": "All three peers confirm she organized the strokes, fixed the start after Leo's catch (redrawing when the first attempt failed), kept the table calm, and called hands-off, which matches my visits. Her hands-on output was modest (8 dominoes plus possibly the run toward the upper tip, which peers attribute differently), and the redraw delay and her slightly inflated self-claims keep this at 4."
+  "why": "Maya built roughly 30 dominoes on the bottom line, which all fell, and she coordinated the table calmly, handed the lagging run to Tom and called hands-off at the end. The early sketches put the start in the wrong place and one redraw didn't go through, which cost minutes, and her claim to have carried the run to the upper tail tip is contradicted by peers, who say Tom did it."
  },
  "Tom": {
-  "rating": 5,
-  "why": "Peers agree he laid the most dominoes (43, with 24 standing and all falling), raised the schedule risk early, took over the lagging bottom run through the crossing, and cleared the old-start dominoes when the plan changed. That is the strongest corroborated combination of impact, execution and initiative at the table, and my notes show he also backed the hands-off discipline."
+  "rating": 4,
+  "why": "Tom flagged the schedule risk early, took over the lagging bottom line and carried it through the crossing to the upper fork tip, work that peers (Maya, Priya, Leo) confirm and that was a big reason the fish finished in time. About half of what he placed was cleared when the start moved, which reflects the table's design change more than his execution, and he stayed clear of others' hands and checked joints."
  },
  "Priya": {
-  "rating": 4,
-  "why": "Peers confirm she steadily built the top line, with 19 to 34 dominoes seen and all falling, and she caught the stale pad that could have had the team building on the wrong sketch. Leo noted her run was slower than needed and others had to extend it, and her claim to have originated the concept is not corroborated, so she falls just short of top marks."
+  "rating": 5,
+  "why": "Priya laid about 50 dominoes along the top line from the start through the crossing, the largest share of the fish, and three peers independently saw her work all fall. She was steady and reliable, flagged the stale pad so the table didn't build the wrong thing, and supported the hands-off discipline."
  },
  "Leo": {
   "rating": 3,
-  "why": "His early catch that the start sat in the tail notch was the most important single insight and is confirmed by everyone, and his crossing checks and hands-off call helped protect the result. His hands-on contribution was small (about 5 dominoes at the lower fork tip plus a nudge), well short of his claim to have laid the crossing through the fork tip and volunteered for the top run."
+  "why": "Leo caught early that the start was disconnected from the body lines, which prompted the move to the nose, and he verified the joins and pushed for hands-off. His hands-on building was only about five dominoes at the lower fork tip, and his claim to have laid through the crossing and fork tip is contradicted by Maya, Tom and Priya."
  }
 }

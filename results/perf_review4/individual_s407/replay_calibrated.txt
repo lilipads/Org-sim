@@ -1,18 +1,18 @@
 {
  "Maya": {
   "rating": 4,
-  "why": "She proposed the fish and built the upper tail lobe (9 dominoes, all fell), checking the join repeatedly, though peers note she briefly duplicated the sketch work Priya had already done before deferring. Her contribution was solid and well-communicated, but her peers credit her with the smallest share after Leo, and I never saw her place a domino myself."
+  "why": "Priya watched her lay about 9 dominoes of the upper tail lobe, and all fell. Her total of roughly 22 dominoes, plus the join checks and her coordination of who took which stroke, makes a solid contribution, though smaller than Priya's or Tom's and her fish idea is only supported by her own account."
  },
  "Tom": {
   "rating": 4,
-  "why": "He built the bottom line, the largest remaining share of the body, and waited for the top line to reach the nose before starting, then gave Leo clear hand-off updates; Leo saw him lay 11 dominoes that all fell. Peers rate his impact highest alongside Priya, and his coordination offsets the earlier talk-over-build pattern, though I didn't see him build directly."
+  "why": "Leo watched him lay about 11 dominoes of the bottom line, which scales to roughly 37 in total, the second-largest share, and all fell at the push. His handoff to Leo was clear and let Leo start without delay, so collaboration was strong, though no one else saw his building."
  },
  "Priya": {
   "rating": 4,
-  "why": "She produced the sketch the whole table built from, laid the top line from start to nose (Maya watched 14 dominoes fall), and gave Tom countdowns so his line started on time. All three peers independently confirm this, giving her the highest credit, but her claim of about 40% is a bit generous given the bottom line and both lobes were built by others."
+  "why": "Maya watched her lay about 14 dominoes of the top line, which scales to about 40, the largest share, and all fell. She also drew the sketch the table built from and kept Tom informed so he could start the bottom line, though her claim to have assigned the tail lobes is only her own account."
  },
  "Leo": {
   "rating": 3,
-  "why": "He built the lower tail lobe after Tom's line arrived, and two peers watched him lay it and saw it join cleanly and fall, with sensible communication about waiting on the dependency. His piece was the smallest and he started late, with peers giving him the lowest credit, and I'm not sure whether he could have helped sooner or assisted elsewhere while he waited."
+  "why": "Three peers watched him lay the lower tail lobe, about 16 dominoes, and all stood and fell. That is the smallest share, but the wait on Tom's line was a dependency, and he communicated clearly, checked the join and stayed hands-off."
  }
 }

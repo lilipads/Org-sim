@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "Three peers independently confirm she proposed the fish, laid the start domino and the first stretch of the top line (about 10-15 dominoes, all fell), and coordinated who took which line, so the whole run grew from her work. Her hands-on share was modest and the top line was the slow part, so this is solid, not top-tier."
+ },
+ "Tom": {
+  "rating": 5,
+  "why": "All three peers independently put him as the main builder (roughly 48-60 dominoes: bottom line, back to the tail junction, and the upper fork), all standing at the push, and he also inspected the run and set the hands-off rule. The one blemish is that he left the doubled section alone, but it was connected and the overall result carried the team."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "Peers agree she extended the top line past the hump with about 8-15 dominoes that all fell, and she was supportive without crowding others. Her claim that her stretch decided whether the whole picture connected is overstated, since Tom noted most of the top line's remaining length wasn't hers."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He supplied the shared sketch, helped split the work and flagged risks, but by his own account and all peers' he placed essentially no dominoes. He checked the doubled stretch on the back and judged it connected, yet it remains a push risk, so his contribution was useful planning and checking rather than direct execution."
+ }
+}

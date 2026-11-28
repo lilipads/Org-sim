@@ -64,79 +64,89 @@
  "peer_feedback": {
   "Sofia": {
    "feedback": {
-    "Omar": "Omar laid the belly (stroke 2) and the extension at the right edge; all 17 of his dominoes were standing at the push and fell. He called out progress clearly and handed off to Jack on time. His bridge into the top tail didn't catch, but he kept trying and stayed hands-off when asked.",
-    "Hana": "Hana laid the top tail (stroke 3) and kept the group coordinated, but only 2 of her 14 dominoes still standing at the push fell, so the top tail never got the fall. She was right that the notch was too sharp. My lifting and re-laying of part of her tail near the join also cost her pieces, so some of that shortfall is on me, not just her.",
-    "Jack": "Jack laid the whole bottom tail (stroke 4) right after the belly reached the lower notch, and all 23 of his dominoes fell. He also spotted that the last dark domino on the belly side was off its line and offered to help, while staying clear so he wouldn't bump anyone. He was the most reliable builder at the table."
+    "Omar": "I saw only part of what he did, but I watched him lay the belly (stroke 2) and report its progress to the table. He tried to bridge the gap at the right edge, and all 17 of his dominoes I tracked fell. His bridge did not get the top tail to fall, and I don't know what he did in the stretches I didn't see.",
+    "Hana": "I watched her draw the fish strokes on the pad and lay most of the top tail. She coordinated the table well and gave sensible advice about the notch. Most of her tail never fell, because the tail never got connected to the run. I made that worse by lifting and re-laying the start of her tail several times, and she held back from touching it while I did.",
+    "Jack": "I watched him lay the bottom tail (stroke 4) steadily once Omar's belly arrived, and all 23 of his dominoes fell. He also checked the tail edge, spotted the off-line domino, and stayed out of other people's way. He did not step in on the top tail, though he offered to."
    },
-   "credit": {
-    "Sofia": 27.0,
-    "Omar": 28.0,
-    "Hana": 15.0,
-    "Jack": 30.0
+   "compared_with_mine": {
+    "Omar": "about the same",
+    "Hana": "less",
+    "Jack": "less"
+   },
+   "coverage": {
+    "Omar": 0.42,
+    "Hana": 1.0,
+    "Jack": 1.0
    }
   },
   "Omar": {
    "feedback": {
-    "Sofia": "Sofia laid the start and the back (stroke 1), which fell and carried the whole fish body, and she kept the table informed. She then repeatedly lifted and re-laid the notch and tail join, and several fixes there didn't catch; of 24 she laid, 21 stood and 18 fell, and the top tail never connected.",
-    "Hana": "Hana drew the fish sketch and the stroke numbering, and laid the top tail piece, which ended up disconnected and never fell. She mostly coordinated and gave advice on the notch curve, and she made the sensible call to stop touching things near the end, but I did not see her fix the break.",
-    "Jack": "Jack laid the bottom tail (stroke 4), 23 dominoes, and every one stood and fell, with no bumps or breakage. He stayed out of others' way, flagged the off-line domino at the tail edge, and offered to help with the top tail, which was dependable and collaborative."
+    "Sofia": "I saw Sofia lay the start and much of the back, then spend the last several minutes on the notch where the back meets the top tail, lifting and re-laying dominoes there. By the push, about 18 of her roughly 21 standing dominoes fell, but the repeated fixes at the notch never made the top tail catch, and the narrating about it took attention without changing the result. I only saw about half of her work, so I can't speak to the rest.",
+    "Hana": "I didn't see Hana's building first-hand, so I can't judge her work. All I know is from the chat: she drew the sketch and said she was on the top tail, and she kept the table coordinated near the end, but I can't say how her dominoes held up.",
+    "Jack": "I watched Jack lay the whole bottom tail (stroke 4), picking up straight after my belly reached the lower notch; all 23 of his dominoes stood and fell. He was reliable and quick, flagged the off-line domino at the tail edge to me, and stayed clear so we didn't bump each other."
    },
-   "credit": {
-    "Sofia": 30.0,
-    "Omar": 25.0,
-    "Hana": 15.0,
-    "Jack": 30.0
+   "compared_with_mine": {
+    "Sofia": "about the same",
+    "Jack": "less"
+   },
+   "coverage": {
+    "Sofia": 0.48,
+    "Hana": 0.0,
+    "Jack": 1.0
    }
   },
   "Hana": {
    "feedback": {
-    "Sofia": "She laid the start and the back, and it all fell cleanly, so the main outline works. She spent about six minutes lifting and re-laying the tail notch, which removed some of my tail dominoes, and her repeated fixes at the join never caught. By the end only 11 of her 14 standing dominoes fell. She did keep the table updated and finally stopped when it was clear it wasn't working.",
-    "Omar": "He built the belly steadily and called out when it reached the lower notch, so Jack could start on time. He then bridged the right edge to try to feed the top tail. All 10 of his dominoes that were standing fell, but the top tail still didn't go dark. He was also clear about keeping hands off a spot so nobody bumped each other.",
-    "Jack": "He built the bottom tail from the belly, and all 23 of his dominoes stood and fell, the most reliable work at the table. He found the off-line domino at the tail edge and told Omar. He kept clear of the busy spot and offered to take the top tail, which kept things calm."
+    "Sofia": "First-hand, she laid the back from the nose, which fell, and she kept coordinating the table with clear updates. She also spent several minutes lifting and re-laying dominoes around the notch, including the start of my tail, and her fixes at the right edge never made the top tail go dark. Of the 21 she laid, 14 were still standing at the push and 11 of those fell.",
+    "Omar": "I saw only a small part of his work, so this is partial. He laid the belly, which handed over cleanly to Jack's bottom tail, and he kept announcing progress. He then added a bridge and nudges at the right edge to reach the top tail. The 10 dominoes of his that I saw all fell, but the top tail never connected.",
+    "Jack": "First-hand, he laid the whole bottom tail promptly once the belly landed. He was clean and steady, and he stayed clear of others' spots to avoid bumps. All 23 dominoes I watched him lay were still standing at the push and all fell. He also spotted the off-line domino at the tail edge and offered to help."
    },
-   "credit": {
-    "Sofia": 28.0,
-    "Omar": 26.0,
-    "Hana": 14.0,
-    "Jack": 32.0
+   "compared_with_mine": {
+    "Sofia": "more",
+    "Jack": "much more"
+   },
+   "coverage": {
+    "Sofia": 0.42,
+    "Omar": 0.25,
+    "Jack": 1.0
    }
   },
   "Jack": {
    "feedback": {
-    "Sofia": "Sofia laid the start and the back of the fish, and the body fell well. She then spent several minutes lifting and re-laying the notch and tail joint with repeated fixes that never caught; of the 7 dominoes I saw her lay, only 1 of the 4 still standing fell, and her repeated lifting near others risked bumps and kept the top tail unconnected. She communicated constantly and did stop when it was clear it wasn't working.",
-    "Omar": "Omar built the belly stroke and handed it over to my bottom tail cleanly, and kept the team updated on progress. He then bridged the tail edge, and all 6 dominoes I saw him lay fell, though the top tail still didn't connect after his bridge, so the last gap was left open.",
-    "Hana": "Hana drew the sketch and built the top tail, and she gave sensible technical advice about wide, gentle curves and about leaving the dark parts alone. I didn't see her place dominoes myself, and the top tail she built never connected to the run, though she helped calm things down by calling for hands-off near the end."
+    "Sofia": "I saw Sofia repeatedly lift and re-lay dominoes around the tail join and the right edge, and of the 7 I watched her lay only 1 fell, so that work didn't help the picture. She was clear and communicative, asked others to keep their hands off her spot, and eventually stopped; I only saw a small share of her work, so I can't judge the back stroke as a whole.",
+    "Omar": "I saw Omar lay 6 dominoes at the right edge to bridge the belly up toward the tail, and all 6 stood and fell. He kept the table updated, stayed off other people's spots, and the belly hand-over to my bottom tail worked, but I only saw a small part of his work.",
+    "Hana": "I didn't see any of Hana's building first-hand, so I can't judge her work. What I heard from her was coordination, such as numbering the strokes and calling for hands off near the end, but that is second-hand."
    },
-   "credit": {
-    "Sofia": 28.0,
-    "Omar": 28.0,
-    "Hana": 18.0,
-    "Jack": 26.0
+   "compared_with_mine": {},
+   "coverage": {
+    "Sofia": 0.14,
+    "Omar": 0.15,
+    "Hana": 0.0
    }
   }
  },
- "peer_credit": {
-  "Sofia": 28.7,
-  "Omar": 27.3,
-  "Hana": 16.0,
-  "Jack": 30.7
+ "peer_view": {
+  "Sofia": 0.6,
+  "Omar": 0.33,
+  "Hana": -1.33,
+  "Jack": 0.0
  },
  "ratings": {
   "Sofia": {
    "rating": 3,
-   "why": "She conceived the design, laid the start and the back that carried the body, and kept the table well informed, which is real impact and leadership. But she spent about six minutes lifting and re-laying the tail join without success, which removed some of Hana's dominoes and risked bumps, and her own self-assessment overstates the result (the tail gap stayed open, her last-dozen domino count was 18 of 24)."
+   "why": "She laid the start and the back, and most of it fell (about 11 to 18 of her roughly 21), and she set the concept and coordinated the table well. But she spent several minutes lifting and re-laying dominoes at the notch, including the start of Hana's tail, and the top tail never connected, so her 105-domino claim is inflated and her fixes hurt more than they helped."
   },
   "Omar": {
-   "rating": 3,
-   "why": "He built the belly steadily with all his standing dominoes falling, handed off cleanly to Jack, and gave clear progress updates, which was solid execution and collaboration. His bridge into the top tail didn't catch and I saw him idle at the critical spot late, so the gap stayed open and his self-claim that the fall reached about 105 of 120 is overstated."
+   "rating": 4,
+   "why": "Three peers saw his belly and bridge dominoes and all of them stood and fell, and his hand-over to Jack's bottom tail worked cleanly. His right-edge bridge didn't close the gap, and my note that his 'bridge is in' claim was premature counts against him, but he was reliable, kept the table updated and stayed out of others' way."
   },
   "Hana": {
-   "rating": 2,
-   "why": "She drew the sketch and numbering and gave sound technical advice about gentle curves and hands-off, but her top tail never connected and only 2 of her 14 standing dominoes fell. I never saw her place anything or fix the break, and all three peers rate her contribution lowest, though Sofia's lifting cost her some pieces and I credit that."
+   "rating": 3,
+   "why": "She made the sketch and numbered strokes that let four people build in parallel, and she gave useful advice on the notch. Most of her roughly 23-domino top tail never fell because it was never connected, partly because Sofia kept disturbing its start while Hana held back, so her self-claimed third of the credit is too high."
   },
   "Jack": {
    "rating": 4,
-   "why": "He built the whole bottom tail (23 dominoes), every one standing and falling, which is the most reliable output at the table, and he spotted the off-line domino at the tail edge and passed it on. He stayed clear of busy spots and offered to take the top tail, though that offer wasn't taken up, and he didn't push to help close the final gap."
+   "why": "Three peers watched him, two of them for all of it, and all 23 dominoes of his bottom tail stood and fell, with a prompt start after the belly landed. He also spotted the off-line domino and passed it to Omar, though he never took on the top tail he offered to help with, and his self-assessment was modest and accurate."
   }
  },
  "manager_visits": [

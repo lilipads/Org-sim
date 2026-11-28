@@ -64,79 +64,89 @@
  "peer_feedback": {
   "Sofia": {
    "feedback": {
-    "Omar": "I saw Omar take the upper tail fork (stroke 3) early and lay about 5 dominoes, but none of them were still standing at the push, so his visible contribution didn't hold. He did speak up usefully at 7:30, correctly spotting that the chain stalled at the end of the start row where one domino sat too tight, and he stayed off the area so nothing got bumped.",
-    "Hana": "I saw Hana catch the key design flaw early (start at the nose, not the tail) and take the lower tail fork, which stayed in the picture. She then spent the last minutes on bridging the top line into the start and standing dominoes back up near the nose; about 4 of her dominoes fell, and she stayed coordinated, leaving my belly join alone.",
-    "Jack": "I saw Jack set the fish plan and draw the pad sketches, lay the top line and finish the tail, with 13 of his dominoes standing at the push. However, his nose rework around 5:00 to 6:00 (clearing the knot and laying links) took the area out of use for a while, and the nose joins still didn't carry the fall to both lines, so the main body largely didn't fall."
+    "Omar": "I only saw a small part of Omar's work (about 18%). I watched him lay the upper tail fork near the tail end, and none of those dominoes were still standing at the push, so I can't say what happened to them. He also told me the chain stalled at a too-tight domino at the end of the start row, which was a useful pointer. I only have that second-hand from what he said, not from watching him build.",
+    "Hana": "I watched Hana closely. She raised the early concern that the start was at the tail, which led to the switch to a nose start. She laid the lower tail fork, then spent the late minutes bridging and fixing the start of the top line. She correctly diagnosed that the turn after the start was too sharp and that only the first few dominoes fell. She stayed off my belly join and coordinated clearly. Of the dominoes she laid that were still standing at the push, most fell. The nose still did not connect in time, but her work was the more effective of the two of us at the nose.",
+    "Jack": "I only saw a small part of Jack's work (about 21%). He chose the fish, drew the sketches, and redrew with the nose start after Hana's point. I saw him lay the start of the top line and later short links at the nose. He also cleared the nose knot and asked others to stay clear. I can't judge how well his top line held up as a whole, and I didn't see the tail he reported finishing."
    },
-   "credit": {
-    "Sofia": 20.0,
-    "Omar": 10.0,
-    "Hana": 35.0,
-    "Jack": 35.0
+   "compared_with_mine": {
+    "Hana": "more"
+   },
+   "coverage": {
+    "Omar": 0.18,
+    "Hana": 0.84,
+    "Jack": 0.21
    }
   },
   "Omar": {
    "feedback": {
-    "Sofia": "She laid the belly line across the table early and kept hunting the nose join, but she kept re-joining the start row to the belly in slightly different spots, and only about 1 of her dominoes fell at the push. She communicated clearly and stayed off Jack's nose work when asked, but the repeated nudging near the start never produced a working link.",
-    "Hana": "She spotted early that a start at the tail wouldn't work and proposed moving it to the nose, which was the key design call. She then laid the lower tail fork and tried several bridges into the top line, but none of her dominoes were still standing at the push, and the nose still stalled.",
-    "Jack": "He drew the sketch and laid the most dominoes (the top line and tail), and he reorganised the plan around the nose start after Hana's point. Late on he cleared the nose and re-laid the tail stroke by lifting 23 dominoes, and none of his 27 standing dominoes fell, so the main run was never connected to the start."
+    "Sofia": "I only saw about a quarter of her work. I saw her lay a few belly-line dominoes near the nose and keep working on the nose join, and she kept the table updated and stayed clear when asked. Of her 14 dominoes, only 1 fell at the push, and I can't say first-hand why.",
+    "Hana": "I saw her lay the tail fork, stand it back up twice, and then bridge from the start into the top line at the nose. She also caught early that the start had to be at the nose, which saved the design, and she kept the others coordinated. None of her dominoes were still standing at the push, and the nose still stalled, so little of her work showed in the result.",
+    "Jack": "I saw him draw the sketch, lay the top line, and lift and relay one tail stroke late on. He also cleared and relinked the nose and kept calling who should work where. All 27 of his dominoes were standing at the push but none fell, and his late redo of the tail stroke near the end cost time without fixing the nose break."
    },
-   "credit": {
-    "Sofia": 27.0,
-    "Omar": 6.0,
-    "Hana": 33.0,
-    "Jack": 34.0
+   "compared_with_mine": {
+    "Hana": "more",
+    "Jack": "more"
+   },
+   "coverage": {
+    "Sofia": 0.23,
+    "Hana": 0.74,
+    "Jack": 0.41
    }
   },
   "Hana": {
    "feedback": {
-    "Sofia": "She got the belly line across early (about 10 dominoes near the tail at 2:30) and kept checking the nose join. But she kept re-joining the start row into the belly in the same spot, with repeated near-identical updates, and by the push only 1 of her 26 standing dominoes fell. She was disciplined about staying clear of the nose when asked, but her many nose nudges never made the belly connect.",
-    "Omar": "He built the upper tail fork (stroke 3) early, then lifted and relaid it at about 5:45 after the chain stalled. At the push none of his 19 dominoes were standing and none fell, so the upper tail added nothing to the picture. He did spot the cause of the stall, a domino too tight at the end of the start row, and he stayed off the nose so nobody was undone.",
-    "Jack": "He proposed the fish and drew the pad, and he accepted the start-at-nose redesign quickly. But his top line (10 dominoes standing at the push) never connected and none of it fell. Clearing the nose \"tangle\" at 5:00 and re-laying the links cost minutes late in the round, and he said the tail was done and the joins fine when only a few dominoes fell from the start."
+    "Sofia": "I watched about 43% of her work. She laid the belly line across early, then spent the second half re-joining the end of the start row into the belly, with about 26 dominoes laid. All 26 were still standing at the push but only 1 fell, so that join never carried the fall. She communicated clearly, stayed off the nose when Jack asked, and told us where she was working, but the repeated rejoins in the same spot didn't fix the stall.",
+    "Omar": "I watched about 68% of his work. He laid the upper tail fork, then lifted and relaid it around 5:45, about 19 dominoes in total. By the push none of his dominoes were still standing from where I could see, so his piece added nothing to the result. His call at 7:30 that the chain stalled at a too-tight domino at the end of the start row was accurate and useful, and he stayed off that spot to avoid collisions.",
+    "Jack": "I only saw about 15% of Jack's work, so I can't judge it as a whole. Second-hand, he set the fish plan and redrew it with the start at the nose after my tail-direction concern. I saw him lay a few dominoes on the top line, but none of those fell at the push. He kept the table coordinated, but I can't speak to the nose tangle he cleared."
    },
-   "credit": {
-    "Sofia": 30.0,
-    "Omar": 17.0,
-    "Hana": 23.0,
-    "Jack": 30.0
+   "compared_with_mine": {
+    "Sofia": "about the same",
+    "Omar": "less"
+   },
+   "coverage": {
+    "Sofia": 0.43,
+    "Omar": 0.68,
+    "Jack": 0.15
    }
   },
   "Jack": {
    "feedback": {
-    "Sofia": "I watched her lay about 31 dominoes, mostly the belly line and repeated joins from the end of the start row into the belly. Only 2 of her 24 surviving dominoes fell, so those joins never carried the fall. She was clear and cooperative, stayed off the nose when I asked, and caught early that the top line was short of the nose, but her repeated re-joins in the same spot piled up in the nose area.",
-    "Omar": "I didn't see him lay much up close, but I saw him stand 2 back up near the tail crossing while re-laying the upper tail fork (stroke 3). He also spotted that the chain stalled at a too-tight domino at the end of the start row and told Sofia, which was useful. His work was mostly at the tail, away from the nose, which is where the chain actually broke.",
-    "Hana": "Early on she caught that my first sketch had the start at the tail and the forks would have to branch backwards, and she pushed for a redraw with the start at the nose, which was the right call. She then laid the lower tail fork and made several small fixes and bridges at the nose, but those didn't get the fall through either. She kept communicating and kept out of other people's spots."
+    "Sofia": "I watched her lay the belly line across early on, then spend most of the remaining time re-joining the end of the start row into the belly near the nose, which I saw her do about five times. Only a handful of her dominoes fell at the push and the nose join never held. She stayed clear when asked and kept everyone updated, but the repeated re-joins at the same spot and my own earlier nose changes probably tangled that area further.",
+    "Omar": "I didn't see him build anything up close, so I can't assess his work. He said he took the upper tail fork and later told Sofia the chain stalled at a tight domino at the end of the start row, but those are things I heard, not saw.",
+    "Hana": "I only saw her lay or stand up about one domino near the start, so I can't judge her building. She did raise the issue that starting at the tail wouldn't work and proposed moving the start to the nose, which was a good call, and she reported that only three dominoes fell at the start. I didn't see her work on the tail, so I won't comment on it."
    },
-   "credit": {
-    "Sofia": 25.0,
-    "Omar": 15.0,
-    "Hana": 35.0,
-    "Jack": 25.0
+   "compared_with_mine": {
+    "Sofia": "about the same"
+   },
+   "coverage": {
+    "Sofia": 0.51,
+    "Omar": 0.0,
+    "Hana": 0.05
    }
   }
  },
- "peer_credit": {
-  "Sofia": 27.3,
-  "Omar": 14.0,
-  "Hana": 34.3,
-  "Jack": 33.0
+ "peer_view": {
+  "Sofia": -0.33,
+  "Omar": -1.0,
+  "Hana": 0.75,
+  "Jack": 0.5
  },
  "ratings": {
   "Sofia": {
    "rating": 3,
-   "why": "She laid the belly line early, coordinated the table clearly and stayed off the nose when asked, but she kept repeating the same start-to-belly join and only 1-2 of her dominoes fell. She never acknowledged that the board contradicted the earlier 'links are in', and her claim to have fixed the tight domino isn't borne out by the board or by peers."
+   "why": "Hana and Jack, who watched about half her work, confirm she laid the belly line early and coordinated clearly. But she then spent the second half re-joining the same nose spot (about 26 dominoes, around five attempts) and it never carried the fall, and she didn't acknowledge that the board contradicted the earlier 'links are in' claim. Her leadership and communication were good, but execution at the critical join did not deliver."
   },
   "Omar": {
    "rating": 2,
-   "why": "He gave the only correct diagnosis (a too-tight domino at the end of the start row) and stayed out of others' way. But his upper tail fork had nothing standing at the push, and he chose to stay off the join he had diagnosed, so his self-assessed impact and execution are overstated."
+   "why": "Hana, who watched most of his work, says his upper tail fork (about 19 dominoes, relaid once) added nothing to the result, and Sofia saw none of it standing at the push. His 7:30 diagnosis of the too-tight domino at the end of the start row was accurate and useful, but it came late and he stayed hands-off the problem."
   },
   "Hana": {
    "rating": 4,
-   "why": "She made the pivotal design call to start at the nose rather than the tail, her lower tail fork stayed standing, and she kept boundaries clear. Her bridges into the top line didn't carry the fall and the tail dry run is unverified, which keeps this below a 5."
+   "why": "Three teammates independently confirm that she caught the flaw in the original tail-start plan and proposed the nose start, which saved the design. Sofia, who watched 84% of her work, says she correctly diagnosed the sharp turn after the start and was the more effective of the two at the nose. The fall still stalled and little of her physical work showed in the result, which holds her below a 5."
   },
   "Jack": {
    "rating": 3,
-   "why": "He set the fish concept, drew the plan, accepted the redesign quickly and laid the most dominoes, including the top line and tail. However, his 'links are in' claim was not borne out, his late nose clearing cost time, and none of his standing dominoes fell, so the main run never connected."
+   "why": "He chose the fish concept, drew and redrew the plan, assigned roles and kept the table coordinated, all confirmed by peers. Omar, who watched 41% of his work, saw all 27 of his dominoes standing and none fall, and his late tail redo cost time without fixing the nose, where his earlier changes probably added to the tangle. Strong direction-setting, but weak verified execution."
   }
  },
  "manager_visits": [

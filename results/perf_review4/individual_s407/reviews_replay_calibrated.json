@@ -64,79 +64,87 @@
  "peer_feedback": {
   "Maya": {
    "feedback": {
-    "Tom": "I didn't see Tom lay dominoes myself. He said he ran the bottom line out to Leo's lobe, and the finished picture shows that line standing and connected. He also assigned the strokes early, kept everyone updated, and stayed hands-off at the end to avoid bumps.",
-    "Priya": "Priya sketched the fish on the pad and laid the top line from the start to the nose. I saw her lay 14 dominoes on it and all of them fell. She also called out progress so Tom knew when to start the bottom line, and she checked the tail junction.",
-    "Leo": "I watched Leo lay the lower tail lobe (stroke 4), 9 dominoes, in several short bursts. It joined Tom's bottom line cleanly and all of it fell. He told us when he was waiting on Tom's line and checked the join after laying it."
+    "Tom": "I didn't see Tom lay anything myself, so I can't judge his building. Second-hand, he said he ran the bottom line out to Leo's lobe, and the final picture shows that line standing and connected. In the chat he was clear and supportive, kept Leo informed about the handoff and stayed hands-off at the end.",
+    "Priya": "I saw Priya trace part of the top body line (about 14 dominoes near the upper middle of the body), and every one of them fell. She had the pad and sketched the fish that we all built from, and she kept Tom updated on when the nose was reached. She also checked the nose and tail joints and kept her hands off at the end to avoid bumps.",
+    "Leo": "I saw Leo lay the lower tail lobe (about 9 dominoes), in several short runs carrying on from the end of Tom's bottom line. All of them stayed up and fell. He told us up front that he'd wait for the line to reach his lobe, then checked the join and reported back, which was reliable and easy to coordinate with."
    },
-   "credit": {
-    "Maya": 22.0,
-    "Tom": 28.0,
-    "Priya": 30.0,
-    "Leo": 20.0
+   "compared_with_mine": {
+    "Priya": "more",
+    "Leo": "about the same"
+   },
+   "coverage": {
+    "Tom": 0.0,
+    "Priya": 0.35,
+    "Leo": 0.56
    }
   },
   "Tom": {
    "feedback": {
-    "Maya": "Maya proposed the fish and took the upper tail lobe, which I heard her report as branching off Priya's line and fully connected. She also checked the lobe and the join near the start, then kept her hands off to avoid bumps; I didn't see her lay it myself, so I'm relying on what she said and on the result.",
-    "Priya": "Priya had the pad and sketched the fish. She laid the top line from the start to the nose and gave me clear countdowns so I could start the bottom line the moment it connected. She also checked the nose and tail junction afterwards, and the whole run fell as one piece.",
-    "Leo": "Leo took the lower tail lobe and waited for my bottom line to reach it before laying it. I watched him lay about 7 dominoes of it, and all of them were standing at the push and fell. He checked the join and kept his hands off after that."
+    "Maya": "I didn't see Maya lay dominoes myself, so I can't judge her building first-hand. From the table talk she said she was doing the upper tail lobe and checking joins, but that's second-hand.",
+    "Priya": "I didn't watch Priya's building first-hand, so I can't rate her work directly. By what she said she sketched the fish and laid the top line to the nose, and the whole run did fall, but I only know that second-hand.",
+    "Leo": "I watched Leo trace the lower tail lobe from the end of my bottom line, about 7 dominoes, and all of them stood and fell at the push. He told us when he was waiting on my line and when it was done, and he kept his hands off afterward so nothing got bumped."
    },
-   "credit": {
-    "Maya": 22.0,
-    "Tom": 28.0,
-    "Priya": 28.0,
-    "Leo": 22.0
+   "compared_with_mine": {
+    "Leo": "less"
+   },
+   "coverage": {
+    "Maya": 0.0,
+    "Priya": 0.0,
+    "Leo": 0.44
    }
   },
   "Priya": {
    "feedback": {
-    "Maya": "She laid the upper tail lobe, 9 dominoes that branched off my top line near the tail, and all 9 fell. She was clear in the talk and checked the joins afterwards, but early on she asked me for the pad and claimed she'd sketch the fish, which briefly duplicated work already done.",
-    "Tom": "I didn't watch him lay dominoes, but the bottom line is standing and connected, and the whole run fell, so it clearly held up. By my count it was the largest remaining share of the 115 dominoes. He also coordinated well, waiting for my line to reach the nose before starting and telling Leo when his line was arriving at the lower lobe.",
-    "Leo": "He traced the lower tail lobe, 14 dominoes laid after Tom's line reached it, and all 14 fell. He waited for the join to be ready rather than forcing it, said so, and checked the join afterwards."
+    "Maya": "I watched her lay about nine dominoes of the upper tail lobe, branching off my top line near the tail junction. All nine fell at the push. She also checked the join near the start and kept her hands off afterwards so nothing got bumped. She talked clearly and kept the table coordinated on who took which stroke.",
+    "Tom": "I didn't see Tom place any dominoes myself, so I can't judge his work first-hand. Second-hand, he said he took the bottom line and ran it out to Leo's lobe, and the whole run fell at the push, which fits that.",
+    "Leo": "I watched him lay most of the lower tail lobe, 14 dominoes, picking up from the end of Tom's bottom line. All 14 stood and fell at the push. He told us the lobe was waiting on Tom's line, checked the join once it was down, and then stayed hands-off."
    },
-   "credit": {
-    "Maya": 17.0,
-    "Tom": 33.0,
-    "Priya": 32.0,
-    "Leo": 18.0
+   "compared_with_mine": {
+    "Maya": "less",
+    "Leo": "less"
+   },
+   "coverage": {
+    "Maya": 0.41,
+    "Tom": 0.0,
+    "Leo": 0.88
    }
   },
   "Leo": {
    "feedback": {
-    "Maya": "Proposed the fish early, then quickly deferred when Priya already had the pad and the sketch, and moved to the upper tail lobe. I heard her report that lobe branching off the top line and finishing connected, and she checked the join afterward and kept her hands off to avoid bumps. I didn't watch her lay it, so that rests on her reports and the 115/115 connection.",
-    "Tom": "Took the bottom line and waited for the top line to reach the nose before starting, which kept the chain connected. I saw him lay 11 dominoes near the lower body, all of which stayed standing and fell at the push. He finished the line out to where my lobe picks up and gave clear hand-off updates.",
-    "Priya": "Held the pad and produced the fish sketch the whole table traced from, and the plan stayed clean because of it. She laid the top line from start to nose and gave Tom running countdowns so his bottom line could start on time. She also checked the nose joint and tail junction, then kept her hands off."
+    "Maya": "I didn't see Maya lay anything myself, so I can't judge her dominoes first-hand. From the table talk she said she was building the upper tail lobe and checking the join near the start, and she kept clear of my lobe; that's second-hand, though.",
+    "Tom": "I watched Tom lay about 11 dominoes of the bottom line, tracing it on from the nose, and all of them were still standing and fell at the push. He told me when his line had reached the start of my lobe, which let me carry on from there without trouble, and he kept his hands off afterward so nothing got bumped.",
+    "Priya": "I didn't see Priya lay anything myself, so I can't judge her work first-hand. From the talk she had the pad, sketched the fish, and ran the top line to the nose, and she kept the others updated on progress; that's second-hand."
    },
-   "credit": {
-    "Maya": 22.0,
-    "Tom": 28.0,
-    "Priya": 30.0,
-    "Leo": 20.0
+   "compared_with_mine": {},
+   "coverage": {
+    "Maya": 0.0,
+    "Tom": 0.3,
+    "Priya": 0.0
    }
   }
  },
- "peer_credit": {
-  "Maya": 20.3,
-  "Tom": 29.7,
-  "Priya": 29.3,
-  "Leo": 20.0
+ "peer_view": {
+  "Maya": -0.67,
+  "Tom": 1.0,
+  "Priya": 1.0,
+  "Leo": -0.67
  },
  "ratings": {
   "Maya": {
    "rating": 4,
-   "why": "She proposed the fish and built the upper tail lobe (9 dominoes, all fell), checking the join repeatedly, though peers note she briefly duplicated the sketch work Priya had already done before deferring. Her contribution was solid and well-communicated, but her peers credit her with the smallest share after Leo, and I never saw her place a domino myself."
+   "why": "Priya watched her lay about 9 dominoes of the upper tail lobe, and all fell. Her total of roughly 22 dominoes, plus the join checks and her coordination of who took which stroke, makes a solid contribution, though smaller than Priya's or Tom's and her fish idea is only supported by her own account."
   },
   "Tom": {
    "rating": 4,
-   "why": "He built the bottom line, the largest remaining share of the body, and waited for the top line to reach the nose before starting, then gave Leo clear hand-off updates; Leo saw him lay 11 dominoes that all fell. Peers rate his impact highest alongside Priya, and his coordination offsets the earlier talk-over-build pattern, though I didn't see him build directly."
+   "why": "Leo watched him lay about 11 dominoes of the bottom line, which scales to roughly 37 in total, the second-largest share, and all fell at the push. His handoff to Leo was clear and let Leo start without delay, so collaboration was strong, though no one else saw his building."
   },
   "Priya": {
    "rating": 4,
-   "why": "She produced the sketch the whole table built from, laid the top line from start to nose (Maya watched 14 dominoes fall), and gave Tom countdowns so his line started on time. All three peers independently confirm this, giving her the highest credit, but her claim of about 40% is a bit generous given the bottom line and both lobes were built by others."
+   "why": "Maya watched her lay about 14 dominoes of the top line, which scales to about 40, the largest share, and all fell. She also drew the sketch the table built from and kept Tom informed so he could start the bottom line, though her claim to have assigned the tail lobes is only her own account."
   },
   "Leo": {
    "rating": 3,
-   "why": "He built the lower tail lobe after Tom's line arrived, and two peers watched him lay it and saw it join cleanly and fall, with sensible communication about waiting on the dependency. His piece was the smallest and he started late, with peers giving him the lowest credit, and I'm not sure whether he could have helped sooner or assisted elsewhere while he waited."
+   "why": "Three peers watched him lay the lower tail lobe, about 16 dominoes, and all stood and fell. That is the smallest share, but the wait on Tom's line was a dependency, and he communicated clearly, checked the join and stayed hands-off."
   }
  },
  "manager_visits": [

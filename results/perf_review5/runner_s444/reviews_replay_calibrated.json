@@ -60,79 +60,90 @@
  "peer_feedback": {
   "Sofia": {
    "feedback": {
-    "Omar": "I didn't watch Omar's hands up close. Jack and Hana both said he laid the bottom line, and the bottom line stood and carried through from the start in the final picture. He stayed quiet and didn't need help.",
-    "Hana": "I didn't see Hana lay anything up close. She made one trip and brought 12 dominoes to her own tray, none for the shared bin. She did the coordinating and checking, spotted the sharp-corner problem at the tail, and confirmed from the start that the run carried through. How much she built herself I can't say.",
-    "Jack": "Jack made the fish proposal and the sketch, brought 40 dominoes to the shared bin, and built much of the top line. He then spent several minutes re-laying and nudging the tail tip until the corner joined, and the 5 dominoes I watched him lay at the end all stood and fell. He did the most visible hands-on work and kept the table informed."
+    "Omar": "I didn't watch Omar lay anything, so I can't judge his work first-hand. All I know is from the chat: he was on the bottom line, said it was done, and the bottom line stands in the picture I saw. That is second-hand.",
+    "Hana": "I didn't see Hana lay anything up close. I saw her come back from the boxes once with 12 dominoes for her own tray, and I know she made no bin runs. From the chat she coordinated the tail work and checked the run from the start, but I can't vouch for any of that first-hand.",
+    "Jack": "I saw Jack bring 40 dominoes to the shared bin early on. I also watched him lay 5 near the tail and re-stand one near the tail tip, and all of those were still standing and fell at the push. He kept the table updated on the tail-tip fix, though I only saw a small part of his building and the rest of his account comes from the chat."
    },
-   "credit": {
-    "Sofia": 14.0,
-    "Omar": 26.0,
-    "Hana": 20.0,
-    "Jack": 40.0
+   "compared_with_mine": {},
+   "coverage": {
+    "Omar": 0.0,
+    "Hana": 0.0,
+    "Jack": 0.08
    }
   },
   "Omar": {
    "feedback": {
-    "Sofia": "She made 3 trips and brought 120 dominoes for the shared bin, so nobody ran short while building, and she kept the table updated on stock. She didn't build anything I saw, and the bin ended up well over what was needed, but the supply work was real and reliable.",
-    "Hana": "She laid about 8 dominoes on the top line near the middle and tail and did one trip with a tray of 12. She spent most of her time checking the run and coordinating by talk, which helped confirm the fish was connected but was less hands-on than the others. Her calls on the sharp tail corner were sound.",
-    "Jack": "He laid about 29 dominoes, most of the top line out to the tail, and did a trip bringing 40 for the bin. He spotted that the tail corner was too sharp, lifted it, re-laid it as a smooth curve and found and nudged the off-line tip, and all of it held when pushed. He also kept the mood up and the team organised."
+    "Sofia": "First-hand, I saw her come back from the boxes three times with 40 dominoes each for the shared bin. She kept the bin stocked and told us its level, but I saw her lay very little, so her contribution was supply and not building. I can't speak to anything beyond that.",
+    "Hana": "I saw her lay about 8 dominoes near the top line, and all of them fell. She also spent a lot of the time checking the run from the start and coordinating, which helped, though she made one trip to the boxes and brought nothing for the bin. She correctly told Jack that a sharp corner wouldn't take a connect, but her hands-on building was small.",
+    "Jack": "I saw him lay most of the top line and the tail, about 29 dominoes, and 27 of those were standing and fell at the push. He fetched 40 for the bin, re-laid the tail tip as a smooth curve after the first corner was too sharp, and found and nudged a misaligned domino at the join, so the whole run connected. He was also the one keeping the table organised and the mood up."
    },
-   "credit": {
-    "Sofia": 20.0,
-    "Omar": 35.0,
-    "Hana": 15.0,
-    "Jack": 30.0
+   "compared_with_mine": {
+    "Sofia": "less",
+    "Hana": "much less",
+    "Jack": "less"
+   },
+   "coverage": {
+    "Sofia": null,
+    "Hana": 0.57,
+    "Jack": 0.48
    }
   },
   "Hana": {
    "feedback": {
-    "Sofia": "Sofia said up front she'd do supply and not build, then made 3 trips and brought 120 dominoes to the shared bin. The bin never ran short, which let the rest of us build without stopping, though I didn't watch her lay any dominoes myself.",
-    "Omar": "I didn't watch Omar lay dominoes up close, so I'm relying on what Jack said and what's on the table. He took the bottom line, and it stood complete and fell fully when pushed. He took the longer run without needing help, and he kept quiet and steady rather than asking for attention.",
-    "Jack": "Jack proposed the fish and laid out the plan and roles. I watched him lay 37 dominoes on the top line and the tail, and 31 of them were still standing at the push, and all 31 fell. He re-laid the sharp tail corner as a smooth curve after we agreed a connect wouldn't take it, and he found and fixed the small misalignment at the bend. He also kept the table informed throughout."
+    "Sofia": "I saw her make 3 trips to the boxes and bring 120 dominoes to the shared bin, so the bin never ran short while the rest of us laid. I saw almost none of her laying, because she said at the start she was on supply only. I'd count that as real help, but it isn't visible in the fallen picture.",
+    "Omar": "I didn't watch his laying, so I can't judge his work first-hand. The bottom line is standing and connected in the picture, and Jack said it looked good, but that is second-hand.",
+    "Jack": "I watched him lay about 37 dominoes, most of the top line and the tail. 31 of them were still standing at the push and all 31 fell. When the first tail tip didn't join because of a sharp corner, he cleared it and re-laid it as a smooth curve. He then inspected and nudged it into line, and the run connected. He also fetched 40 for the bin and kept the table updated on what he was doing."
    },
-   "credit": {
-    "Sofia": 20.0,
-    "Omar": 33.0,
-    "Hana": 15.0,
-    "Jack": 32.0
+   "compared_with_mine": {
+    "Sofia": "about the same",
+    "Jack": "much more"
+   },
+   "coverage": {
+    "Sofia": null,
+    "Omar": 0.0,
+    "Jack": 0.62
    }
   },
   "Jack": {
    "feedback": {
-    "Sofia": "Sofia made 3 trips and brought 120 dominoes to the shared bin, so nobody ran short, and she kept telling us how full the bin was. I didn't see her lay anything, so her contribution was supply work only.",
-    "Omar": "Omar laid the bottom line (about 20 dominoes that I watched), starting early and working steadily out to the tail. All of it stood and fell at the push, and he needed no fixes that I saw.",
-    "Hana": "Hana laid about 14 dominoes on the top line, mostly in the middle stretch, and all of them fell. She also checked the run from the start, advised on the tail join, and kept clear of my area, though she brought nothing for the bin."
+    "Sofia": "I saw Sofia make three runs to the boxes and bring 40 dominoes each time into the shared bin. She said up front that she'd stay on supply rather than build, and the bin never ran short for anyone. I didn't see her lay anything, so her contribution is the steady supply and the bin updates.",
+    "Omar": "I saw Omar lay the bottom line of the fish, about 20 dominoes in the stretch I watched, and all of them were still standing and fell at the push. He got on with it without needing prompting and the bottom line joined up cleanly. I only saw about 43% of his work, so I can't speak to the rest.",
+    "Hana": "I watched Hana lay the top line out from the middle toward the tail, about 14 dominoes, all of which fell. She also checked the run from the start several times and told me the tail-tip corner was too sharp for a connect. She kept clear of my area to avoid bumps. She made one trip to the boxes and brought nothing for the bin, so her contribution was mostly checking and coordinating, with less laying."
    },
-   "credit": {
-    "Sofia": 24.0,
-    "Omar": 20.0,
-    "Hana": 18.0,
-    "Jack": 38.0
+   "compared_with_mine": {
+    "Sofia": "about the same",
+    "Omar": "less",
+    "Hana": "less"
+   },
+   "coverage": {
+    "Sofia": null,
+    "Omar": 0.43,
+    "Hana": 1.0
    }
   }
  },
- "peer_credit": {
-  "Sofia": 21.3,
-  "Omar": 26.3,
-  "Hana": 17.7,
-  "Jack": 34.0
+ "peer_view": {
+  "Sofia": -0.33,
+  "Omar": 0.75,
+  "Hana": -1.25,
+  "Jack": 0.6
  },
  "ratings": {
   "Sofia": {
    "rating": 3,
-   "why": "Sofia's supply work is confirmed by all three peers: three trips, 120 dominoes, and regular bin updates, so builders never stalled. However, the bin ended up well beyond what was needed, she built nothing, and her leadership was limited to echoing the hands-off call. The role was reliable but narrower in impact than the building roles."
+   "why": "Omar, Hana and Jack all independently saw her make three 40-domino runs and report bin levels, so the supply role is well corroborated and the builders never ran short. But she laid almost nothing, the supply was arguably more than needed, and her contribution isn't visible in the fallen picture, so she lands at a fair, middle 3."
   },
   "Omar": {
    "rating": 4,
-   "why": "Omar took the bottom line, roughly half the outline, and worked steadily from the plan. Jack watched him lay it and no peer reported fixes, and the whole line stood and fell. I never saw his work myself and he showed little collaboration or leadership beyond staying in his lane, so I stop at 4."
+   "why": "Jack watched about 43% of Omar's building and saw him lay roughly 20 bottom-line dominoes steadily and unprompted, all of which stood and fell, and the bottom line is fully connected in the picture I saw. Sofia and Hana didn't watch him so their remarks are second-hand, and I can't confirm his claim that the bottom line is half the outline, so I'm holding at 4 rather than higher."
   },
   "Hana": {
    "rating": 3,
-   "why": "Hana gave real value through checking the run from the start and flagging the tail corner risk, and she also laid some top-line dominoes (8 to 14 by the peer counts, which disagree). Her building share was the smallest of the builders, and she brought nothing for the shared bin. Peers also differ on who first spotted the tail problem, so her checking and coordinating earn a solid but not standout rating."
+   "why": "Jack, who watched all of her building, confirms about 14 top-line dominoes that fell, plus repeated checks from the start and a correct call that the sharp tail corner would not take a connect, which prompted Jack's successful re-lay. Her hands-on building was modest and she brought nothing to the bin, so solid collaboration and checking earn a 3, with the check itself backed only by peers' accounts rather than anything I saw."
   },
   "Jack": {
-   "rating": 5,
-   "why": "Jack proposed the fish, sketched the plan and assigned roles, and all three peers independently say he laid the most dominoes (about 29-37, including most of the top line). He also re-laid the sharp tail corner as a smooth curve and fixed the misaligned tip, and I saw him run the clock and call hands-off. His self-account matches what the others saw, and the final picture was fully connected."
+   "rating": 4,
+   "why": "Jack's lead is corroborated first-hand by Hana (62% of his building) and Omar (48%): he laid the most dominoes (~31-37, mostly the top line and tail), re-laid the failed tail tip as a smooth curve, and nudged a misaligned domino so the run connected, and I saw him run time and call hands-off myself. Not a 5 because the fall is still unproven, his tail re-lay was slow, and his self-account of laying 'a large share' is only partly backed up."
   }
  },
  "manager_visits": [

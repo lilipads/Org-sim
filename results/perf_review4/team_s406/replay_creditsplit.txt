@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "All three peers independently credit her with proposing the fish, sketching it, laying the start and the top line and tail, and redrawing the tail after feedback, and they put her share well above equal (about 42%). The tail/belly join is still crowded and one stray was left, so execution is strong rather than flawless."
+ },
+ "Omar": {
+  "rating": 4,
+  "why": "Peers consistently confirm he laid the whole belly line, that it held and fell, and that he cleared strays and stayed hands-off, a solid and accurate contribution at roughly an equal share. His dominoes-laid counts differ across peers (12 to 39) and one stray remained at the dip, so I rate him good but not outstanding."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "Peers agree she caught the sharp tail corners and the belly join issue early and kept the table disciplined, which shaped the design, but none saw her lay much, so her impact is below an equal share. Her own account admits her building was light, and her 'looks solid' call missed the remaining stray and crowded join."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "Peers agree he ran the chain by eye accurately, offered to patch, and encouraged the team, but nobody saw him lay or fix a single domino, and his own self-assessment concedes a modest share. His collaboration was positive and honest, but impact and execution were limited and he did not lead."
+ }
+}

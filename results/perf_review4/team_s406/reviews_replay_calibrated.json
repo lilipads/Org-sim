@@ -68,79 +68,93 @@
  "peer_feedback": {
   "Sofia": {
    "feedback": {
-    "Omar": "I watched Omar lay the whole belly line (stroke 2) in steady batches from the start out to the tail. All 39 of his dominoes were still standing at the push and all of them fell. He also cleared the stray dominoes under the back line without touching the line itself, and he reported accurately that the belly carried from the start.",
-    "Hana": "Hana's main contribution was design review. She spotted that the first tail had a sharp notch and pointy tips and asked for a rounded sweep. She also warned me not to lay a second line over the belly end and to join it side-on. She said she cleared strays under the back, but I didn't see her lay any dominoes herself. She kept the table calm and hands-off at the end.",
-    "Jack": "Jack ran the chain by eye several times and reported accurately that it carried from the start with no breaks. He offered to patch gaps and take the lower tail, but I didn't see him lay or fix any dominoes, because nothing needed fixing and he stood down when asked. His contribution was mostly verification and encouragement, so it was real but small."
+    "Omar": "I watched him lay the whole belly line (about 39 dominoes) from the nose out to the tail end, and every one was still standing and fell at the push. He also said he cleared a few stray dominoes under the top line and reported the belly done, and he stayed hands-off afterwards; the stray clearing I only know from what he told the table.",
+    "Hana": "I saw little of her building. Her contribution was mostly design review: she flagged that the notch and tail tips were too sharp, asked for a wide rounded tail, and pointed out not to lay a second line over the belly end, which shaped how I redrew and joined the tail. She also said she cleared strays under the back and kept the table disciplined about hands-off near the end, but I only know that from her messages.",
+    "Jack": "I saw almost no building from him. He ran the chain by eye a few times and reported it carried from the start, and he offered to patch gaps or take the lower tail, but nothing needed it and I didn't see him lay or fix anything. He was positive and cooperative, but his impact on the result was small."
    },
-   "credit": {
-    "Sofia": 44.0,
-    "Omar": 28.0,
-    "Hana": 20.0,
-    "Jack": 8.0
+   "compared_with_mine": {
+    "Omar": "less",
+    "Hana": "less",
+    "Jack": "much less"
+   },
+   "coverage": {
+    "Omar": 0.85,
+    "Hana": null,
+    "Jack": null
    }
   },
   "Omar": {
    "feedback": {
-    "Sofia": "Sofia sketched the fish, laid the start domino and traced the whole top line and tail herself, about 71 dominoes, and 64 of those still standing fell at the push. She also redrew the tail as a rounded sweep after Hana's feedback, closed the join at the belly end, and kept everyone updated and calm.",
-    "Hana": "Hana caught the sharp tail corners early and pushed for a rounded redraw and a gentle side-on join at the belly, which likely kept the chain from breaking. I mostly saw her coordinating, checking and clearing strays rather than laying much herself, but her design review helped.",
-    "Jack": "Jack ran the chain by eye and reported that it carried from the start, and he offered to patch gaps. I didn't see him lay or fix anything himself, so his contribution was mostly checking and encouragement."
+    "Sofia": "Sofia proposed the fish, sketched the pad and laid the start plus the whole top line and tail sweep, about 71 dominoes. I watched this directly: 64 were still standing at the push and all 64 fell, and she closed the tail join and checked it. She also redrew the tail with rounded curves after Hana's feedback and kept the table informed.",
+    "Hana": "Hana did very little building that I saw. She pushed useful design feedback, flagging the sharp tail corners and the head-on join at the belly end, and she cleared stray dominoes under the back. She also kept calling for hands-off near the end, which helped. I only saw her work second-hand, not on the table.",
+    "Jack": "Jack laid very little that I saw. He ran the chain by eye, reported that it carried from the start, and stayed free to patch gaps, which never came up. His contribution was mostly checking and encouragement, with little that shows in the picture."
    },
-   "credit": {
-    "Sofia": 45.0,
-    "Omar": 25.0,
-    "Hana": 20.0,
-    "Jack": 10.0
+   "compared_with_mine": {
+    "Sofia": "more",
+    "Hana": "less",
+    "Jack": "less"
+   },
+   "coverage": {
+    "Sofia": 1.0,
+    "Hana": null,
+    "Jack": null
    }
   },
   "Hana": {
    "feedback": {
-    "Sofia": "Sofia proposed the fish, sketched the pad, and laid the start and most of stroke 1 round the top and tail; I saw about 42 of her dominoes laid and 35 were still standing at the push, all of which fell. She also redrew the tail as a rounded sweep when asked and closed the tail join carefully without doubling the belly line.",
-    "Omar": "Omar traced the belly line (stroke 2) from the nose to the tail; I saw him lay 18 dominoes, all of which stayed standing and fell at the push. He also cleared stray dominoes under the back, and he kept his hands off after that so nothing got bumped.",
-    "Jack": "I didn't see Jack lay any dominoes myself; he said he was on standby to patch gaps, and none were needed. He ran the chain by eye and reported it carried from the start, which was accurate, and he stayed hands-off at the end."
+    "Sofia": "I watched Sofia sketch the fish on the pad, lay the start domino, and trace stroke 1 (the back and the rounded tail sweep). That was 42 dominoes, and the 35 still standing at the push all fell. She took feedback on the tail corners and redrew it rounded, and she checked the tail join herself. She also coordinated well and kept the table calm.",
+    "Omar": "I saw Omar trace the belly line (stroke 2) from the nose. All 18 of his dominoes still standing at the push fell, so his part held up cleanly. He also cleared stray dominoes under the back without touching the line itself, and he reported when the belly was done. I only saw part of his work.",
+    "Jack": "I saw Jack lay very little. He ran the chain by eye and reported that it carried from the start, and he offered to patch gaps or take the lower tail. There were no breaks to fix, so I can't judge his hands-on contribution first-hand."
    },
-   "credit": {
-    "Sofia": 42.0,
-    "Omar": 25.0,
-    "Hana": 18.0,
-    "Jack": 15.0
+   "compared_with_mine": {
+    "Sofia": "much more",
+    "Omar": "more"
+   },
+   "coverage": {
+    "Sofia": 0.59,
+    "Omar": 0.39,
+    "Jack": null
    }
   },
   "Jack": {
    "feedback": {
-    "Sofia": "Sofia proposed the fish, sketched it on the pad, and laid the start and the top line plus the rounded tail (I saw her lay about 31 dominoes, all of which fell). She redrew the tail after Hana's corner concern and closed the tail join carefully, leading the table.",
-    "Omar": "Omar traced the belly line from the start (I saw him lay about 12 dominoes, all of which fell) and reported it carried all the way through. He also cleared stray dominoes under the back without touching the main line, and kept his hands off afterward.",
-    "Hana": "Hana did not lay much that I saw, but she caught the sharp tail corners and the belly/tail join issue early, which shaped the final design. She also cleared strays under the back and kept the team disciplined about hands off before the push."
+    "Sofia": "First-hand I saw Sofia sketch the fish on the pad and lay about 31 dominoes, mostly carrying the top line round the tail and closing the tail join near the belly end. All 31 were standing at the push and all fell, and she redrew the tail rounded when Hana raised the sharp corners, and left a stray alone rather than risk the top line.",
+    "Omar": "I only saw part of Omar's work: he laid some of the belly line (12 dominoes I watched, all standing and all fell) and said he cleared a few stray dominoes under the top line. That is too little for me to judge his work as a whole.",
+    "Hana": "I saw very little of Hana's building, so I can't judge her hands-on work. What I saw first-hand was her pushing for a rounded tail with no notch and gentle joins, and her calling for hands-off once the chain looked good, which helped the design and kept the table steady."
    },
-   "credit": {
-    "Sofia": 40.0,
-    "Omar": 22.0,
-    "Hana": 25.0,
-    "Jack": 13.0
+   "compared_with_mine": {
+    "Sofia": "much more",
+    "Hana": "about the same"
+   },
+   "coverage": {
+    "Sofia": 0.44,
+    "Omar": 0.26,
+    "Hana": null
    }
   }
  },
- "peer_credit": {
-  "Sofia": 42.3,
-  "Omar": 25.0,
-  "Hana": 21.7,
-  "Jack": 11.0
+ "peer_view": {
+  "Sofia": 1.5,
+  "Omar": 0.2,
+  "Hana": -1.0,
+  "Jack": -1.25
  },
  "ratings": {
   "Sofia": {
    "rating": 5,
-   "why": "All three peers independently credit her with proposing the fish, sketching it, laying the start and the top line and tail, and redrawing the tail after feedback, and they put her share well above equal (about 42%). The tail/belly join is still crowded and one stray was left, so execution is strong rather than flawless."
+   "why": "Omar, who watched all of her building, and Hana and Jack confirm she proposed the fish, sketched the plan, and laid the start, top line and rounded tail sweep (about 71 dominoes), all of which fell. She took Hana's feedback and redrew the tail, closed and checked the join, and coordinated the table well."
   },
   "Omar": {
    "rating": 4,
-   "why": "Peers consistently confirm he laid the whole belly line, that it held and fell, and that he cleared strays and stayed hands-off, a solid and accurate contribution at roughly an equal share. His dominoes-laid counts differ across peers (12 to 39) and one stray remained at the dip, so I rate him good but not outstanding."
+   "why": "Sofia, who watched most of his work, confirms he laid the whole belly line (about 39 dominoes), and every one stood and fell. He reported progress, cleared strays and went hands-off, though one stray was left at the dip and the tail/belly join was still crowded."
   },
   "Hana": {
    "rating": 3,
-   "why": "Peers agree she caught the sharp tail corners and the belly join issue early and kept the table disciplined, which shaped the design, but none saw her lay much, so her impact is below an equal share. Her own account admits her building was light, and her 'looks solid' call missed the remaining stray and crowded join."
+   "why": "Peers saw little hands-on building from her, but her design feedback on the rounded tail and the side-on join clearly shaped Sofia's work, and she helped the table finish calmly with a hands-off call. Her building and stray-clearing are only second-hand, and her 'looks solid' check missed the remaining stray and crowded join, so her impact is moderate."
   },
   "Jack": {
    "rating": 2,
-   "why": "Peers agree he ran the chain by eye accurately, offered to patch, and encouraged the team, but nobody saw him lay or fix a single domino, and his own self-assessment concedes a modest share. His collaboration was positive and honest, but impact and execution were limited and he did not lead."
+   "why": "Three peers saw almost no building from him, and he agrees he laid nothing, so his impact on the picture is small. He was positive, credited teammates fairly, ran the chain by eye and offered to help, but checking and encouragement alone add little to the result."
   }
  },
  "manager_visits": [

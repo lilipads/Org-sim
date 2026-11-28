@@ -64,79 +64,84 @@
  "peer_feedback": {
   "Maya": {
    "feedback": {
-    "Tom": "I saw him fetch 40 dominoes for the bin and lay 2 near the nose, carrying the start line on from its live end to catch the top line. Those 2 fell, and that nose fix is what got the run connected. I didn't see him lay the upper tail myself, though he said he did.",
-    "Priya": "She made the call on the fish, sketched it, and laid the start domino and the top line. She also spent a good stretch diagnosing and clearing the stubborn nose joint, and her updates kept everyone in sync. Of her 19 standing dominoes, 14 fell, and the leftover pale ones were in the nose.",
-    "Leo": "I saw him fetch two loads of 40 for the bin and trace the lower tail from near the bump out to the end. All 9 of his dominoes fell. He stayed clear of the nose when asked and offered to keep patch dominoes handy."
+    "Tom": "I only saw about a tenth of Tom's work, so I can't judge it as a whole. I saw him lay two dominoes extending from the end of the start line near the nose, and both fell. He also made one trip and brought 40 dominoes for the shared bin early on.",
+    "Priya": "Priya chose the fish, sketched it and handed out the strokes. She laid the start domino and most of the top line, then spent a long stretch finding and clearing the nose joint that wouldn't catch. Of the 19 of hers still standing at the push, 14 fell, so the nose rework cost some dominoes, but she kept the table informed and got the run connected.",
+    "Leo": "Leo made two trips and brought 80 dominoes for the shared bin, which kept everyone supplied. He laid the lower tail, which I watched from the bump to the end, and all 9 dominoes I saw him lay stood and fell. He stayed clear of the nose and reported progress clearly."
    },
-   "credit": {
-    "Maya": 25.0,
-    "Tom": 18.0,
-    "Priya": 35.0,
-    "Leo": 22.0
+   "compared_with_mine": {
+    "Priya": "more",
+    "Leo": "about the same"
+   },
+   "coverage": {
+    "Tom": 0.12,
+    "Priya": 0.57,
+    "Leo": 0.64
    }
   },
   "Tom": {
    "feedback": {
-    "Maya": "",
-    "Priya": "",
-    "Leo": ""
+    "Maya": "I didn't see Maya lay anything up close, so I can't judge her building first-hand. I did see her bring one 40-domino load to the shared bin, and she regularly called out progress and checks in the conversation, though what she said about her bottom line and the final checks is second-hand to me.",
+    "Priya": "Priya drew the fish sketch and took the lead on the top line and the start domino; I watched her lay only about 3 dominoes near the nose, and those all fell. She also worked out why the nose joint wasn't catching (a domino too close to the start line) and pulled it, and she kept the table coordinated, asking for hands off the nose so we wouldn't bump each other. I only saw a small part of her building, so I can't judge the rest first-hand.",
+    "Leo": "Leo made two trips to the boxes and brought 80 dominoes to the shared bin, which kept the table well supplied. I saw him lay one domino at the far end of the lower tail, and it fell; the rest of his tail work I only know from what he reported, which was that it was done and reached the end."
    },
-   "credit": {
-    "Maya": null,
-    "Tom": null,
-    "Priya": null,
-    "Leo": null
+   "compared_with_mine": {},
+   "coverage": {
+    "Maya": 0.0,
+    "Priya": 0.09,
+    "Leo": 0.07
    }
   },
   "Priya": {
    "feedback": {
-    "Maya": "I saw Maya trace the whole bottom line from the start line out to the tail, about 16 dominoes in my view, and every one fell at the push. She also brought a full 40 for the bin, did a clean final check, and kept clear of the nose, so she cost no one any time.",
-    "Tom": "Tom laid the upper tail and then carried the start line on from its live end to catch the top line. That fix is what made the run catch after my nose joins had failed, and all 5 of his dominoes fell. He also brought a full bin load and stayed communicative and hands-off afterwards.",
-    "Leo": "Leo laid the lower tail, which reached the end and fell, and made two trips for 80 dominoes in total, so the bin never ran short. His direct building was small in my view, but he reported progress clearly and stayed out of the nose."
+    "Maya": "I watched Maya trace the bottom line of the fish from the start line outward, in steady small batches, and all 16 dominoes I saw her lay were standing at the push and fell. She also fetched a full bin load early, did a final whole-run check, and called out clearly when the bottom line and upper tail were done, and she stayed clear of the nose so nobody bumped anyone.",
+    "Tom": "What I saw first-hand was Tom laying the upper tail and then a few dominoes at the nose, extending the start line up to catch the top line when the old join wouldn't turn. All 5 of those fell, and he brought a bin load early and kept clear of the nose afterwards, but I only saw a small part of his work so I can't judge the rest.",
+    "Leo": "I saw Leo lay a few dominoes at the end of the lower tail, and all 3 fell. He also made two trips and brought 80 dominoes to the bin, and he told us when the tail was done and kept clear of the nose, but I saw too little of his work to judge it as a whole."
    },
-   "credit": {
-    "Maya": 25.0,
-    "Tom": 25.0,
-    "Priya": 35.0,
-    "Leo": 15.0
+   "compared_with_mine": {
+    "Maya": "about the same"
+   },
+   "coverage": {
+    "Maya": 0.55,
+    "Tom": 0.31,
+    "Leo": 0.21
    }
   },
   "Leo": {
    "feedback": {
-    "Maya": "I watched Maya bring a full 40-domino load to the shared bin and lay a few dominoes of the bottom line near the tail. She said she was on the bottom line, and it reported done and dark. She also ran a final whole-run check that matched what I saw.",
-    "Tom": "Tom brought a full 40-domino load to the bin, which I saw. I didn't watch his laying up close. At the nose he bridged the start line into the top line and carried it on from its live end, which I heard him announce, and Priya then reported the run catching. He kept clear of the nose afterwards.",
-    "Priya": "Priya proposed the fish and sketched it, and she assigned the top line, tails and bottom line clearly. She also did the diagnosis when the nose wasn't catching: she inspected it and pulled the domino sitting too close to the start line. I only heard these reports and didn't see her hands. She kept the table organised and called hands-off once the run was catching."
+    "Maya": "I saw about a tenth of Maya's work first-hand: she brought a full 40-domino load to the shared bin, and the 3 dominoes I watched her lay on the bottom line all stood and fell at the push. Her chat updates on the bottom line and final check were clear and she stayed clear of the nose, but I didn't see the rest of her building closely.",
+    "Tom": "I didn't see Tom lay anything up close, so I can't judge his building. I did see him bring a full 40-domino load to the shared bin early, and his chat updates about the upper tail and the nose were clear and kept others informed; what he built I only know second-hand from those updates.",
+    "Priya": "I didn't watch Priya lay anything directly, so I can't judge her building first-hand. From the table talk, she picked the fish, assigned the strokes clearly, and worked through the nose joint problem and called hands-off once it was catching, but I only know this second-hand."
    },
-   "credit": {
-    "Maya": 25.0,
-    "Tom": 25.0,
-    "Priya": 30.0,
-    "Leo": 20.0
+   "compared_with_mine": {},
+   "coverage": {
+    "Maya": 0.1,
+    "Tom": 0.0,
+    "Priya": 0.0
    }
   }
  },
- "peer_credit": {
-  "Maya": 25.0,
-  "Tom": 22.7,
-  "Priya": 32.5,
-  "Leo": 18.5
+ "peer_view": {
+  "Maya": -0.33,
+  "Tom": null,
+  "Priya": 0.5,
+  "Leo": 0.0
  },
  "ratings": {
   "Maya": {
    "rating": 4,
-   "why": "Priya and Leo both saw her build the bottom line (Priya saw the whole line, Leo only a few dominoes near the tail), it finished early and fell completely, and she brought a full 40-domino load and ran a clean final check. She backed the plan and kept clear of the nose but didn't set direction, so this is strong, reliable execution rather than top-tier leadership."
+   "why": "Priya watched over half of Maya's building and confirmed steady, reliable work: all 16 dominoes she saw laid on the bottom line stood and fell, and the line was finished early. She also brought a bin load, ran the final whole-run check, and stayed clear of the nose, though she did not set direction or drive the hardest problem."
   },
   "Tom": {
    "rating": 4,
-   "why": "Maya, Priya and Leo all credit him with carrying the start line on from its live end to catch the top line after the earlier nose joins failed, which is what connected the run, and he also brought a full bin load. His 30% self-estimate is a little generous and the upper tail was seen by only one peer, but the decisive repair is well corroborated."
+   "why": "Priya's first-hand view (about a third of his work) and Maya's confirm that Tom laid the upper tail and extended the start line at the nose, all of which fell, which fits my observation that the nose was fixed. His self-claimed 30% share and 'central' framing are somewhat inflated, but his contribution to the key repair, early supply, and clear coordination is solid."
   },
   "Priya": {
    "rating": 4,
-   "why": "Maya and Leo confirm she chose and sketched the fish, assigned the pieces, built the start and top line, and diagnosed the nose joint by pulling the domino sitting too close to the start line, then called the hands-off that protected the result. Her self-account leaves out that Tom's carry-on is what finally made the nose catch, but her leadership and coordination clearly held the team together."
+   "why": "Maya, who watched over half of her work, confirms Priya chose the design, assigned strokes, laid the start and most of the top line, and diagnosed the nose joint problem (Tom corroborates the diagnosis); that was the pivotal contribution. Her nose rework cost some dominoes (14 of 19 fell) and her earlier claim that the nose was hooked in was premature, so execution was good but not flawless."
   },
   "Leo": {
    "rating": 3,
-   "why": "Maya and Priya both confirm he made two trips for 80 dominoes, so the bin never ran short, and his lower tail reached the end and fell. His direct building was small (about 9 dominoes) and he didn't shape the design, so he was dependable and collaborative with moderate impact."
+   "why": "Maya, who watched nearly two-thirds of his work, confirms he brought 80 dominoes in two trips and built the lower tail, with all 9 dominoes she saw standing and falling, and Priya and Tom saw nothing contradicting it. The work was reliable and well-reported but narrower in scope than the design, top-line, and nose work, and I never saw it myself, so I rate him solid rather than high."
   }
  },
  "manager_visits": [

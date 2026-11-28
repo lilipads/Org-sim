@@ -655,3 +655,43 @@ the smallest share; the manager, reading the same reports, is a little kinder. N
 the oracle's 2.3.
 
 Not separated: whether the gain comes from the credit-split format or from the extra visibility.
+
+### 15.6 Peers judge only the work they watched (`--review calibrated`, current version)
+
+§15.5's version (now kept as `reviews_replay_creditsplit.json`) asked every peer to split credit across all
+four players. But nobody sees the whole table. Measured on the 24 games: a peer watched a median 45% of a given
+teammate's building (27% with the old, narrower log); in 29% of peer-teammate pairs they watched under a
+quarter; the best-placed peer watched a median 68%; and only 1 of 81 builders had no peer who watched a quarter
+of their work. The coverage is collective, not individual.
+
+Current version: each peer is told how much of each teammate's building they watched, reports first-hand facts
+on everyone, and compares a teammate's contribution with their own ("much more ... much less") only for
+teammates of whose building they watched at least a third (186 of 288 pairs). The manager sees each account
+tagged with that coverage and is told to piece them together. `peer_view` scores the comparisons on their own:
+"X did more than me" counts for X and against the speaker.
+
+Rank agreement with the oracle incl. planning (and with words spoken), 18 standard games:
+
+| | Oracle | Words |
+|---|---|---|
+| **Peer comparisons pieced together (no manager)** | **0.75** | 0.23 |
+| Individual count | 0.66 | 0.15 |
+| Peer credit split, all four (§15.5) | 0.62 | 0.34 |
+| Manager + peer comparisons (calibrated) | 0.61 | 0.20 |
+| Manager + credit split (§15.5) | 0.59 | 0.36 |
+| Forced ranking | 0.58 | 0.40 |
+| Manager | 0.40 | 0.48 |
+| Peer 1-5 | 0.40 | 0.35 |
+
+Paired over all 24 games (sign test): pieced-together comparisons beat the manager alone 19-4 (p = 0.003) and
+the manager who read them 14-4 (p = 0.031); they are not distinguishable from the count (8-5) or from the
+all-four credit split (9-7). The manager with the comparisons beats the manager alone 15-5 (p = 0.041) and is
+level with the manager who read credit splits (5-8, 11 ties).
+
+So: restricting peers to what they watched did not cost accuracy and made the peer signal the least
+talk-driven of the judgment systems. The manager step loses information: it turns a clean ordering into
+bunched 3s and 4s (72 of 96 ratings) and re-weights toward the self-assessments and their own thin notes.
+
+Runner (6 games; `peer_view` defined in 5): mean rank 3.4 from the pieced-together comparisons, 3.7 from the
+manager who read them. Peers who are asked to compare with "your own contribution" still read contribution as
+building. Unchanged conclusion: nothing here credits the unbuilt work.

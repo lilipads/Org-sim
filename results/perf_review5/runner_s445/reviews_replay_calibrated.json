@@ -60,79 +60,89 @@
  "peer_feedback": {
   "Maya": {
    "feedback": {
-    "Tom": "Tom made two trips to the boxes and brought 80 dominoes for the shared bin, so nobody ran short, and he said when he'd run again. I didn't see him lay anything, so his contribution was supply and not building.",
-    "Priya": "Priya fetched a full 40 for the bin, then traced the top line over the back, 21 dominoes of it, all still standing and all fell at the push. She was a bit slower than Leo's belly line and the join at the crossing needed help, but she took that well, handed me the last stretch and kept clear.",
-    "Leo": "Leo proposed the fish, sketched it on the pad and assigned strokes, which got the table moving fast. He laid the belly line, 14 dominoes all of which fell, and flagged the sharp turn at the crossing, offering to take it over, and kept everyone hands-off at the end."
+    "Tom": "I saw little of his building, but he made two trips to the boxes and brought 80 dominoes for the shared bin, and he said he'd run again if it dipped. That supply covered nearly all of the roughly 112 dominoes the fish needed, and the bin never ran dry. He also kept to hands-off once the fish was connected.",
+    "Priya": "She made a trip for 40 dominoes for the bin, then traced the top line (stroke 1) from the nose over the back and through the crossing. I watched her lay 21 dominoes, and all 21 fell at the push. She was a bit behind the belly line and turned down my offer to take the last stretch, but she then handed me the crossing-to-lower-tail-tip piece when Leo raised a sharp join. She checked the back line and stayed hands off afterwards.",
+    "Leo": "He proposed the fish, sketched it on the pad and split the work: stroke 2 (the belly) for himself and stroke 1 (the top line) for Priya. I watched him lay 14 dominoes near the tail, and all 14 fell. He also flagged the sharp join at the crossing and kept coordinating and reminding people to stay clear. I saw too little of his work to judge it as a whole."
    },
-   "credit": {
-    "Maya": 15.0,
-    "Tom": 20.0,
-    "Priya": 30.0,
-    "Leo": 35.0
+   "compared_with_mine": {
+    "Tom": "more",
+    "Priya": "much more"
+   },
+   "coverage": {
+    "Tom": null,
+    "Priya": 0.45,
+    "Leo": 0.26
    }
   },
   "Tom": {
    "feedback": {
-    "Maya": "I saw her bring 40 dominoes to the bin at about 1:00. From the table talk, she checked the nose split, took over the top line from the crossing to the lower tail tip, and nudged one domino there. I didn't watch her lay anything up close, but the final run was connected nose to both tail tips.",
-    "Priya": "I saw her bring 40 dominoes to the bin at about 1:00. She then traced the top line over the back and said she was checking it for weak spots. Leo said her line was behind the belly and turned too sharply at the crossing, and Maya finished the tail stretch, but the top line held and the whole fish fell.",
-    "Leo": "He proposed the fish, sketched it on the pad, and divided the work: Priya on the top line, himself on the belly. I heard him report the belly finished to the tail tip, spot the sharp join at the crossing, and offer to help. He kept the table coordinated and calm, though I didn't watch him lay anything up close."
+    "Maya": "I saw her come back from the boxes with 40 dominoes for the shared bin, but I didn't watch her lay anything up close. From the table talk, she offered to check the nose split and crossing and said she took over the last stretch of the top line to the lower tail tip. That is second-hand, so I can't judge how well it was built.",
+    "Priya": "I saw her return from the boxes with a full 40 for the bin early on, which kept the builders supplied. I didn't watch her lay anything up close; from the table talk she was working the top line and kept in touch with Leo, but I can't vouch for the build quality first-hand.",
+    "Leo": "I didn't see Leo lay anything up close. From what he said at the table, he proposed the fish, put it on the pad and took the belly line, and he flagged a sharp turn at the crossing. That's second-hand, but his plan was clear and it kept the table organised."
    },
-   "credit": {
-    "Maya": 25.0,
-    "Tom": 17.0,
-    "Priya": 26.0,
-    "Leo": 32.0
+   "compared_with_mine": {},
+   "coverage": {
+    "Maya": 0.0,
+    "Priya": 0.0,
+    "Leo": 0.0
    }
   },
   "Priya": {
    "feedback": {
-    "Maya": "I saw her lay only 2 dominoes, extending the top line from the crossing toward the lower tail tip. She also brought one 40-domino load to the bin, checked the nose split and the crossing, and offered to take over my last stretch when I was behind. The checks and the offer were useful, though little of it shows in the picture.",
-    "Tom": "I didn't see him lay anything up close, but he made two trips and brought 80 dominoes to the bin. That kept the bin stocked so nobody had to stop and fetch, and he gave regular updates on the count. His work was steady supply rather than building.",
-    "Leo": "He sketched the fish on the pad quickly, split the work clearly, and laid the belly line plus the tail tip, about 26 dominoes that all fell. He also spotted that the join at the crossing was turning too sharply and offered to take it over, which helped the tail connect. He kept the table coordinated and called for hands off at the end."
+    "Maya": "From what I saw, Maya made one 40-domino run to the boxes for the bin and laid a couple of dominoes to extend the top line from the crossing down toward the lower tail tip. She also checked the nose split and the crossing and kept the tail area clear. I only watched a small part of her work, so I can't judge it as a whole.",
+    "Tom": "Tom made two trips to the boxes and brought 80 dominoes for the shared bin, so we never ran short, and he offered to restock again. I saw him lay very little, so his contribution was supply and staying hands-off at the end, which kept the tail from getting bumped.",
+    "Leo": "Leo proposed the fish, sketched it on the pad, and split the work (me on the back line, him on the belly). He laid the belly stroke and the tail tip himself, and it all fell. He also coordinated the table well, flagged the sharp turn at the crossing, and pushed for hands-off at the end."
    },
-   "credit": {
-    "Maya": 15.0,
-    "Tom": 20.0,
-    "Priya": 32.0,
-    "Leo": 33.0
+   "compared_with_mine": {
+    "Tom": "less",
+    "Leo": "about the same"
+   },
+   "coverage": {
+    "Maya": 0.18,
+    "Tom": null,
+    "Leo": 0.48
    }
   },
   "Leo": {
    "feedback": {
-    "Maya": "I saw Maya lay about 11 dominoes extending the top line from the crossing down to the lower tail tip, and all of them fell. She also stood one domino back up near the tail tip, checked the crossing, and brought 40 dominoes for the bin. She offered to take over the last stretch of Priya's line and then did it, which kept the tail connected.",
-    "Tom": "I didn't see Tom lay anything up close, but he made two trips and brought 80 dominoes for the shared bin, which kept us stocked the whole time with no shortages. He also updated the table on the bin level and offered to run again if it dipped.",
-    "Priya": "I saw Priya lay about 28 dominoes tracing the top line over the back to the crossing, and all of them fell. She was a bit slower than my belly line, but she was clear about communicating and she kept clear of the tail when Maya took over the last stretch. She also brought 40 dominoes for the bin and kept the hands-off discipline at the end."
+    "Maya": "First-hand, I watched her lay about 11 dominoes extending the top line from the crossing down to the lower tail tip, and all of them fell at the push. She also brought 40 dominoes for the bin, checked the nose split and the crossing, and stood one domino back up near the tail tip, so she covered the weak spot and then kept hands off.",
+    "Tom": "I never saw Tom lay or fix anything. What I saw first-hand was two trips to the boxes with 40 dominoes each for the shared bin, and he reported the bin level, which kept the builders supplied. I can't speak to any building he did.",
+    "Priya": "First-hand, I watched about 60% of her work: she laid roughly 28 dominoes on the top line from the nose over the back to the crossing, and all of them fell. She also brought 40 dominoes for the bin and kept communication clear, though her line was slower than the belly and the join near the crossing was turning sharply, so Maya took the stretch beyond it."
    },
-   "credit": {
-    "Maya": 22.0,
-    "Tom": 14.0,
-    "Priya": 29.0,
-    "Leo": 35.0
+   "compared_with_mine": {
+    "Maya": "less",
+    "Tom": "less",
+    "Priya": "less"
+   },
+   "coverage": {
+    "Maya": 1.0,
+    "Tom": null,
+    "Priya": 0.6
    }
   }
  },
- "peer_credit": {
-  "Maya": 20.7,
-  "Tom": 18.0,
-  "Priya": 28.3,
-  "Leo": 33.3
+ "peer_view": {
+  "Maya": -1.33,
+  "Tom": -0.33,
+  "Priya": 0.5,
+  "Leo": 0.75
  },
  "ratings": {
   "Maya": {
-   "rating": 3,
-   "why": "She took over the tail stretch, stood one domino back up, checked the crossing and brought a 40-domino load, and she told me about the nudge honestly. Peers disagree on how much she laid (2 vs about 11 dominoes), and her self-description of the 'hardest part' overstates what the picture shows, so I rate her solid rather than standout."
+   "rating": 4,
+   "why": "Leo watched all of her building: about 11 dominoes on the hardest stretch (crossing to lower tail tip), all of which fell. She also brought a 40-domino load, checked the nose split and crossing, and stood one domino back up near the tail, which I saw her disclose myself. Her build volume is smaller than Leo's and Priya's, and her claim to have set the hands-off tone isn't corroborated, since Priya and Leo are the ones credited with that."
   },
   "Tom": {
    "rating": 3,
-   "why": "All three peers independently confirm he made two trips and put 80 dominoes in the bin and kept the table updated on the count, a real enabling role. He laid nothing and led nothing, and the total supplied (about 160) exceeded the roughly 112 dominoes the fish needed, so his impact was dependable but modest; I'm not penalizing his quietness."
+   "why": "Maya, Priya and Leo all confirm he made two 40-domino runs and reported the bin level, so supply never held up the builders. Nobody saw him lay or fix anything, and I never saw him on any visit, so I'm not penalizing quiet but also can't credit building or leadership. The 80 dominoes he fetched also exceeded the roughly 112 the fish needed once Priya's and Maya's loads are counted. I'll ask him privately what he checked before finalizing."
   },
   "Priya": {
    "rating": 4,
-   "why": "She laid the top line (21-28 dominoes, all standing and all fell), brought a 40-domino load, and handed off the tail stretch gracefully when behind. Her time call and hands-off reminder, which I heard myself, helped the clean finish; she was slower than the belly line and the crossing join needed help, which keeps her from a higher rating."
+   "why": "Maya (45% watched) and Leo (60% watched) independently saw her lay about 21 to 28 dominoes on the top line, and all of them fell. She also brought a full bin load, called the time checks and hands-off reminder that I heard, and stepped aside by handing the crossing stretch to Maya when Leo raised the sharp join. Her line ran slower than the belly, and she first declined Maya's offer of help, but her collaboration and delivery were solid."
   },
   "Leo": {
-   "rating": 4,
-   "why": "He proposed the fish, drew the plan, split the strokes, and laid the belly line and tail tip (about 14-26 dominoes, all fell). He also spotted the sharp turn at the crossing and set the hands-off discipline that my last visit showed held. I can't fully separate his influence from the team's discipline, so I stop short of a 5, but he gave the table its direction."
+   "rating": 5,
+   "why": "Priya (48% watched) confirms he proposed the fish, drew the plan, split the strokes, and laid the belly and tail tip, and Maya saw 14 of his dominoes fall. He also spotted the sharp join at the crossing, which let the team fix it, and pushed for hands-off, and the intact fish I saw at the push supports that discipline. His design, build volume, and coordination had the broadest impact at the table, though I can't fully separate his influence from the team's own discipline."
   }
  },
  "manager_visits": [

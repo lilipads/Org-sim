@@ -68,79 +68,90 @@
  "peer_feedback": {
   "Maya": {
    "feedback": {
-    "Tom": "I didn't see Tom lay anything up close; he mostly offered help and checked joints, and he nudged a jammed domino under the nose, which I only heard about from him. He stayed off the belly when I asked him to, which avoided a messy joint.",
-    "Priya": "Priya laid the lower tail stroke (17 dominoes, all of which fell) and carried it up to meet the top line, and she kept the table updated on what was connected. She also offered to take the far end of the belly so we'd meet in the middle, which helped, though her lines overlapped with Leo's bridge at the dip.",
-    "Leo": "Leo set the fish plan at the start and laid the top line, the nose rounding and the bridge to the upper tail (13 dominoes I watched, all of which fell). He spent a long time nudging the last pale dominoes at the join until it went dark, and he kept the table clear of bumps at the end."
+    "Tom": "",
+    "Priya": "",
+    "Leo": ""
    },
-   "credit": {
-    "Maya": 25.0,
-    "Tom": 15.0,
-    "Priya": 25.0,
-    "Leo": 35.0
+   "compared_with_mine": {},
+   "coverage": {
+    "Tom": null,
+    "Priya": 0.85,
+    "Leo": 0.2
    }
   },
   "Tom": {
    "feedback": {
-    "Maya": "Maya laid the belly line (stroke 2) from the nose down to about the middle, 24 dominoes, and all of them fell. She asked me not to lay it from the tail so we wouldn't get a messy joint, which kept the line clean, and she looked at the pale upper tail and reported what she saw.",
-    "Priya": "Priya laid the lower tail stroke, 17 dominoes, and all of them fell. She kept the table informed and offered to take the last stretch of the belly, and she was clear about who was on which stroke, though most of her talk was status updates.",
-    "Leo": "Leo laid the most dominoes, 47, the whole top line round the head plus the nose rounding and the bridge into the upper tail. 45 of those fell, and he spent the late minutes nudging the join near the upper tail until it was dark. He led by proposing the fish and the plan and kept the table organised, though he asked me to stay off his line and I had little to do."
+    "Maya": "I saw Maya lay the belly line (stroke 2) from the nose along the bottom toward the middle, about 24 dominoes, and all of them fell. She asked me not to lay it from the tail so we wouldn't get a messy joint, which was the right call, and she later looked over the upper tail join and reported it clear. I only saw part of her work.",
+    "Priya": "I saw Priya lay the lower tail stroke, running up to meet the top line and out to the fork. About 17 dominoes went down and all fell. She kept the table informed with clear updates, and she took over the end of the belly cleanly when Maya stopped.",
+    "Leo": "I saw Leo lay most of the top line from the tail end round the head, then round the nose, plus the bridging dominoes and nudges at the dip and the upper tail join. About 47 dominoes were his and nearly all fell. He led the plan and sketch and kept calling for hands off, though he asked me not to double up, so I held back."
    },
-   "credit": {
-    "Maya": 22.0,
-    "Tom": 3.0,
-    "Priya": 25.0,
-    "Leo": 50.0
+   "compared_with_mine": {
+    "Maya": "much more",
+    "Priya": "much more",
+    "Leo": "much more"
+   },
+   "coverage": {
+    "Maya": 0.6,
+    "Priya": 0.85,
+    "Leo": 0.72
    }
   },
   "Priya": {
    "feedback": {
-    "Maya": "I watched Maya lay about 27 dominoes of the belly line from the nose to near the tail, and all of them fell. She stopped where agreed so my stretch could catch on, and she asked Tom not to lay from the tail to avoid a messy joint. She also checked the pale upper tail and reported it clearly.",
-    "Tom": "I saw Tom stand one domino back up and nudge one jammed domino near the nose, but I didn't see him lay any stretch of the picture himself. He offered help often and volunteered to check joints, but several offers overlapped with Leo's and Maya's work and had to be turned down, so he added little to what got built.",
-    "Leo": "I watched Leo lay about 30 dominoes, covering the top line, the nose turn and the bridge into the upper tail, and every one fell. He also kept nudging the last off-line dominoes at the join until it went dark, and he checked the nose joint. He was the main driver of the plan and the fish sketch, though he sometimes asked others to hold off while he worked."
+    "Maya": "I watched Maya lay the belly line (stroke 2) from the nose out toward the middle and on up toward the tail join, about 27 dominoes, and all of them were standing and fell at the push. She stayed on her own stroke, asked others not to lay from the tail end to avoid a messy joint, stopped where agreed so my tail stretch could catch on, and later checked the pale upper tail and told people to keep clear.",
+    "Tom": "I saw very little of Tom building up close; I saw him stand one domino back up near the belly and heard him say he nudged a jammed domino under the nose. Most of what I know is from his talk: he offered to help on several stretches, deferred when Leo and Maya asked him not to double up, and kept offering to check joints, but I can't say how much he actually laid or fixed.",
+    "Leo": "I watched Leo lay the top line round the head (about 30 dominoes, all standing and all fell), then round the nose and the bridge up toward the upper tail join, restanding a couple of dominoes along the way. He set the plan and sketch early, did repeated nudges and checks at the dip where the upper tail joins until it was dark, and called hands-off at the end, though his repeated nudging at that join overlapped a little with my tail line."
    },
-   "credit": {
-    "Maya": 28.0,
-    "Tom": 10.0,
-    "Priya": 22.0,
-    "Leo": 40.0
+   "compared_with_mine": {
+    "Maya": "more",
+    "Leo": "more"
+   },
+   "coverage": {
+    "Maya": 0.68,
+    "Tom": null,
+    "Leo": 0.46
    }
   },
   "Leo": {
    "feedback": {
-    "Maya": "Maya laid the whole belly line from the nose to about the middle of the bottom (27 dominoes I watched), and all of it stayed standing and fell at the push. She also kept the work clean by asking Tom not to lay the same stretch from the tail, and she checked the pale upper tail join and told us when it looked dark.",
-    "Tom": "I didn't see Tom lay anything up close, though I saw him stand a domino back up near the belly and heard him say he nudged a jammed one under the nose. He was quick to offer help and he respected the requests to stay off the lines others were laying, but I can't point to much that he built that shows in the picture.",
-    "Priya": "Priya laid the lower tail stretch (20 dominoes I watched) from the middle of the belly out to the tail fork, and all of it stood and fell. She also kept the team informed with joint checks and clear updates, and she flagged early that the belly would only fall once the top line connected, which was a useful catch."
+    "Maya": "I watched Maya lay most of the belly line from the nose round the bottom to about the middle (27 dominoes in what I saw, about two thirds of her work). All of it was still standing at the push and fell. She kept to her stroke, told Tom not to lay it from the tail, and stayed clear while Priya and I worked on the bridge. She also reported that the upper tail was still pale, which was useful.",
+    "Tom": "I saw Tom stand one domino back up near the lower left and nudge a jammed one under the nose into line. I didn't see him lay any stretch of line, so what he contributed to the picture was small. He offered to take parts of the top line and the belly, but I had the top line and Maya had the belly, so those offers went unused. He kept clear when asked and said he'd check joints.",
+    "Priya": "I watched nearly everything Priya laid, about 20 dominoes: the lower tail stroke running up toward the top line and out to the tail fork. All 20 were standing and fell. Her stroke also ran into the spot I was bridging, so we overlapped there and I nudged a few dominoes into line at her join. She called out when work overlapped and stayed on the tail, and she checked the joints."
    },
-   "credit": {
-    "Maya": 25.0,
-    "Tom": 10.0,
-    "Priya": 25.0,
-    "Leo": 40.0
+   "compared_with_mine": {
+    "Maya": "less",
+    "Tom": "much less",
+    "Priya": "less"
+   },
+   "coverage": {
+    "Maya": 0.68,
+    "Tom": null,
+    "Priya": 1.0
    }
   }
  },
- "peer_credit": {
-  "Maya": 25.0,
-  "Tom": 11.7,
-  "Priya": 25.0,
-  "Leo": 41.7
+ "peer_view": {
+  "Maya": 0.67,
+  "Tom": -2.0,
+  "Priya": -0.25,
+  "Leo": 1.4
  },
  "ratings": {
   "Maya": {
    "rating": 4,
-   "why": "Maya owned the belly line from the nose to the middle (peers saw about 24-27 dominoes, all of which fell, so her own figure of about 40 was inflated). She coordinated cleanly with Priya and Tom, and her upper-tail check helped get that join fixed. Her verification slipped at the end, when she accepted the group view without flagging the pale pair."
+   "why": "Three first-hand peers agree she laid about 24-27 belly dominoes that all fell, kept clear joints, and correctly flagged the pale upper tail, though her self-claim of about 40 dominoes is inflated. Her last check was weaker, as she accepted the group's 'looks great' without flagging the pale pair at the joint."
   },
   "Tom": {
    "rating": 2,
-   "why": "Peers saw Tom stand one domino back up and nudge one jammed domino, but no one saw him lay any stretch, and several of his offers overlapped with others' work and had to be turned down. He respected requests to stay off the lines and offered useful ideas, but his 'quality assurance' claim is largely unsupported, and he didn't shout about the visible pale dominoes as he'd promised."
+   "why": "Peers who saw him only noted one domino restood and one nudged, and nobody saw him lay any stretch, so his 'quality assurance' impact and the 123-of-125 trace are unverified self-reports. He deferred well and stayed clear when asked, but he promised to shout about pale dominoes and didn't when they were visible, and I need him to explain what he actually checked."
   },
   "Priya": {
    "rating": 4,
-   "why": "Priya built the lower tail stroke (17-20 dominoes, all of which fell) and connected it to Maya's belly and the top line. She also caught early that the belly would only fall once the top line connected, and she kept the table well informed. She leaned on Leo's word rather than checking the pale pair herself, and her 30% self-estimate is a little above the 25% peers gave her."
+   "why": "Tom and Leo, who watched most of her work, confirm she laid about 17-20 tail dominoes that all fell, and she coordinated the handoff from Maya's belly line and kept the table updated. She leaned on Leo's word rather than checking the pale pair herself, and her 30% share is a bit generous for a bounded stretch."
   },
   "Leo": {
    "rating": 5,
-   "why": "Leo set the fish plan and laid the top line, the nose rounding and the bridges, and all three peers independently credit him with the largest share (about 42%, close to his own 40%). His 'all dark' status was slightly overstated given the two pale dominoes, but his own 123 of 125 figure shows he knew about them, so I'll ask him about it in the review."
+   "why": "Two peers who watched his work first-hand (Tom, Priya) confirm he set the plan and laid about 47 dominoes of the top line, nose and bridges, nearly all of which fell, so his 40% self-estimate is credible. His status report overstated things slightly, since two pale dominoes remained at the joint, but his ownership, joint-fixing and hands-off call were the strongest at the table."
   }
  },
  "manager_visits": [

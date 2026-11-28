@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "All three teammates saw her propose the fish, sketch it and assign strokes, and the design fell through in one push, which is high-leverage leadership. No one saw her lay dominoes, she said she'd close the gap near Priya's line but Priya closed it herself, and I never saw her check the right-side joint, so I'm holding her below the top rating."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "Two peers watched about 21 of his dominoes in the start and top line, and Leo saw 9. All of them were standing and fell, and he stayed hands-off afterward, so he delivered a clean, reliable stroke. His claimed joint checks aren't confirmed by anyone, and his self-estimated 30% share is generous compared with the quick top line he is credited with, so solid rather than standout."
+ },
+ "Priya": {
+  "rating": 5,
+  "why": "She laid the most dominoes by every peer's count (22 to 50 watched, all of which fell), carried the bottom line round the lower tail on her own initiative, and closed the final joint herself. She also coordinated the meeting point with Leo to avoid double-laying and kept the table informed, and I saw her discipline in calling hands off, so this is the strongest all-round contribution."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "He built the tail, the fiddliest stretch (12 to 22 dominoes seen by peers, all of which fell), and flagged the pinch risk early, accepted the test result and kept his stroke separate to avoid collisions. He held his end cleanly so Priya could close the joint, and his low credit from Priya reflects how little of his work she watched rather than weak output. I couldn't verify how he handled the crowded right side, so I stop at 4."
+ }
+}

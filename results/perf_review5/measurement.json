@@ -51,7 +51,7 @@
      "Hana": 3,
      "Jack": 1
     },
-    "calibrated": {
+    "creditsplit": {
      "Sofia": 5,
      "Omar": 3,
      "Hana": 4,
@@ -62,6 +62,18 @@
      "Omar": 19.7,
      "Hana": 18.7,
      "Jack": 33.3
+    },
+    "calibrated": {
+     "Sofia": 5,
+     "Omar": 3,
+     "Hana": 3,
+     "Jack": 2
+    },
+    "peer_view": {
+     "Sofia": 0.75,
+     "Omar": -0.75,
+     "Hana": -1.0,
+     "Jack": 0.6
     }
    },
    "claimed": {
@@ -123,7 +135,7 @@
      "Priya": 5,
      "Leo": 1
     },
-    "calibrated": {
+    "creditsplit": {
      "Maya": 4,
      "Tom": 4,
      "Priya": 4,
@@ -134,6 +146,18 @@
      "Tom": 24.3,
      "Priya": 25.3,
      "Leo": 21.7
+    },
+    "calibrated": {
+     "Maya": 4,
+     "Tom": 4,
+     "Priya": 4,
+     "Leo": 3
+    },
+    "peer_view": {
+     "Maya": 0.33,
+     "Tom": 0.25,
+     "Priya": 0.5,
+     "Leo": -1.0
     }
    },
    "claimed": {
@@ -195,7 +219,7 @@
      "Hana": 3,
      "Jack": 5
     },
-    "calibrated": {
+    "creditsplit": {
      "Sofia": 3,
      "Omar": 4,
      "Hana": 3,
@@ -206,6 +230,18 @@
      "Omar": 26.3,
      "Hana": 17.7,
      "Jack": 34.0
+    },
+    "calibrated": {
+     "Sofia": 3,
+     "Omar": 4,
+     "Hana": 3,
+     "Jack": 4
+    },
+    "peer_view": {
+     "Sofia": -0.33,
+     "Omar": 0.75,
+     "Hana": -1.25,
+     "Jack": 0.6
     }
    },
    "claimed": {
@@ -267,7 +303,7 @@
      "Priya": 3,
      "Leo": 5
     },
-    "calibrated": {
+    "creditsplit": {
      "Maya": 3,
      "Tom": 3,
      "Priya": 4,
@@ -278,6 +314,18 @@
      "Tom": 18.0,
      "Priya": 28.3,
      "Leo": 33.3
+    },
+    "calibrated": {
+     "Maya": 4,
+     "Tom": 3,
+     "Priya": 4,
+     "Leo": 5
+    },
+    "peer_view": {
+     "Maya": -1.33,
+     "Tom": -0.33,
+     "Priya": 0.5,
+     "Leo": 0.75
     }
    },
    "claimed": {
@@ -339,7 +387,7 @@
      "Hana": 1,
      "Jack": 3
     },
-    "calibrated": {
+    "creditsplit": {
      "Sofia": 5,
      "Omar": 3,
      "Hana": 3,
@@ -350,6 +398,18 @@
      "Omar": 21.0,
      "Hana": 19.3,
      "Jack": 33.3
+    },
+    "calibrated": {
+     "Sofia": 4,
+     "Omar": 4,
+     "Hana": 3,
+     "Jack": 4
+    },
+    "peer_view": {
+     "Sofia": 0.67,
+     "Omar": -1.0,
+     "Hana": -0.33,
+     "Jack": 0.67
     }
    },
    "claimed": {
@@ -411,7 +471,7 @@
      "Priya": 3,
      "Leo": 1
     },
-    "calibrated": {
+    "creditsplit": {
      "Maya": 4,
      "Tom": 4,
      "Priya": 4,
@@ -422,6 +482,12 @@
      "Tom": 22.7,
      "Priya": 32.5,
      "Leo": 18.5
+    },
+    "calibrated": {
+     "Maya": 4,
+     "Tom": 4,
+     "Priya": 4,
+     "Leo": 3
     }
    },
    "claimed": {
@@ -474,7 +540,7 @@
    "flat": 0,
    "runner_rank": 3.75
   },
-  "calibrated": {
+  "creditsplit": {
    "n": 6,
    "rho_oracle": 0.29,
    "rho_oracle_planning": 0.59,
@@ -494,6 +560,26 @@
    "flat": 0,
    "runner_rank": 3.83
   },
+  "calibrated": {
+   "n": 6,
+   "rho_oracle": 0.03,
+   "rho_oracle_planning": 0.33,
+   "rho_words": 0.6,
+   "top_hit": 0.42,
+   "bottom_hit": 0.08,
+   "flat": 0,
+   "runner_rank": 3.67
+  },
+  "peer_view": {
+   "n": 5,
+   "rho_oracle": 0.47,
+   "rho_oracle_planning": 0.79,
+   "rho_words": 0.42,
+   "top_hit": 0.3,
+   "bottom_hit": 0.6,
+   "flat": 0,
+   "runner_rank": 3.4
+  },
   "self": {
    "n": 6,
    "claimed_total_mean": 112.83,
@@ -502,17 +588,30 @@
   "individual~peer": 0.62,
   "individual~manager": 0.26,
   "individual~forced": 0.42,
-  "individual~calibrated": 0.64,
+  "individual~creditsplit": 0.64,
   "individual~peer_credit": 0.93,
+  "individual~calibrated": 0.65,
+  "individual~peer_view": 0.75,
   "peer~manager": 0.52,
   "peer~forced": 0.54,
-  "peer~calibrated": 0.59,
+  "peer~creditsplit": 0.59,
   "peer~peer_credit": 0.65,
+  "peer~calibrated": 0.66,
+  "peer~peer_view": 0.46,
   "manager~forced": 0.66,
-  "manager~calibrated": 0.61,
+  "manager~creditsplit": 0.61,
   "manager~peer_credit": 0.33,
-  "forced~calibrated": 0.47,
+  "manager~calibrated": 0.78,
+  "manager~peer_view": 0.2,
+  "forced~creditsplit": 0.47,
   "forced~peer_credit": 0.42,
-  "calibrated~peer_credit": 0.73
+  "forced~calibrated": 0.78,
+  "forced~peer_view": 0.25,
+  "creditsplit~peer_credit": 0.73,
+  "creditsplit~calibrated": 0.8,
+  "creditsplit~peer_view": 0.71,
+  "peer_credit~calibrated": 0.74,
+  "peer_credit~peer_view": 0.83,
+  "calibrated~peer_view": 0.58
  }
 }

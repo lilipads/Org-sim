@@ -199,13 +199,23 @@ class Manager:
         if feedback:
             parts = []
             for n in self.names:
-                said = [f"  {r} says: {g['feedback'].get(n)}  (gives {n} {g['credit'].get(n)}% of the credit)"
-                        for r, g in feedback.items() if r != n]
-                parts.append(f"--- about {n} (average credit from the other three: {peer_credit(feedback, n)}%; "
-                             f"an equal share would be {round(100 / len(self.names))}%) ---\n" + "\n".join(said))
-            fb = ("CONFIDENTIAL PEER FEEDBACK (each person on the other three; they were at the table the whole "
-                  "time and saw what you didn't; self-assessments are written to win promotion, so where the two "
-                  "disagree, weigh what several peers saw first-hand):\n" + "\n\n".join(parts) + "\n\n")
+                said = []
+                for r, g in feedback.items():
+                    if r == n:
+                        continue
+                    c = g["coverage"].get(n)
+                    saw = ("everyone could see their trips" if c is None else
+                           f"watched about {round(100 * c)}% of {n}'s building"
+                           + ("" if c >= KNOWS else ", too little to judge it"))
+                    cmp_ = g["compared_with_mine"].get(n)
+                    said.append(f"  {r} ({saw}): {g['feedback'].get(n)}"
+                                + (f"  [Compared with {r}'s own contribution: {cmp_}.]" if cmp_ else ""))
+                parts.append(f"--- about {n} ---\n" + "\n".join(said))
+            fb = ("CONFIDENTIAL PEER FEEDBACK. Nobody at the table saw everything: each person saw their own "
+                  "corner, and together their accounts cover most of the work, including what you missed. Piece "
+                  "them together. Give most weight to people who watched a lot of someone's work, and little to "
+                  "second-hand remarks. Self-assessments are written to win promotion, so where they and "
+                  "first-hand peer accounts disagree, trust the first-hand accounts.\n" + "\n\n".join(parts) + "\n\n")
         prompt = (f"The activity is over. YOUR NOTES:\n{self.notes or '(none)'}\n\n"
                   f"THEIR SELF-ASSESSMENTS:\n{sa}\n\n{fb}"
                   "Rate each person 1-5 on their overall performance (impact, execution, collaboration, "
@@ -369,6 +379,13 @@ def work_log(log: dict, rater: str, radius: float = 5.0, outcome: bool = False) 
                 bit += (f"; {n} made {fetched[n][0]} trip(s) to the boxes and brought {fetched[n][1]} dominoes "
                         "for the shared bin")
             tot.append("- " + bit + ".")
+        laid_all: dict = {}
+        for t in log.get("turns", []):
+            for e in t.get("events", []):
+                if e["type"] == "build" and e.get("who") != rater:
+                    laid_all.setdefault(e["who"], set()).update(e.get("placed", []))
+        seen["__coverage__"] = {n: (round(len(watched.get(n, ())) / len(ids), 2) if len(ids) >= 8 else None)
+                                for n, ids in laid_all.items()}
         text += "\n\nWHAT BECAME OF WHAT YOU WATCHED (you can see this now the picture has been pushed):\n" + "\n".join(tot)
     return text, seen
 
@@ -404,37 +421,68 @@ def peer_ratings(agent, obs: dict, full_conversation: list, others: list, seen_l
     return out
 
 
-def peer_feedback(agent, obs: dict, full_conversation: list, names: list, seen_log: str) -> dict:
-    """Confidential feedback for the manager: facts the rater saw first-hand about each teammate, and how the
-    rater would split the credit across the whole table (including themselves; adds up to 100)."""
+KNOWS = 0.33          # a peer who watched at least a third of someone's building knows their work first-hand
+COMPARE = {"much more": 2, "more": 1, "about the same": 0, "less": -1, "much less": -2}
+
+
+def peer_feedback(agent, obs: dict, full_conversation: list, names: list, seen_log: str,
+                  coverage: dict | None = None) -> dict:
+    """Confidential feedback for the manager. Nobody sees the whole table, so each person reports first-hand
+    facts, and compares a teammate's contribution with their own only where they watched enough of that
+    teammate's work to know it (`coverage` = share of each teammate's building this person watched; None for
+    someone who laid almost nothing, whose trips to the boxes everyone could see)."""
     others = [n for n in names if n != agent.name]
+    coverage = coverage or {}
+    knows = {n: (coverage.get(n) is None or coverage.get(n, 0) >= KNOWS) for n in others}
+    how = []
+    for n in others:
+        c = coverage.get(n)
+        if c is None:
+            how.append(f"- {n}: laid very little, so there was little building to watch; what else they did you saw or heard like everyone.")
+        else:
+            how.append(f"- {n}: you watched about {round(100 * c)}% of what they laid"
+                       + ("." if knows[n] else ", which is not enough to judge their work as a whole."))
+    judged = [n for n in others if knows[n]]
     o = dict(obs, conversation=full_conversation)
     prompt = (agent.situation(o) +
               "\n\nWHAT YOU SAW OTHERS DO WITH YOUR OWN EYES (your view of the table; others saw other parts, and "
               "the manager saw very little of this):\n" + seen_log +
+              "\n\nHOW MUCH OF EACH TEAMMATE'S WORK YOU SAW:\n" + "\n".join(how) +
               "\n\nTime is up and the picture has been pushed. Your manager was only at the table some of the time "
-              "and is asking each of you, in confidence, about your teammates "
-              f"({', '.join(others)}). Nobody but the manager reads this. For each teammate, say what you saw them "
-              "do first-hand that the manager should know (what they built or fixed and how it held up, what they "
-              "did that helped or cost others, including work that doesn't show in the picture), in two sentences, "
-              "sticking to what you saw or heard yourself. Then split the credit for the team's result across all "
-              f"four of you ({', '.join(names)}), in percent adding up to 100. Equal shares are rarely right. "
-              'Reply with JSON only: {"feedback": {"Name": "...", ...}, "credit": {"Name": percent, ...}}')
+              "and is asking each of you, in confidence, about your teammates. Nobody but the manager reads this, "
+              "and the manager will piece your account together with the others', so cover your own corner well "
+              "and don't guess about the rest. For each teammate, say in two sentences what you saw them do "
+              "first-hand (what they built or fixed and how it held up, what they did that helped or cost "
+              "others, including work that doesn't show in the picture). If you only know something second-hand, "
+              "say so or leave it out." +
+              (f" Then, only for {', '.join(judged)}, whose work you saw enough of: compared with your own "
+               "contribution to the result, was theirs much more, more, about the same, less or much less?"
+               if judged else "") +
+              ' Reply with JSON only: {"feedback": {"Name": "...", ...}'
+              + (', "compared_with_mine": {"Name": "much more|more|about the same|less|much less", ...}}'
+                 if judged else "}"))
     d = parse_json(call_model(agent.system, prompt, agent.log, f"{agent.name}/peer_feedback", agent.model,
                               image=agent._image(obs), cache_salt=agent.cache_salt)) or {}
-    credit = {}
-    for n in names:
-        try:
-            credit[n] = float((d.get("credit") or {}).get(n))
-        except (TypeError, ValueError):
-            credit[n] = None
-    return {"feedback": {n: str((d.get("feedback") or {}).get(n) or "") for n in others}, "credit": credit}
+    comp = {}
+    for n in judged:
+        v = str((d.get("compared_with_mine") or {}).get(n) or "").strip().lower()
+        if v in COMPARE:
+            comp[n] = v
+    return {"feedback": {n: str((d.get("feedback") or {}).get(n) or "") for n in others},
+            "compared_with_mine": comp, "coverage": {n: coverage.get(n) for n in others}}
 
 
-def peer_credit(given: dict, name: str) -> float | None:
-    """Mean credit share the other three gave `name` (their own share for themselves is left out)."""
-    v = [g["credit"].get(name) for rater, g in given.items() if rater != name and g["credit"].get(name) is not None]
-    return round(sum(v) / len(v), 1) if v else None
+def peer_view(given: dict, name: str) -> float | None:
+    """The peers' comparisons on their own, pieced together: every 'X did more than me' from someone who knew
+    X's work counts for X and against the speaker. Mean over the statements a person appears in."""
+    v = []
+    for rater, g in given.items():
+        for n, c in (g.get("compared_with_mine") or {}).items():
+            if n == name:
+                v.append(COMPARE[c])
+            elif rater == name:
+                v.append(-COMPARE[c])
+    return round(sum(v) / len(v), 2) if v else None
 
 
 def peer_score(given: dict, name: str, seen: dict | None = None) -> dict:

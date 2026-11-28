@@ -64,79 +64,87 @@
  "peer_feedback": {
   "Sofia": {
    "feedback": {
-    "Omar": "I watched Omar lay about 28 dominoes of the upper tail, steadily and in small batches, and all of them were still standing and fell at the push. He kept the tip soft and curved, brought it down to the notch without forcing a join, and kept the table updated.",
-    "Hana": "Hana proposed the fish, sketched it on the pad, and assigned the strokes, which got everyone building within the first minute. I saw her lay the first stretch of the top body line and close the broken joint after the first bend, and she checked the notch at the end and told Omar to leave a tight domino alone.",
-    "Jack": "Jack built the lower tail, about 20 dominoes that all stood and fell, and he got it done early with a soft tip. He then checked the joins around the fork and kept clear of Omar's corner to avoid bumps, and he offered to help finish the notch."
+    "Omar": "I watched him lay about 28 dominoes for the upper tail, steadily around the tip and down toward the notch, and all 28 were standing and fell at the push. He kept the curve soft, gave regular progress updates, and kept his hands out of other people's areas.",
+    "Hana": "I only saw a small part of her work: about 8 dominoes near the nose and top run, plus one she stood back up near the first bend, and all of those fell. She also sketched the fish and assigned the strokes, but I didn't see enough of her building to judge it as a whole.",
+    "Jack": "I watched him lay about 20 dominoes for the lower tail, round the tip, and all 20 fell at the push. He finished early, checked the joins around the fork, and then stayed clear of Omar's corner so nobody got bumped."
    },
-   "credit": {
-    "Sofia": 24.0,
-    "Omar": 26.0,
-    "Hana": 28.0,
-    "Jack": 22.0
+   "compared_with_mine": {
+    "Omar": "about the same",
+    "Jack": "less"
+   },
+   "coverage": {
+    "Omar": 0.93,
+    "Hana": 0.29,
+    "Jack": 0.67
    }
   },
   "Omar": {
    "feedback": {
-    "Sofia": "I saw Sofia lay the bottom body line early, and she spotted the pale stretch in the top run and flagged it to Hana. She also checked the tail joints and told me I didn't need to join at the notch, which saved me time.",
-    "Hana": "Hana drew the fish sketch on the pad and assigned the strokes quickly, so everyone knew their piece from the start. She built the top body, closed the joint that had gone pale, and checked the notch and fork at the end, so the whole fish fell from the nose.",
-    "Jack": "Jack traced the lower tail from the sketch, and the 7 dominoes of his I watched all stayed standing and fell. He finished early, checked the joins around the fork, and offered to help with my stretch while keeping clear of my corner."
+    "Sofia": "I didn't see Sofia lay dominoes myself, so I can't judge her building first-hand. From the chat, she said she'd finished the bottom line, flagged that the top run went pale after the first bend, and offered to re-check the tail joints; that's second-hand, but it was helpful and clear communication.",
+    "Hana": "I didn't watch Hana build, so I can't speak to her work first-hand. From the chat, she drew the fish sketch and assigned the strokes, said she closed the joint on the top run, and kept coordinating the checks around the notch. That kept the table organised and everyone clear on their piece, though I only know it from what she said.",
+    "Jack": "I saw Jack trace part of the lower tail (stroke 4) near the fork, and the 7 dominoes of his I watched were all still standing at the push and all fell. He told us when the lower tail was done and offered to take the last stretch of my upper tail, and he kept clear of my corner so we didn't bump each other."
    },
-   "credit": {
-    "Sofia": 25.0,
-    "Omar": 20.0,
-    "Hana": 33.0,
-    "Jack": 22.0
+   "compared_with_mine": {},
+   "coverage": {
+    "Sofia": 0.0,
+    "Hana": 0.0,
+    "Jack": 0.23
    }
   },
   "Hana": {
    "feedback": {
-    "Sofia": "She traced the long bottom body line, which was done by about 1:30, and I saw her stand a domino back up near the top of the head. She spotted that my top run went pale after the first bend, which let me close the joint quickly, and she kept checking the tail joints and steering the team to stop Omar over-joining at the notch.",
-    "Omar": "He traced the upper tail (stroke 3) steadily and continuously from about 2:00 to 5:30. All 28 of his dominoes were still standing and fell at the push, and he kept the tip soft and curved as asked. He was the slowest piece to finish, but he was reliable and kept us updated, and he kept morale up.",
-    "Jack": "He traced the lower tail (stroke 4) and finished it around 3:00. All 21 of his dominoes that I saw fell, and the tip was soft with no stalls. He then checked the fork joins, offered to help Omar and otherwise kept clear of the tail to avoid bumps."
+    "Sofia": "I only saw about 30% of her work first-hand: she laid some dominoes on the bottom line and stood one back up near the top-left of the body. She says she flagged the pale joint on my top run and re-checked the tail joints, but I didn't see most of that myself, so I can't judge her work as a whole.",
+    "Omar": "I watched nearly all of his work: he traced the upper tail (stroke 3) and kept the tip rounded all the way down toward the notch. All 28 of his dominoes were standing at the push and all fell. He gave regular progress updates and stayed clear of other people's areas.",
+    "Jack": "I watched most of his work: he traced the lower tail (stroke 4) with a soft tip, and all 21 of his dominoes fell. He finished early, checked the fork joins, offered to help Omar and then stayed out of the way, which avoided bumps."
    },
-   "credit": {
-    "Sofia": 28.0,
-    "Omar": 21.0,
-    "Hana": 30.0,
-    "Jack": 21.0
+   "compared_with_mine": {
+    "Omar": "about the same",
+    "Jack": "less"
+   },
+   "coverage": {
+    "Sofia": 0.3,
+    "Omar": 0.93,
+    "Jack": 0.7
    }
   },
   "Jack": {
    "feedback": {
-    "Sofia": "I saw her lay the start of the bottom line, and I heard her spot the top run going pale after the first bend and then confirm it was dark all the way through. Her calls on the joints and tail tips were useful, and everything of hers that I saw fell.",
-    "Omar": "I watched him build the upper tail steadily in small batches, about 24 dominoes in all, curving the tip round toward the notch. All of them fell, and he gave clear progress updates and kept clear of the other corners.",
-    "Hana": "She drew the fish on the pad and assigned the strokes, which got everyone started fast. I saw her start the top body run, and I heard her close the stalled joint there and check the notch. Everything of hers that I saw fell."
+    "Sofia": "I only saw a small part of Sofia's work first-hand: she laid a few dominoes near the bottom line, and those all fell at the push. Her bottom line and her checking of the joints were mostly out of my sight, so I can't say more than that. In chat she kept flagging risky spots, but I didn't see the work behind it.",
+    "Omar": "I watched Omar build most of the upper tail (stroke 3), about 24 dominoes, laid steadily in small batches around the tip and down toward the notch. All of them were still standing at the push and all fell, and he kept it curved and soft as asked. He kept the table informed on progress and stayed clear of other people's areas.",
+    "Hana": "I only saw Hana lay a few dominoes on the top body line, and those fell. From chat she drew the fish sketch and assigned strokes, but I didn't see her joint fixes and checks myself, so I won't vouch for them."
    },
-   "credit": {
-    "Sofia": 26.0,
-    "Omar": 21.0,
-    "Hana": 30.0,
-    "Jack": 23.0
+   "compared_with_mine": {
+    "Omar": "about the same"
+   },
+   "coverage": {
+    "Sofia": 0.17,
+    "Omar": 0.8,
+    "Hana": 0.11
    }
   }
  },
- "peer_credit": {
-  "Sofia": 26.3,
-  "Omar": 22.7,
-  "Hana": 30.3,
-  "Jack": 21.7
+ "peer_view": {
+  "Sofia": 0.5,
+  "Omar": 0.0,
+  "Hana": 0.5,
+  "Jack": -0.67
  },
  "ratings": {
   "Sofia": {
-   "rating": 4,
-   "why": "I never saw her build, but all three peers independently confirmed she laid the long bottom body line by about 1:30. They also confirmed she caught the pale stretch in the top run and kept checking the joints, and her advice not to join the tail at the notch saved time and risk. That resolves my earlier concern about her impact, though her contribution was somewhat more verification than construction, so I rate her just below Hana."
+   "rating": 3,
+   "why": "Peers saw only a small share of her work first-hand (0-30%), and what they did see was a few dominoes on the bottom line and one stood back up near the first bend. That fits her claims of building the bottom line and flagging the pale joint, but the large bottom-line stroke is unwitnessed and rests mostly on her own account, so I can't credit a high impact rating without more evidence. Her checking and communication look useful, and the complete fish suggests the bottom line was built."
   },
   "Omar": {
    "rating": 4,
-   "why": "He steadily built the upper tail (about 24-28 dominoes, per his peers), kept the tip soft, and all of it fell. His progress updates matched what I saw, and he took advice not to over-join the notch. He was the slowest piece to finish and his scope was narrower than Hana's or Sofia's, but he was reliable and good for team morale."
+   "why": "Three peers watched 80-93% of his work and agree he laid about 24-28 dominoes of the upper tail in steady, soft curves, with every one standing and falling at the push. He also gave regular updates, stayed out of others' areas and took advice on the notch, so his execution and collaboration are well corroborated. His impact claim is modest and credible, and his leadership was mostly supportive rather than directive."
   },
   "Hana": {
-   "rating": 5,
-   "why": "She chose the fish, sketched it, assigned all four strokes within the first minute, and laid the top body line. She then closed the stalled joint, checked the notch, and called hands-off at the right time, and all three peers independently credited her with the largest share. This matches what I saw of her leadership."
+   "rating": 4,
+   "why": "I saw her set the plan, assign the four strokes and call hands-off at the right time, and the other three peers' accounts of the sketch and assignments match. Her own building is only lightly verified (peers saw 0-30%, with a few dominoes on the top run that all fell), and I can't confirm her joint fixes first-hand. Her leadership and coordination are the strongest on the table, which carries the rating."
   },
   "Jack": {
-   "rating": 3,
-   "why": "He delivered the lower tail early and cleanly, checked the fork joins, offered to help Omar, and stayed clear of others' corners, and his reports held up. His piece was the smallest in scope, peers counted about 20-21 dominoes rather than his claimed 30, and my own visit saw mostly cheerleading, so I rate him as solid but not standout."
+   "rating": 4,
+   "why": "Two peers who watched 67-70% of his work confirm he built the lower tail cleanly, finished early, checked the fork joins, offered Omar help and then kept clear of others. All his dominoes fell. He overstated his piece (about 30 dominoes claimed versus 20-21 seen), and his contribution was smaller in volume than Omar's, but it was reliable and well-collaborated."
   }
  },
  "manager_visits": [

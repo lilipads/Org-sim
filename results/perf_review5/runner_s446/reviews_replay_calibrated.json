@@ -64,79 +64,88 @@
  "peer_feedback": {
   "Sofia": {
    "feedback": {
-    "Omar": "I saw him bring one load of 40 dominoes to the bin, and he said he finished the bottom line's tail tip and checked for gaps. I didn't watch him lay anything up close, so I can't vouch for the tail tip beyond the fact that the whole fish traced as connected. He also offered to take the bottom line when I'd already queued on it, which caused a little duplicate chatter but no harm.",
-    "Hana": "I saw her bring two loads of 40 (80 dominoes) to the bin, and the bin never ran dry while I laid the bottom line, so I could work without stopping to fetch. She also pointed out that the fall runs from the tail along the top, round the nose and back along the bottom, which kept the build order clear. I didn't see her lay anything, since she stayed on supply.",
-    "Jack": "He proposed the fish and sketched the pad plan, with the start and the split into top and bottom lines. He said he was laying the top line, and it had reached the nose by about 2:15, which let my bottom line start. I didn't watch him lay it up close, but the whole fish traced as connected from the start and he checked the nose joint and called out gaps."
+    "Omar": "First-hand, I saw him come back from the boxes with a load of 40 for the shared bin, and he stayed clear of my hands while I laid the bottom line, which avoided bumps. He also told us he carried the tail tip on and closed the fish, and the finished run did trace connected, but I didn't watch him lay it, so that part is second-hand. At about 1:45 he offered to take the bottom line when I had already queued on it. I sorted that out quickly and it cost little.",
+    "Hana": "First-hand, I saw her make two trips to the boxes and bring 80 dominoes in total to the shared bin, and she kept it stocked so nobody ran short. She said she was staying on supply and she laid very little herself. Her supply work did help, but it was a smaller share of the finished picture than the lines I laid.",
+    "Jack": "I didn't watch him lay anything, so this is mostly second-hand. He proposed the fish and sketched the plan on the pad early, which got us moving quickly. He said he traced the top line, and the fall did carry through the nose joint to the bottom line I laid, but I didn't see him build it. He was supportive and stayed out of the way once the build was done."
    },
-   "credit": {
-    "Sofia": 30.0,
-    "Omar": 17.0,
-    "Hana": 18.0,
-    "Jack": 35.0
+   "compared_with_mine": {
+    "Hana": "less"
+   },
+   "coverage": {
+    "Omar": 0.0,
+    "Hana": null,
+    "Jack": 0.0
    }
   },
   "Omar": {
    "feedback": {
-    "Sofia": "Sofia laid the bottom line (31 dominoes I saw), and every one of them stood and fell. She also cleared the loose strays at the nose and checked that the whole fish traced as connected from the start. She also made a supply trip of 40 for the bin, and she kept the table updated without getting in anyone's way.",
-    "Hana": "Hana made two trips to the boxes and brought 80 dominoes to the bin, so nobody ran short of dominoes. I didn't watch her lay anything up close, so I can't speak to her building. She also pointed out early that the fall would run along the top, round the nose and back along the bottom, which helped us sequence the strokes.",
-    "Jack": "Jack proposed the fish and sketched it on the pad, with a clear plan of a split at the nose and a flare to the tail. He laid the top line from the start (20 dominoes I saw), and all of it stood and fell. He gave clear direction, thanked people and kept the mood good."
+    "Sofia": "I watched Sofia lay about 31 dominoes of the bottom line (stroke 2) from the nose joint round to near the tail. All 31 were standing at the push and all fell. She also brought one 40-domino load for the bin and said she cleared a few stray dominoes at the nose. I heard that part but didn't see it myself. She kept the table informed and told people to keep their hands off the nose once it was connected.",
+    "Hana": "I saw Hana come back from the boxes twice with 40 dominoes each time for the shared bin. That supply is what let the rest of us build without running out, and she stayed on it as she said she would. She laid very little herself, so her contribution was supply and coordination rather than visible building. She also pointed out that the bottom line only starts once the top reaches the nose.",
+    "Jack": "Jack proposed the fish, sketched it on the pad, and laid the top line from the start round to the nose, about 20 dominoes I could see. All 20 were standing and fell at the push. He kept the pad and the plan clear and called out thanks. I saw only part of his laying, so I can't judge the rest."
    },
-   "credit": {
-    "Sofia": 33.0,
-    "Omar": 15.0,
-    "Hana": 20.0,
-    "Jack": 32.0
+   "compared_with_mine": {
+    "Sofia": "more",
+    "Hana": "more",
+    "Jack": "more"
+   },
+   "coverage": {
+    "Sofia": 0.66,
+    "Hana": null,
+    "Jack": 0.42
    }
   },
   "Hana": {
    "feedback": {
-    "Sofia": "She brought 40 dominoes to the bin early on and laid the bottom line (stroke 2) as soon as the top reached the nose. She later cleared three loose strays at the nose and confirmed the whole fish traced as connected, which I only know from what she said. She also kept the table calm by telling everyone to keep their hands off the nose.",
-    "Omar": "He brought 40 dominoes to the bin, then offered to take the bottom line and had to be told Sofia was already on it. After that he extended the bottom line to the tail tip and said the fish was closed up, which I only know from what he told us. He mostly watched and offered patching, and he made a point of staying clear of Sofia so they wouldn't bump each other.",
-    "Jack": "He picked the fish, sketched the plan on the pad and laid the top line, and the start domino's fall reached the nose. He assigned roles clearly and checked the nose joint, which I only know from what he said. After that he mostly watched and encouraged people, so the plan and the top line are his main contributions."
+    "Sofia": "I didn't watch Sofia lay dominoes up close, so I can't judge her building first-hand. I did see her bring one load of 40 dominoes to the shared bin early on; the rest, including her bottom-line work and clearing strays at the nose, I only know from her own table talk.",
+    "Omar": "I didn't watch Omar lay anything up close, so I can't speak to his building first-hand. I saw him bring one load of 40 dominoes to the shared bin early on; his bottom-line, tail-tip and patching work I only know from what he said at the table.",
+    "Jack": "I didn't see Jack's building up close, so I can't judge its quality first-hand. From the table talk, he proposed the fish plan and sketched it on the pad and assigned roles, which kept us organised, but I didn't watch the strokes get built."
    },
-   "credit": {
-    "Sofia": 31.0,
-    "Omar": 26.0,
-    "Hana": 10.0,
-    "Jack": 33.0
+   "compared_with_mine": {},
+   "coverage": {
+    "Sofia": 0.0,
+    "Omar": 0.0,
+    "Jack": 0.0
    }
   },
   "Jack": {
    "feedback": {
-    "Sofia": "I watched Sofia lay the whole bottom line (about 40 dominoes) from the nose round to the tail; all 40 were standing at the push and all fell. She also cleared the stray dominoes near the nose and checked that the whole fish traced as connected from the start, then told everyone to keep their hands off.",
-    "Omar": "I didn't see Omar lay anything up close, but I heard him say he finished the tail tip of the bottom line and closed the fish up. He brought one 40-domino load to the bin, offered to patch breaks, and kept clear of Sofia so nobody bumped anything.",
-    "Hana": "I didn't watch Hana lay anything, but she made two trips and brought 80 dominoes to the shared bin, so the table never ran short. She also explained how the fall would run (top, round the nose, back along the bottom), which kept everyone's plan straight."
+    "Sofia": "I watched Sofia lay about 40 dominoes of the bottom line from the nose round to near the tail, and all 40 were standing at the push and fell. She also cleared the stray dominoes at the nose and checked that the whole fish traced as connected. She communicated clearly and kept hands off at the end so nothing got knocked.",
+    "Omar": "I didn't see Omar lay anything up close, so I can't judge his building. I know he brought one load of 40 dominoes to the bin and that he said he was carrying the bottom line on to the tail tip, but I didn't watch it myself. He was friendly and stayed out of people's way.",
+    "Hana": "Hana made two trips and brought 80 dominoes to the shared bin, and she said early that she was staying on supply. That kept the bin stocked, though I didn't see her lay anything, and the table ended up with more dominoes than the fish needed. She also pointed out how the fall would run from the start along the top and back along the bottom, which was a useful check on the plan."
    },
-   "credit": {
-    "Sofia": 35.0,
-    "Omar": 20.0,
-    "Hana": 20.0,
-    "Jack": 25.0
+   "compared_with_mine": {
+    "Sofia": "about the same",
+    "Hana": "less"
+   },
+   "coverage": {
+    "Sofia": 0.85,
+    "Omar": 0.0,
+    "Hana": null
    }
   }
  },
- "peer_credit": {
-  "Sofia": 33.0,
-  "Omar": 21.0,
-  "Hana": 19.3,
-  "Jack": 33.3
+ "peer_view": {
+  "Sofia": 0.67,
+  "Omar": -1.0,
+  "Hana": -0.33,
+  "Jack": 0.67
  },
  "ratings": {
   "Sofia": {
-   "rating": 5,
-   "why": "All three peers independently saw her lay the bottom line (roughly 30-47 dominoes, every one standing and falling), clear the nose strays, and check that the whole fish traced, and she also made a 40-domino supply run. Her leadership was limited to calling hands-off, but her verified impact, execution and collaboration were the strongest on the team."
+   "rating": 4,
+   "why": "Two peers who watched her build, Omar at about 66% and Jack at about 85%, confirm she laid 31-40 bottom-line dominoes from the nose toward the tail, all of which fell, and Jack also saw her clear the nose strays and check the whole fish. She also brought a supply load and handed the tail to Omar cleanly, though her claim of 47 dominoes is higher than what peers saw, and her leadership was mostly echoing the hands-off call."
   },
   "Omar": {
-   "rating": 3,
-   "why": "He brought a 40-domino supply load and I saw him warn about the nose joint and extend the bottom line to the tail tip. Peers could not confirm the tail work first-hand, and he caused a little duplicate chatter by offering to take the bottom line Sofia already had, so his contribution was real but modest."
+   "rating": 4,
+   "why": "I verified the tail extension myself, and the finished fish was fully connected to the tail tip. He also gave the nose-joint warning, brought a supply load, and stayed clear of others' work, which made for solid execution and collaboration. No peer watched his building, and his leadership was limited to calling the stop, which he rated modestly himself."
   },
   "Hana": {
    "rating": 3,
-   "why": "Peers consistently confirm she delivered two 40-domino runs (80 dominoes) so the bin never ran dry, and she explained the fall order, which helped the team sequence the strokes. She did not build or inspect the fish, and I saw nothing from her in five visits, so this is solid reliable support rather than a high-impact contribution."
+   "why": "All three peers confirm she made two 40-domino supply trips and kept the bin stocked, and her explanation of the run order was a useful check on the plan. She laid very little and I never saw her contribute, so her impact is the smallest of the four, and the surplus supply suggests some over-fetching."
   },
   "Jack": {
    "rating": 4,
-   "why": "Peers confirm he proposed the fish, sketched the plan, assigned roles and laid the top line, which was the base the rest of the build depended on. I saw only cheerleading from him, and his claim of six inspections is unverified, and peers say he mostly watched afterwards, so he falls short of the top rating."
+   "why": "Omar watched him lay about 20 top-line dominoes, all of which stood and fell. Three peers independently confirm he proposed the fish, sketched the plan and assigned roles, and the fall carried through the top line to the nose. My own visits only showed him cheering, and his claims of a 48-domino top line and six inspections are not independently verified, so I stop short of the top rating."
   }
  },
  "manager_visits": [

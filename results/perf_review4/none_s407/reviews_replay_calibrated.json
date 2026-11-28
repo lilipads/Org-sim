@@ -64,79 +64,93 @@
  "peer_feedback": {
   "Maya": {
    "feedback": {
-    "Tom": "I watched Tom lay about 60 dominoes, covering the bottom line and then the back line out to the tail junction and the upper fork, and all 60 were standing at the push and fell. He also checked the whole run for gaps and called for hands-off to avoid bumps, which was sensible.",
-    "Priya": "Priya took over the top line from where it ended and carried it past the hump (15 dominoes, all fell), and she offered to help without being asked. She stayed out of the way once the lines were joined and kept hands off after that.",
-    "Leo": "Leo put the fish sketch on the pad, which gave everyone a shared plan, and he kept the work coordinated by pointing people at the slow top line and the tail. I didn't see him lay dominoes myself; he said the bottom line was done and connected, and he checked the middle of the back for doubled spots."
+    "Tom": "I watched him lay the whole bottom line from the nose out toward the tail, plus most of the back line from about the middle to the upper tail fork. That was about 60 dominoes, and every one of them was standing and fell at the push. He also checked the run for gaps and called for hands-off at the end, which kept bumps down.",
+    "Priya": "I saw all of her work: 15 dominoes extending the top line from near the nose up over the hump, and all 15 fell. She volunteered for the slow top line when I was bunched up with her at the nose, then stayed out of Tom's way and kept her hands off at the end.",
+    "Leo": "I saw very little building from him. I mostly saw him coordinating: putting the sketch up, assigning stretches, and checking the middle of the back for doubled-up spots. His message said the bottom line was done, but what I saw was Tom laying it, so I can't say what Leo built first-hand. The coordination helped the table stay organised, but I can't credit him with dominoes in the picture."
    },
-   "credit": {
-    "Maya": 18.0,
-    "Tom": 40.0,
-    "Priya": 17.0,
-    "Leo": 25.0
+   "compared_with_mine": {
+    "Tom": "much more",
+    "Priya": "about the same"
+   },
+   "coverage": {
+    "Tom": 0.6,
+    "Priya": 1.0,
+    "Leo": null
    }
   },
   "Tom": {
    "feedback": {
-    "Maya": "Maya proposed the fish and sketched it, and I saw her lay the start domino and the first stretch at the nose, which all fell. She also helped coordinate who took which line and kept the table hands-off after the build.",
-    "Priya": "I saw Priya extend the top line from its end near the hump with about 8 dominoes, and all of them stood and fell. She stayed out of others' way and offered help, though most of the top line's remaining length wasn't hers.",
-    "Leo": "Leo mostly coordinated: he assigned stretches, said the bottom line was done and connected, and offered to check the back and the tail joins. I didn't see him place dominoes myself, so I can't vouch for how much he built, but his checks and the hands-off call were sensible."
+    "Maya": "I only saw a small part of Maya's building, about the first few dominoes at the nose including the start, and those held and fell fine. Beyond that I only heard her on the talk: she proposed the fish and sketch, and she coordinated the top line and kept hands off at the end, but I can't judge her building as a whole.",
+    "Priya": "I watched Priya extend the top line out over the hump toward the tail, and all 8 dominoes I saw her lay were standing and fell at the push. She stayed out of my way on the upper fork, offered to close gaps, and helped speed up the slow top line.",
+    "Leo": "Leo laid very little himself, so I have little building to judge. He checked the bottom line and the middle of the back, flagged the doubled spot, and helped organise who took which line, which kept people from piling up at the nose."
    },
-   "credit": {
-    "Maya": 15.0,
-    "Tom": 58.0,
-    "Priya": 12.0,
-    "Leo": 15.0
+   "compared_with_mine": {
+    "Priya": "less",
+    "Leo": "much less"
+   },
+   "coverage": {
+    "Maya": 0.19,
+    "Priya": 0.53,
+    "Leo": null
    }
   },
   "Priya": {
    "feedback": {
-    "Maya": "I watched Maya lay the start and the first stretch of the top line near the nose. It was slow going, but all 15 of her dominoes stood and fell. She also proposed the fish and kept the table coordinated, and she suggested keeping hands off at the end, which protected the run from bumps.",
-    "Tom": "Tom did most of the building that I saw. He laid the bottom line out toward the tail and later the long stretch of the back and upper tail fork, 52 dominoes in all, and every one fell. He also checked the whole run for gaps near the end and called it clearly, so he carried the picture.",
-    "Leo": "Leo put the sketch on the pad and kept assigning jobs, such as who took the top line, the bottom line and the tail forks, and he flagged the doubled-up spots on the back. I didn't see him lay many dominoes myself, so his contribution was mostly planning and checking, which did keep people from getting in each other's way."
+    "Maya": "I watched Maya lay the start domino and the first stretch of the top line from the nose (15 dominoes, all still standing and all fell). She also coordinated the table clearly early on: she proposed the fish, split the lines among us, and kept calling for hands-off before the push.",
+    "Tom": "I saw about half of Tom's work: he laid the bottom line out toward the tail and later the long stretch of the back and the upper fork (52 dominoes, all standing and all fell). He also checked the run for gaps and suggested we leave the table alone to avoid bumps, which helped the result.",
+    "Leo": "I saw very little building from Leo. First-hand, he kept track of progress, said the bottom line was finished, and suggested who should take which part of the top line; I can't say how much he laid or checked beyond that."
    },
-   "credit": {
-    "Maya": 22.0,
-    "Tom": 52.0,
-    "Priya": 6.0,
-    "Leo": 20.0
+   "compared_with_mine": {
+    "Maya": "about the same",
+    "Tom": "much more",
+    "Leo": "about the same"
+   },
+   "coverage": {
+    "Maya": 0.94,
+    "Tom": 0.52,
+    "Leo": null
    }
   },
   "Leo": {
    "feedback": {
-    "Maya": "Maya proposed the fish, put up the plan, and laid the start domino and the first stretch of the top line, so the whole run grew from her work. Her coordination was clear and she kept hands off at the end, but I only saw her lay about 10 dominoes herself, and the top line was the slow one.",
-    "Tom": "Tom was the main builder: I saw him lay about 48 dominoes, including most of the bottom line out to the tail fork, the back stretch to the tail junction, and the upper fork, and all of it was still standing and fell. He also inspected the whole run for gaps and called for hands-off to avoid bumps, which kept the picture intact.",
-    "Priya": "Priya took over the top line from where it ended and carried it over the hump toward the tail, about 14 dominoes, all of which fell. She stayed out of others' way, offered help, and checked joins, and she was a steady teammate."
+    "Maya": "Maya proposed the fish and laid the start domino and the first stretch of the top line from the nose (about 10 dominoes in what I saw). All of it stood and fell. She directed the others on who should take which line, and later said to keep hands off, which helped avoid bumps. I saw about 60% of her work.",
+    "Tom": "Tom did the largest share of the building: the whole bottom line out to the tail fork, then the back line from the hump to the tail junction, then the upper fork. About 48 of his dominoes were in what I saw, and all of them stood and fell. He also checked the full run for gaps near the end and called for hands off. I saw only about half of his work, so this is a floor.",
+    "Priya": "Priya extended the top line past the hump toward the tail, about 14 dominoes, in steps from the end of Maya's stretch. All of them stood and fell. She offered to take the slow stretch, stayed out of others' way to avoid bumps, and checked joins. I saw nearly all of her work."
    },
-   "credit": {
-    "Maya": 28.0,
-    "Tom": 42.0,
-    "Priya": 20.0,
-    "Leo": 10.0
+   "compared_with_mine": {
+    "Maya": "more",
+    "Tom": "much more",
+    "Priya": "more"
+   },
+   "coverage": {
+    "Maya": 0.62,
+    "Tom": 0.48,
+    "Priya": 0.93
    }
   }
  },
- "peer_credit": {
-  "Maya": 21.7,
-  "Tom": 44.7,
-  "Priya": 16.3,
-  "Leo": 20.0
+ "peer_view": {
+  "Maya": -0.25,
+  "Tom": 1.8,
+  "Priya": -0.33,
+  "Leo": -1.2
  },
  "ratings": {
   "Maya": {
    "rating": 4,
-   "why": "Three peers independently confirm she proposed the fish, laid the start domino and the first stretch of the top line (about 10-15 dominoes, all fell), and coordinated who took which line, so the whole run grew from her work. Her hands-on share was modest and the top line was the slow part, so this is solid, not top-tier."
+   "why": "Maya's first-hand peer accounts (Priya, Leo) confirm she proposed the fish, laid the start domino and the first ~15 dominoes of the top line, assigned the lines, and called for hands-off, and all of it stood and fell. Her building was modest compared with Tom's, but her direction-setting gave the table a plan from the first seconds."
   },
   "Tom": {
    "rating": 5,
-   "why": "All three peers independently put him as the main builder (roughly 48-60 dominoes: bottom line, back to the tail junction, and the upper fork), all standing at the push, and he also inspected the run and set the hands-off rule. The one blemish is that he left the doubled section alone, but it was connected and the overall result carried the team."
+   "why": "All three peers independently saw Tom lay the bottom line, the back line from the hump to the tail junction, and the upper fork (50-60+ dominoes, with each peer seeing only part), and every piece fell. He also checked the run for gaps, picked up unclaimed work unprompted and set the hands-off rule, making him the largest contributor by a wide margin."
   },
   "Priya": {
    "rating": 3,
-   "why": "Peers agree she extended the top line past the hump with about 8-15 dominoes that all fell, and she was supportive without crowding others. Her claim that her stretch decided whether the whole picture connected is overstated, since Tom noted most of the top line's remaining length wasn't hers."
+   "why": "Priya's ~15 dominoes extending the top line past the hump were seen nearly in full by Maya and Leo, and all fell, so she solidly filled the slow stretch. She also collaborated well by staying out of others' way and checking joins, but her output was smaller than Tom's and her leadership claims are mostly her own."
   },
   "Leo": {
-   "rating": 3,
-   "why": "He supplied the shared sketch, helped split the work and flagged risks, but by his own account and all peers' he placed essentially no dominoes. He checked the doubled stretch on the back and judged it connected, yet it remains a push risk, so his contribution was useful planning and checking rather than direct execution."
+   "rating": 2,
+   "why": "Every peer saw little or no building from Leo, and Maya noted his claim that the bottom line was done was really Tom's work. He did flag the doubled spot, check joins and help split the stretches, but there is no confirmed domino contribution or fix, and he claims the sketch where peers credit Maya."
   }
  },
  "manager_visits": [

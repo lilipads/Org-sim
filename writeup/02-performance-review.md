@@ -88,34 +88,40 @@ Peers saw the deliveries and said so, then marked the runner down for not buildi
 stocked ... but she declined to build"). Under the curve the manager gave the runner the 1 in five of six
 games, typically for "the thinnest evidence" rather than for poor work.
 
-### 4. Peer feedback given to the manager closed most of the gap
+### 4. Peers who judge only what they watched were the best reviewers
 
-We changed the peer review in three ways and replayed it on the same 24 games.
+Nobody at the table sees everything. A peer watched a median 45% of a given teammate's building; in 29% of
+pairs they watched less than a quarter. But the best-placed peer watched a median 68%, and all but 1 of 81
+builders had some peer who watched at least a quarter of their work. Coverage is collective.
 
-- **Peers report, the manager decides.** Each player gives the manager confidential feedback on the other
-  three; the manager weighs it with their own notes and the self-assessments.
-- **Facts and a credit split replace the 1-5.** Two sentences of first-hand observation per teammate, then
-  100% of the credit divided across all four players.
-- **Peers see more than the manager.** A wider first-hand log, and after the push, what became of the work
-  they watched: how much of what a teammate laid in front of them fell, and who restocked the shared bin.
+We rebuilt the peer review around that and replayed it on the same 24 games.
 
-| System | Rank agreement with oracle, 18 standard games | 6 runner games |
+- **Peers report first-hand facts** on each teammate, in confidence, to the manager.
+- **Peers judge only work they watched.** Where a peer watched at least a third of a teammate's building, they
+  say whether that teammate contributed much more, more, about the same, less or much less than they did
+  themselves. Otherwise they give no judgment. There is no 1-5 and no ranking of the whole table.
+- **Peers see what became of the work they watched**: how much of what a teammate laid in front of them fell.
+- **The manager pieces the accounts together** with their own notes and the self-assessments, and rates.
+
+| System | Rank agreement with oracle (18 standard games) | Rank agreement with words spoken |
 |---|---|---|
-| Individual count | 0.66 | 0.79 |
-| Peers' credit split alone | 0.62 | 0.80 |
-| **Manager with peer feedback** | **0.59** | **0.59** |
-| Forced ranking | 0.58 | 0.00 |
-| Manager alone | 0.40 | -0.01 |
-| Peer 1-5 rating | 0.40 | 0.40 |
+| **Peer comparisons pieced together, no manager** | **0.75** | 0.23 |
+| Individual count | 0.66 | 0.15 |
+| Manager after reading the peer accounts | 0.61 | 0.20 |
+| Forced ranking | 0.58 | 0.40 |
+| Manager alone | 0.40 | 0.48 |
+| Peer 1-5 rating | 0.40 | 0.35 |
 
-- The manager with peer feedback beat the manager alone in 16 of 20 non-tied games (p = 0.012) and the old
-  peer rating in 13 of 14 (p = 0.002). It is no longer distinguishable from the count.
-- The peers' credit split was as accurate on its own as after the manager processed it. The manager's
-  contribution was a wider spread of final ratings, not better ordering.
-- The runner moved only slightly: mean rank 3.2 of 4 (second in two games, last or tied last in four). Peers
-  described the deliveries accurately and still gave the runner the smallest share of credit.
-
-We did not separate the effect of the credit-split format from the effect of the extra visibility.
+- The pieced-together peer comparisons beat the manager alone in 19 of 23 non-tied games across all 24
+  (p = 0.003) and were at least as accurate as the count (ahead in 8 of 13 non-tied games, not a reliable
+  difference).
+- The manager who read the peer accounts beat the manager alone (15 of 20, p = 0.041) but did worse than the
+  peer comparisons taken directly (4 of 18, p = 0.031). The manager's step bunched the ratings again (72 of 96
+  were a 3 or 4) and gave weight back to self-assessments and their own partial notes.
+- An earlier variant that asked each peer to split 100% of the credit across all four players, including ones
+  they had barely watched, was about as accurate (0.62). Restricting peers to what they saw cost nothing and
+  made the signal less tied to who talked most.
+- The runner still ranked near the bottom (mean rank 3.4 of 4 from the peer comparisons, 3.7 from the manager).
 
 ## Limits
 
@@ -132,6 +138,7 @@ We did not separate the effect of the credit-split format from the effect of the
 
 The simulator is informative about what reviewers can see and uninformative about how people react to being
 reviewed. Within that limit: 1-5 ratings from managers and peers were lenient, bunched and pulled toward
-whoever talked, and a plain count did better wherever the work could be counted. Asking peers for first-hand
-facts and a forced split of credit, and routing that to the manager, recovered most of the lost accuracy.
-Nothing credited the work that left no dominoes on the table.
+whoever talked, and a plain count did better wherever the work could be counted. The best reviewer was the
+team itself, asked the right way: each person comparing with their own work only the teammates they had
+actually watched, and the answers pieced together. A manager improved by reading those accounts but lost
+accuracy by re-rating on top of them. Nothing credited the work that left no dominoes on the table.

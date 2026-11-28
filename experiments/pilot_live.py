@@ -278,9 +278,11 @@ def main():
                 logs = {n: reviewmod.work_log(game.log, n, radius=8.0, outcome=True) for n in names}
                 with ThreadPoolExecutor(len(agents)) as ex:
                     fb = dict(zip(names, ex.map(lambda a: reviewmod.peer_feedback(
-                        a, game.observe(a.name), heard[a.name], names, logs[a.name][0]), agents)))
+                        a, game.observe(a.name), heard[a.name], names, logs[a.name][0],
+                        {n: logs[a.name][1].get("__coverage__", {}).get(n) for n in names if n != a.name}),
+                        agents)))
                 rv["peer_feedback"] = fb
-                rv["peer_credit"] = {n: reviewmod.peer_credit(fb, n) for n in names}
+                rv["peer_view"] = {n: reviewmod.peer_view(fb, n) for n in names}
             rv["ratings"] = manager.finish(game, sas, fb)
             rv["manager_visits"] = manager.history
         elif args.review == "peer":

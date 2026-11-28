@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 4,
+  "why": "All three peers independently confirm she laid the 38-domino belly line, every piece fell, and she made a clean handoff at the agreed low point, which matches her self-report and my notes of reliable, hands-off behavior. She also double-checked the doubled patch and helped coordinate the split, though her leadership was supportive rather than directing."
+ },
+ "Omar": {
+  "rating": 2,
+  "why": "He openly admits he placed nothing, and all three peers saw no visible build from him; his contribution was checking the middle patch and reporting accurately, which was useful but small. He deserves credit for honest self-assessment, standing down to avoid collisions, and not touching a working run, but his impact on the picture was minimal."
+ },
+ "Hana": {
+  "rating": 5,
+  "why": "She drew the plan used, and peers consistently credit her with the start domino, back line, and stroke 3, all of which fell, with the largest build share and clear coordination (splitting the belly, redirecting overlapping offers, checking the nose join). Her 40% self-estimate is lower than peers' ~47%, so her self-report is credible and her leadership evidence is strong across several first-hand accounts."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "Peers consistently saw him lay only about 5 dominoes, an unplanned doubled fin that crowded the back, and say Hana's sketch was used rather than his, so his claim of a 'substantial' contribution is overstated. His fish idea, morale, time checks and willingness to back off count for something, but repeated offers to take strokes already finished created redundant chatter and little real build impact."
+ }
+}

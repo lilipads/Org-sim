@@ -1,18 +1,18 @@
 {
  "Maya": {
   "rating": 5,
-  "why": "All three peers independently say she sketched the design, laid the whole bottom line (24-27 dominoes, all of which fell), cleaned up the stray pale dominoes and ran the final checks, and my own notes show her running the time calls and hands-off discipline. Her self-assessment matches what peers saw, and the roughly 33% credit they give her fits the largest build share plus the coordination."
+  "why": "She was the largest builder, with about 40 dominoes on the bottom line from the nose (Priya and Leo each saw about 24-25 at roughly 60% coverage, and all of them fell). She also sketched the shared design and ran the handoffs and the hands-off call, which I heard myself. The only dent is that she spent time on the pale stray dominoes, and one stray was still unconnected at the end."
  },
  "Tom": {
   "rating": 3,
-  "why": "Two peers saw him lay about 9-10 dominoes on the lower tail lobe, all of which fell, and he checked the tail joins, flagged strays and stayed out of others' way, which is solid collaboration. But his build share was the smallest on the table (about 17% from peers), and his claim of roughly a third of the result is well out of line with what others saw."
+  "why": "Maya (about 90% coverage) and Priya (about 100%) both counted 9-10 dominoes in his lower tail lobe, all of which fell. His work was reliable and well timed: he kept clear of the nose, checked the tail joins and flagged the strays. But it was a small share of the build, so his claim of 'roughly a third' is inflated, and his hands-off call was an echo of Maya's."
  },
  "Priya": {
   "rating": 4,
-  "why": "She set the initial direction, laid the start domino and traced the top line (about 17-23 dominoes, most of which stood and fell), and helped clear strays near the tail fork. She overstated her count (33 claimed versus about 20 seen) and lost a few dominoes in her stretch, but her contribution was substantial and her coordination was real."
+  "why": "Two peers who watched 61-70% of her work agree on about 33 dominoes along the top line, smooth and connected, and she kept the plan moving by delegating strokes and holding hands off. Her claim to have set the design is overstated, since Maya sketched it, and Leo noted that some of what he saw her lay was not there at the end."
  },
  "Leo": {
   "rating": 4,
-  "why": "Two peers saw him carry the top line toward the tail with about 25 dominoes, of which 22 of 23 standing fell, and he spotted the time bottleneck early and offered to take the far stretches. Maya saw less of his building, and his self-reported 30 dominoes is a bit high, but his claimed quarter share is modest and consistent with peer credit of about 24%."
+  "why": "Priya (81% coverage) and Maya (23%) both saw him extend the top line toward the tail, and their counts match his own claim of about 30 dominoes. Almost all fell, apart from one or two standing ones that didn't. His early offer to take the long far ends helped the pace, and his modest 'a quarter' self-estimate is accurate. His claims about the nose check and asking Priya to move to the bottom line are uncorroborated, so I'm not crediting them."
  }
 }

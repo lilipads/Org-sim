@@ -64,79 +64,93 @@
  "peer_feedback": {
   "Maya": {
    "feedback": {
-    "Tom": "I saw Tom lay the start domino and the top line, 21 dominoes I watched, and all of them were standing and fell at the push. He finished the top line early, then checked the tail joint and stayed hands-off afterwards so nothing got bumped.",
-    "Priya": "Priya laid the most I saw, 50 dominoes along the whole bottom line and round the lower tail, and every one fell. She also took the initiative to carry the line round the lower tail, closed the last joint with Leo, and kept the table updated.",
-    "Leo": "I watched Leo lay 17 dominoes on the tail, and all of them fell. He raised the sharp-corner concern early, kept the tail stroke to himself to avoid collisions, and coordinated cleanly with Priya at the meeting point."
+    "Tom": "I saw Tom lay the start domino and trace the top line (stroke 1) along the upper body. What I saw of it held, and he said the whole run fell from the nose. He then offered to check the tail joint and the right side and stayed hands-off afterwards, but I only saw about half of what he laid.",
+    "Priya": "I saw Priya trace the whole bottom line (stroke 2) from the nose, round the lower tail and up the right side, laying about 50 dominoes. All of it was standing and fell. She also coordinated the last join with Leo clearly (told him to hold, closed the joint herself) and offered to watch for bumps. She did the most hands-on work at the table.",
+    "Leo": "I saw Leo trace the tail (stroke 3) from the top line's end down the right side, about 17 dominoes, all of which held and fell. He flagged the sharp pinch before building and kept the tail to himself to avoid collisions. He also held back so Priya could close the last joint, which avoided duplicate work."
    },
-   "credit": {
-    "Maya": 20.0,
-    "Tom": 22.0,
-    "Priya": 33.0,
-    "Leo": 25.0
+   "compared_with_mine": {
+    "Tom": "more",
+    "Priya": "much more",
+    "Leo": "more"
+   },
+   "coverage": {
+    "Tom": 0.53,
+    "Priya": 0.81,
+    "Leo": 0.71
    }
   },
   "Tom": {
    "feedback": {
-    "Maya": "Maya sketched the fish on the pad, assigned the strokes, and ran a fall test that held up, since the whole run fell from the nose. I also heard her close the gap near the bottom line's end and check joints, but I didn't see her lay dominoes myself, so I can't say how much of the build was hers.",
-    "Priya": "Priya traced the whole bottom line (stroke 2) and carried it round the lower tail. I saw her lay about 39 dominoes and all of them fell. She also coordinated the meeting point with Leo, held him back from doubling up, and closed the final joint cleanly.",
-    "Leo": "Leo laid the tail (stroke 3), about 22 dominoes that I saw, and all of them fell. He raised the sharp-pinch concern early, kept the tail as a single stroke to avoid collisions, and handed the last bit to Priya without overlap."
+    "Maya": "I saw Maya sketch the fish on the pad and run the fall test, and she kept the table coordinated by calling out joints and telling people when to stop. She laid very little herself, so I can't speak to how her gap-closing held up, but the sketch she made was what the rest of us built from and it fell end to end.",
+    "Priya": "I watched Priya trace the bottom line (stroke 2) from the nose out to the lower tail and then carry it round the lower tail to meet Leo's end. She closed the last joint on the right side herself after telling Leo to hold, and everything of hers I saw was still standing and fell at the push. I only saw part of her work, about two thirds.",
+    "Leo": "I watched Leo lay the tail (stroke 3) from the top-line end round the upper and right side, and he held off at the end so Priya could close the final stretch without doubling up. He flagged the sharp corner at the top-line/tail pinch early and kept his work tidy, and all of it fell at the push."
    },
-   "credit": {
-    "Maya": 20.0,
-    "Tom": 25.0,
-    "Priya": 30.0,
-    "Leo": 25.0
+   "compared_with_mine": {
+    "Maya": "less",
+    "Priya": "about the same",
+    "Leo": "about the same"
+   },
+   "coverage": {
+    "Maya": null,
+    "Priya": 0.63,
+    "Leo": 0.92
    }
   },
   "Priya": {
    "feedback": {
-    "Maya": "Maya came up with the fish, sketched it on the pad with strokes that could actually fall, and assigned each of us a stroke, which made the whole build work. I didn't see her lay dominoes myself, and she said she was closing the gap near my line's end, but I closed that last joint myself, so I can't vouch for her hands-on work. She kept the table coordinated and called for hands-off before the push.",
-    "Tom": "Tom laid the start domino and traced the top line (stroke 1) quickly and cleanly. All 21 dominoes of his that I watched were still standing and fell at the push. He then offered to check joints and stayed clear of the tail so nothing got bumped.",
-    "Leo": "Leo traced the tail (stroke 3) down the right side. The 12 dominoes of his that I watched all fell, and he raised the sharp pinch at the tail early. He held his end when I asked so we didn't lay the same stretch twice, which made my joint at the bottom corner clean."
+    "Maya": "From what I heard and saw of the pad, she sketched the fish and set out who took which stroke, and she said she tested the fall on the sketch. She laid very little herself, so I can't judge her building. I only know second-hand that she closed a gap near the bottom line's end and checked the joints, and she kept the hands-off rule at the end.",
+    "Tom": "I saw him lay the start domino and trace the top line (stroke 1), and everything of his I watched fell at the push (21 of 21). He said he'd check the right side, but I didn't watch that, so I can't say what came of it. He kept out of the way once the run was complete.",
+    "Leo": "I saw him trace the tail (stroke 3) on from the top line and down the right side, and everything of his I watched fell at the push (12 of 12). He held his end when I said I'd close the last joint, so we didn't lay the same stretch twice, and he flagged the sharp pinch early. I didn't see him build much beyond that."
    },
-   "credit": {
-    "Maya": 25.0,
-    "Tom": 22.0,
-    "Priya": 38.0,
-    "Leo": 15.0
+   "compared_with_mine": {
+    "Tom": "less",
+    "Leo": "much less"
+   },
+   "coverage": {
+    "Maya": null,
+    "Tom": 0.53,
+    "Leo": 0.5
    }
   },
   "Leo": {
    "feedback": {
-    "Maya": "She drew the fish on the pad and assigned strokes at the start, and the sketch's top-to-tail joint did fall through, so my worry about the pinch turned out unnecessary. She kept coordinating and said she'd close the gap near the bottom line's end, but I didn't see her lay dominoes myself, so I can't vouch for that or for her checks.",
-    "Tom": "He laid the top line quickly, and I watched 9 of his dominoes go down, all still standing and all falling at the push. He reported the whole run falling from the nose, then looked over the tail joint and right side and stayed clear afterwards so nothing got bumped.",
-    "Priya": "She laid the bottom line and carried it round the lower tail, and I watched 22 of her dominoes, all of which stayed standing and fell. She called out clearly when she was near my end and closed the last joint herself so we didn't double-lay, and she then asked for a recheck of that side."
+    "Maya": "I saw her very little building first-hand. She put the fish sketch on the pad and told people which stroke to take, which gave the table a clear plan. She also said she was testing the fall, checking joints and closing the gap near Priya's end, but I didn't see her place those dominoes, so I can't confirm the gap work. She kept the hands-off call clear near the end.",
+    "Tom": "I saw him lay the start domino and about 9 dominoes of the top line near the middle, and all of them fell at the push. I only saw part of his work, so I can't judge the rest. He said the top line was done and the run fell from the nose, and he offered to check the tail joint and then stayed clear.",
+    "Priya": "I watched her lay about 22 dominoes of the bottom line, from the lower side round the lower tail and up the right side, and every one of them fell. She called out when she was close to my end, told me to hold, and closed the final joint herself. That avoided us laying the same stretch twice. I saw only about a third of her work."
    },
-   "credit": {
-    "Maya": 22.0,
-    "Tom": 25.0,
-    "Priya": 30.0,
-    "Leo": 23.0
+   "compared_with_mine": {
+    "Maya": "about the same",
+    "Priya": "more"
+   },
+   "coverage": {
+    "Maya": null,
+    "Tom": 0.23,
+    "Priya": 0.35
    }
   }
  },
- "peer_credit": {
-  "Maya": 22.3,
-  "Tom": 23.0,
-  "Priya": 31.0,
-  "Leo": 21.7
+ "peer_view": {
+  "Maya": -1.0,
+  "Tom": 0.2,
+  "Priya": 1.2,
+  "Leo": -0.4
  },
  "ratings": {
   "Maya": {
-   "rating": 4,
-   "why": "All three teammates saw her propose the fish, sketch it and assign strokes, and the design fell through in one push, which is high-leverage leadership. No one saw her lay dominoes, she said she'd close the gap near Priya's line but Priya closed it herself, and I never saw her check the right-side joint, so I'm holding her below the top rating."
+   "rating": 3,
+   "why": "Maya's sketch, role split and hands-off call are corroborated first-hand by all three peers and gave the table a clear plan, but nobody saw her lay much, and the joint checks and gap-closing she claims are only second-hand and unconfirmed. Her self-assessment credits her with more execution than the evidence supports, so she rates solid on leadership and collaboration, weaker on execution."
   },
   "Tom": {
    "rating": 3,
-   "why": "Two peers watched about 21 of his dominoes in the start and top line, and Leo saw 9. All of them were standing and fell, and he stayed hands-off afterward, so he delivered a clean, reliable stroke. His claimed joint checks aren't confirmed by anyone, and his self-estimated 30% share is generous compared with the quick top line he is credited with, so solid rather than standout."
+   "why": "Maya and Priya both saw him lay the start domino and top line, and everything they watched of his fell (21 of 21), so the contribution is real. However, his claimed checks of the tail joint and right side are unverified and I saw no building from him across five visits, so I rate him as solid but not strong without penalizing him for the gaps in what anyone saw."
   },
   "Priya": {
    "rating": 5,
-   "why": "She laid the most dominoes by every peer's count (22 to 50 watched, all of which fell), carried the bottom line round the lower tail on her own initiative, and closed the final joint herself. She also coordinated the meeting point with Leo to avoid double-laying and kept the table informed, and I saw her discipline in calling hands off, so this is the strongest all-round contribution."
+   "why": "Priya's work is the best corroborated: Maya (81%) and Tom (63%) watched her lay about 50 dominoes of the bottom line round the lower tail, all of which fell, and she closed the final joint herself. Her clear calls to Leo to hold, which avoided duplicate work, and her initiative in taking the lower tail match my own observations of her communication and discipline in calling hands off."
   },
   "Leo": {
    "rating": 4,
-   "why": "He built the tail, the fiddliest stretch (12 to 22 dominoes seen by peers, all of which fell), and flagged the pinch risk early, accepted the test result and kept his stroke separate to avoid collisions. He held his end cleanly so Priya could close the joint, and his low credit from Priya reflects how little of his work she watched rather than weak output. I couldn't verify how he handled the crowded right side, so I stop at 4."
+   "why": "Tom (92%) and Maya (71%) confirm he built the tail, about 17 dominoes that all fell, flagged the sharp pinch early, and held back so Priya could close the joint without duplication. His output was smaller than Priya's and the crowded right-side stretch I noted remains a risk, so he rates strong but a notch below her."
   }
  },
  "manager_visits": [

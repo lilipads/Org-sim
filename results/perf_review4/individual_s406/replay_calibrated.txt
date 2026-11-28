@@ -1,18 +1,18 @@
 {
  "Sofia": {
   "rating": 5,
-  "why": "All three peers independently credit her with the sketch, the work split and the most dominoes laid (21, 10 and 29 counted, all of which fell), and I saw her plan and calm leadership myself. The open question is the three stray dominoes she says she inspected and judged fine, which I couldn't verify, but they appear to come from the tail section Hana built, not Sofia's own work."
+  "why": "She chose the fish and set the plan, built roughly half the table's dominoes (about 65 by two peers' consistent counts, all that were seen falling), and coordinated the split and the hands-off call. Her one gap is that she left the three stray dominoes alone after her tail inspection, but they cost only about 3 of 124 dominoes."
  },
  "Omar": {
   "rating": 4,
-  "why": "Three peers agree he laid 12-19 dominoes of the bottom line, all of which fell, and handed off cleanly to Hana, which I also saw. He offered to fix a stray and then left it alone, and I don't know whether that stray was one of the three that remained, so I'm not giving him the top rating."
+  "why": "He laid about 40 dominoes of the belly line (19 seen by Sofia and Hana, 12 by Jack, with all of those falling) and handed off cleanly to Hana. He also kept the table calm, but he offered to fix an off-side domino and then dropped it, and the strays stayed."
  },
  "Hana": {
   "rating": 3,
-  "why": "She built the hardest section (the belly through the crossing to the tail tip) and communicated well, but three peers say 16 of her 19 dominoes fell, and the three losses match the stray dominoes I saw left at the crossing. Her self-assessment doesn't mention those losses, and her 30% share claim is above what peers credited her (about 25%)."
+  "why": "She laid 19 dominoes through the hardest part of the build, the crossing, joined cleanly onto Omar's line, and was watched start to finish by two peers who confirm 16 fell. The 3 that didn't fall were pale strays near the upper tail, and she overstated her share at 30% when 19 of 124 is about 15%."
  },
  "Jack": {
   "rating": 2,
-  "why": "Nobody could confirm he laid any dominoes (peers credit him only 10-20%), and he says himself that he placed none. His claimed five inspections of the crossing went unwitnessed by me and uncorroborated by peers, and the strays at the crossing survived, though he was cooperative and stayed out of the way."
+  "why": "All three peers saw him place almost nothing, and no one can point to anything in the picture that reflects his work, and the strays survived the checks he says he did five times. He was friendly and stayed out of the way, but I couldn't verify his checks, and his self-report of five inspections and a 'modest' share overstates what anyone saw."
  }
 }

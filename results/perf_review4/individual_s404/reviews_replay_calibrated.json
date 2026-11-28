@@ -64,79 +64,92 @@
  "peer_feedback": {
   "Sofia": {
    "feedback": {
-    "Omar": "I didn't see Omar lay any dominoes. He checked the doubled-up middle patch and correctly reported it was connected and falling, and he backed off stroke 3 when Hana asked. He was a reliable checker and communicator, but his hands added little to the picture.",
-    "Hana": "Hana sketched the fish, and I watched her lay about 22 dominoes of stroke 3 out to the lower tail. By her account she also built the back line. She kept the table coordinated by splitting the belly between us, correcting the overlapping offers from Jack and Omar, and checking the nose join. All 22 of her dominoes I watched fell. She was the strongest contributor.",
-    "Jack": "Jack picked the fish and offered an early sketch, but Hana's sketch was the one used. I saw him lay only about 5 dominoes, a doubled bit along the inside of the back that he said was an unintended dorsal fin. It was connected and fell with the run, so it did no harm, but it added crowding. He also offered to carry stroke 1 after Hana had finished it, and he mostly cheered and relayed status after that."
+    "Omar": "I saw Omar lay almost nothing himself. He offered to split the belly and to lay stroke 3, which Hana was already doing, then backed off when asked. He checked the doubled-up middle patch and reported correctly that it was connected and needed no fix. He was reliable and stayed out of the way, but his building contribution was minimal.",
+    "Hana": "I only saw about a quarter of Hana's building, but what I saw was stroke 3 carrying on from the belly toward the lower tail. All 22 dominoes I watched her lay were still standing at the push and fell. She also sorted out who was laying which stroke, which kept hands from colliding, though I can't judge her work as a whole.",
+    "Jack": "I watched Jack lay only 5 dominoes, a small dorsal-fin extension near the back. It came out running along the inside of the back, and he said it wasn't deliberate. It stayed connected and fell. He mostly cheered and offered to take stretches that Hana or others already had, which caused a little duplicate-assignment confusion. He kept his hands off afterward and didn't damage anything."
    },
-   "credit": {
-    "Sofia": 30.0,
-    "Omar": 12.0,
-    "Hana": 43.0,
-    "Jack": 15.0
+   "compared_with_mine": {
+    "Omar": "much less",
+    "Jack": "much less"
+   },
+   "coverage": {
+    "Omar": null,
+    "Hana": 0.28,
+    "Jack": 0.62
    }
   },
   "Omar": {
    "feedback": {
-    "Sofia": "I watched Sofia lay the belly line (stroke 2) from the nose round to the low point, and all 38 of her dominoes were standing and fell at the push. She also coordinated clearly with Hana on where to split the belly and double-checked the doubled-up patch.",
-    "Hana": "Hana drew the sketch, laid the start domino and the whole back line, then built the lower-tail stretch (stroke 3); I watched 33 of her dominoes, and all fell. She kept the table organised, corrected overlapping assignments quickly, and checked the nose join, though she turned down my offer to take stroke 3, which was fine since she finished it.",
-    "Jack": "Jack proposed the fish and was upbeat and encouraging throughout, but I didn't see him lay anything that mattered; his accidental doubled fin bit on the back was connected and fell harmlessly. He offered to take over parts Hana was already building, which caused a little redundant chatter, though he backed off when asked."
+    "Sofia": "I watched Sofia lay the belly line (stroke 2) from the nose round to the low point, about 38 dominoes, and all of them were standing and fell at the push. She stayed on her own stroke, waited for the fall to reach the nose before starting, and also double-checked the doubled-up patch and flagged the crowded bit on the back, which helped keep everyone from bumping things.",
+    "Hana": "I saw Hana lay the start domino and trace the back line, then lay stroke 3 on the lower tail (about 33 dominoes I watched, all of which fell). She also drew the sketch, split the belly between herself and Sofia to avoid overlap, checked the nose join, and clearly told people when to stay off her stretch, which kept hands from colliding.",
+    "Jack": "I didn't see Jack lay anything with my own eyes, so I can't judge his building. Second-hand, he proposed the fish and said he put in a small extra bit on the back, but I didn't verify it myself."
    },
-   "credit": {
-    "Sofia": 30.0,
-    "Omar": 5.0,
-    "Hana": 50.0,
-    "Jack": 15.0
+   "compared_with_mine": {
+    "Sofia": "much more",
+    "Hana": "much more"
+   },
+   "coverage": {
+    "Sofia": 1.0,
+    "Hana": 0.42,
+    "Jack": 0.0
    }
   },
   "Hana": {
    "feedback": {
-    "Sofia": "Sofia laid the belly line (stroke 2), which I watched: 38 dominoes, all still standing and all fell at the push. She stopped at the agreed low point so the handoff to my stroke 3 worked, and she double-checked the middle patch and flagged the crowded bit on the back.",
-    "Omar": "Omar offered to take the lower tail stretch, but I had already started it, so he stood down when I asked and did not duplicate it. He checked the doubled-up middle section and reported it connected; I did not see him build anything that shows in the picture.",
-    "Jack": "Jack's one build I know of was a small dorsal fin that came out as a doubled bit inside the back line near the head. It stayed connected and fell, but it was unplanned and crowded that area. He mostly posted encouragement and offered to carry my stroke 1 and stroke 3 stretches, which I had already covered, so I had to redirect him."
+    "Sofia": "I watched Sofia lay the belly line (stroke 2) from the nose round to the low point, 38 dominoes, and all 38 were still standing and fell at the push. She coordinated cleanly, waited for the back line to reach the nose before starting, stopped where we agreed so I could carry on, and checked the middle patch afterwards.",
+    "Omar": "I saw Omar lay very little. He offered to take stroke 3 but I was already on it so he stood down, then checked the doubled-up middle section and reported it connected, which matched what I saw. He stayed off the lower tail as asked, so he was cooperative but his contribution to the picture was small.",
+    "Jack": ""
    },
-   "credit": {
-    "Sofia": 28.0,
-    "Omar": 10.0,
-    "Hana": 54.0,
-    "Jack": 8.0
+   "compared_with_mine": {
+    "Sofia": "less",
+    "Omar": "much less"
+   },
+   "coverage": {
+    "Sofia": 1.0,
+    "Omar": null,
+    "Jack": 0.0
    }
   },
   "Jack": {
    "feedback": {
-    "Sofia": "Sofia laid the belly line (stroke 2) from the nose down to the low point. I saw her lay about 38 dominoes and all of them fell, and she split the line cleanly with Hana at the handoff. She also checked the doubled patch near the back and kept everyone's hands off it, which helped avoid bumps.",
-    "Omar": "I didn't see Omar lay any dominoes myself. He offered to take stroke 3 but backed off when Hana said she was already on it, and he checked the doubled middle patch and reported that it was connected. He was cooperative and avoided collisions, but his visible contribution was small.",
-    "Hana": "Hana drove the plan. She sketched the fish on the pad and laid the start domino and the back line (stroke 1), then stroke 3 out to the lower tail, and everything I watched her lay fell. She kept coordinating who did what and corrected overlapping offers politely, though she turned down my offer to carry stroke 1 to the nose because she had already finished it."
+    "Sofia": "I watched Sofia lay the belly line (stroke 2) from the nose round to the low point; all 38 of her dominoes were still standing and fell at the push. She stuck to her stretch, coordinated clearly with Hana on where to hand over, and checked the doubled patch without touching it.",
+    "Omar": "I saw Omar lay very little. He offered to take stretches, checked the middle join and reported it connected, and stayed off the lower tail to avoid collisions. His checks and messages were useful, but he added little to the picture that I saw.",
+    "Hana": "I saw about half of Hana's work. She sketched the fish on the pad, laid the start domino and the back line, then laid the lower belly and tail (stroke 3); what I watched of her 36 dominoes all fell. She also led the split of the belly and corrected overlaps (including mine) politely, which kept hands from colliding."
    },
-   "credit": {
-    "Sofia": 30.0,
-    "Omar": 8.0,
-    "Hana": 47.0,
-    "Jack": 15.0
+   "compared_with_mine": {
+    "Sofia": "much more",
+    "Omar": "about the same",
+    "Hana": "much more"
+   },
+   "coverage": {
+    "Sofia": 1.0,
+    "Omar": null,
+    "Hana": 0.46
    }
   }
  },
- "peer_credit": {
-  "Sofia": 29.3,
-  "Omar": 10.0,
-  "Hana": 46.7,
-  "Jack": 12.7
+ "peer_view": {
+  "Sofia": 1.4,
+  "Omar": -1.6,
+  "Hana": 1.75,
+  "Jack": -1.5
  },
  "ratings": {
   "Sofia": {
    "rating": 4,
-   "why": "All three peers independently confirm she laid the 38-domino belly line, every piece fell, and she made a clean handoff at the agreed low point, which matches her self-report and my notes of reliable, hands-off behavior. She also double-checked the doubled patch and helped coordinate the split, though her leadership was supportive rather than directing."
+   "why": "Three peers who watched all of her work independently confirm she laid the 38-domino belly line (stroke 2) with every domino standing and falling. She also waited for the back line to reach the nose, handed off at the agreed point, and checked the middle patch without touching it. Her leadership was mostly coordinating her own stretch rather than driving the whole plan, so I rate her just below Hana."
   },
   "Omar": {
-   "rating": 2,
-   "why": "He openly admits he placed nothing, and all three peers saw no visible build from him; his contribution was checking the middle patch and reporting accurately, which was useful but small. He deserves credit for honest self-assessment, standing down to avoid collisions, and not touching a working run, but his impact on the picture was minimal."
+   "rating": 3,
+   "why": "Peers who watched him agree he laid almost nothing, and he said so himself. He still offered to split work, stood down cleanly when asked, and accurately reported the doubled middle patch as connected, so he was a reliable and honest teammate. His impact on the picture was small, which keeps him at the middle of the scale."
   },
   "Hana": {
    "rating": 5,
-   "why": "She drew the plan used, and peers consistently credit her with the start domino, back line, and stroke 3, all of which fell, with the largest build share and clear coordination (splitting the belly, redirecting overlapping offers, checking the nose join). Her 40% self-estimate is lower than peers' ~47%, so her self-report is credible and her leadership evidence is strong across several first-hand accounts."
+   "why": "Omar and Jack both saw her sketch the plan, lay the start domino and back line, and build the 33-36 dominoes of the lower belly and tail (stroke 3), all of which fell. Peers also credit her with splitting the work, checking the nose join and keeping hands from colliding. She had the largest build share and the strongest leadership, and her own estimate of about 40% is plausible."
   },
   "Jack": {
    "rating": 2,
-   "why": "Peers consistently saw him lay only about 5 dominoes, an unplanned doubled fin that crowded the back, and say Hana's sketch was used rather than his, so his claim of a 'substantial' contribution is overstated. His fish idea, morale, time checks and willingness to back off count for something, but repeated offers to take strokes already finished created redundant chatter and little real build impact."
+   "why": "The only first-hand evidence (Sofia, watching about 62%) is that he laid just 5 dominoes, a small unplanned fin extension, and mostly cheered and offered stretches others already had, which caused some duplicate-assignment confusion. Proposing the fish and giving time checks are only second-hand or self-reported, and his claim of a 'substantial' contribution is overstated. He was positive and did no harm, but his impact and execution were low."
   }
  },
  "manager_visits": [

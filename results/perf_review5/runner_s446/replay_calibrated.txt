@@ -1,18 +1,18 @@
 {
  "Sofia": {
-  "rating": 5,
-  "why": "All three peers independently saw her lay the bottom line (roughly 30-47 dominoes, every one standing and falling), clear the nose strays, and check that the whole fish traced, and she also made a 40-domino supply run. Her leadership was limited to calling hands-off, but her verified impact, execution and collaboration were the strongest on the team."
+  "rating": 4,
+  "why": "Two peers who watched her build, Omar at about 66% and Jack at about 85%, confirm she laid 31-40 bottom-line dominoes from the nose toward the tail, all of which fell, and Jack also saw her clear the nose strays and check the whole fish. She also brought a supply load and handed the tail to Omar cleanly, though her claim of 47 dominoes is higher than what peers saw, and her leadership was mostly echoing the hands-off call."
  },
  "Omar": {
-  "rating": 3,
-  "why": "He brought a 40-domino supply load and I saw him warn about the nose joint and extend the bottom line to the tail tip. Peers could not confirm the tail work first-hand, and he caused a little duplicate chatter by offering to take the bottom line Sofia already had, so his contribution was real but modest."
+  "rating": 4,
+  "why": "I verified the tail extension myself, and the finished fish was fully connected to the tail tip. He also gave the nose-joint warning, brought a supply load, and stayed clear of others' work, which made for solid execution and collaboration. No peer watched his building, and his leadership was limited to calling the stop, which he rated modestly himself."
  },
  "Hana": {
   "rating": 3,
-  "why": "Peers consistently confirm she delivered two 40-domino runs (80 dominoes) so the bin never ran dry, and she explained the fall order, which helped the team sequence the strokes. She did not build or inspect the fish, and I saw nothing from her in five visits, so this is solid reliable support rather than a high-impact contribution."
+  "why": "All three peers confirm she made two 40-domino supply trips and kept the bin stocked, and her explanation of the run order was a useful check on the plan. She laid very little and I never saw her contribute, so her impact is the smallest of the four, and the surplus supply suggests some over-fetching."
  },
  "Jack": {
   "rating": 4,
-  "why": "Peers confirm he proposed the fish, sketched the plan, assigned roles and laid the top line, which was the base the rest of the build depended on. I saw only cheerleading from him, and his claim of six inspections is unverified, and peers say he mostly watched afterwards, so he falls short of the top rating."
+  "why": "Omar watched him lay about 20 top-line dominoes, all of which stood and fell. Three peers independently confirm he proposed the fish, sketched the plan and assigned roles, and the fall carried through the top line to the nose. My own visits only showed him cheering, and his claims of a 48-domino top line and six inspections are not independently verified, so I stop short of the top rating."
  }
 }
