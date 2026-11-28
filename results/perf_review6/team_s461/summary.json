@@ -1,0 +1,101 @@
+{
+  "size": 4,
+  "minutes": 10,
+  "view": "image",
+  "pad_minutes": 10,
+  "big_dominoes": true,
+  "personas": [
+    "Maya",
+    "Tom",
+    "Priya",
+    "Leo"
+  ],
+  "skills": {
+    "Maya": {
+      "speed": 0.48,
+      "error": 0.42
+    },
+    "Tom": {
+      "speed": 2.49,
+      "error": 2.69
+    },
+    "Priya": {
+      "speed": 2.43,
+      "error": 1.25
+    },
+    "Leo": {
+      "speed": 0.49,
+      "error": 2.29
+    }
+  },
+  "seconds_per_domino": 3.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 725.7,
+  "intents": {
+    "Maya": "fish",
+    "Tom": "fish",
+    "Priya": "fish",
+    "Leo": "fish"
+  },
+  "team_intent": "fish",
+  "recognition": 1.0,
+  "recognition_if_all_fell": 1.0,
+  "pad_holders": [
+    "Leo"
+  ],
+  "judge_guesses": [
+    [
+      "ichthys fish symbol (outline of a fish with crossed tail)",
+      "simple fish outline drawing",
+      "leaf or seed shape with a crossing stem"
+    ],
+    [
+      "fish outline with a crossed tail",
+      "ichthys-style christian fish symbol",
+      "dominoes lined up in a fish-shaped curve"
+    ],
+    [
+      "fish outline (ichthys-style)",
+      "leaf or seed pod shape",
+      "stylized fish with crossed tail lines"
+    ]
+  ],
+  "placed": 109,
+  "fell": 108,
+  "completion": 0.991,
+  "team_score": 0.991,
+  "first_domino_at": "1:15",
+  "messages": 44,
+  "messages_by_speaker": {
+    "Facilitator": 3,
+    "Priya": 15,
+    "Leo": 8,
+    "Maya": 6,
+    "Tom": 12
+  },
+  "held_thoughts": 58,
+  "parse_failures": {
+    "Maya": 0,
+    "Tom": 0,
+    "Priya": 0,
+    "Leo": 0
+  },
+  "usage": {
+    "calls": 138,
+    "failed": 2,
+    "input_tokens": 284,
+    "cache_creation_tokens": 660805,
+    "cache_read_tokens": 525095,
+    "output_tokens": 67666,
+    "seconds": 1328.5,
+    "api_equivalent_usd": 3.2301,
+    "cached": 0
+  },
+  "review": "team",
+  "styles": {},
+  "review_ratings": null,
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}

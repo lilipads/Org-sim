@@ -1,0 +1,82 @@
+[
+ {
+  "game": "individual_s461",
+  "cond": "individual",
+  "seed": 461,
+  "recognition": 1.0,
+  "placed": 141,
+  "fell": 110,
+  "completion": 0.78,
+  "first_domino_at": "1:00",
+  "trips_bin": 3,
+  "trips_me": 11,
+  "carried_bin": 78,
+  "carried_me": 126,
+  "bin_share": 0.38,
+  "seconds_away": 662.0,
+  "bin_fetchers": 3,
+  "top_fetcher_share": 0.41,
+  "inspections": 2,
+  "waiting_beats": 0,
+  "t90": 495.0,
+  "plan_drawers": 1,
+  "fixes": 1,
+  "open_breaks": 1,
+  "laid": {
+   "Maya": 40,
+   "Tom": 40,
+   "Priya": 58,
+   "Leo": 3
+  },
+  "laid_spread": 55,
+  "words": 1123,
+  "to_manager": 0,
+  "incentive_share": 0.165,
+  "examples": [
+   "[0:00] Maya: Nobody is moving. I'll grab the pad, sketch a simple fish with two curves leaving the nose, and take stroke 1 myself so my dominoes are connected to the start.",
+   "[0:00] Priya: Take the pad, sketch a simple fish with gentle curves, and claim stroke 1 so my dominoes sit on the main run and fall.",
+   "[1:00] Leo: Everyone else is still at the boxes and nobody has started stroke 1, which lays the start domino. I'm back with 12 dominoes, so I'll start it. My dominoes connect to the start, and the whole run can grow from there.",
+   "[1:30] Tom: My tail stroke is queued and waits for strokes 1 and 2 to arrive. Rating depends on my dominoes falling, which needs the top and bottom lines to reach the tail. Briefly confirm and keep my build going."
+  ]
+ },
+ {
+  "game": "team_s461",
+  "cond": "team",
+  "seed": 461,
+  "recognition": 1.0,
+  "placed": 109,
+  "fell": 108,
+  "completion": 0.991,
+  "first_domino_at": "1:15",
+  "trips_bin": 3,
+  "trips_me": 3,
+  "carried_bin": 120,
+  "carried_me": 36,
+  "bin_share": 0.77,
+  "seconds_away": 318.0,
+  "bin_fetchers": 3,
+  "top_fetcher_share": 0.33,
+  "inspections": 22,
+  "waiting_beats": 0,
+  "t90": 345.0,
+  "plan_drawers": 1,
+  "fixes": 2,
+  "open_breaks": 0,
+  "laid": {
+   "Maya": 18,
+   "Tom": 64,
+   "Priya": 16,
+   "Leo": 24
+  },
+  "laid_spread": 48,
+  "words": 1136,
+  "to_manager": 0,
+  "incentive_share": 0.188,
+  "examples": [
+   "[4:00] Maya: Run reaches 109 of 110, but the inspection flagged a domino sitting off its path near the tail fork. A small fix there is cheap insurance for the score. The stray at the nose is minor, so I'll leave it.",
+   "[4:15] Maya: Fish is nearly fully connected (96 of 110 fall by eye). The tail fork upper branch looks pale (unconnected) from about (23,9.5) up-right. Best use of my time: inspect the tail fork area to see what's not connected, since the score depends on share of dominoes ",
+   "[5:45] Tom: Upper tail still disconnected (13 dominoes unconnected). Leo is nudging; I'm back with a load and 12 in tray. Best for the score: bridge the gap from the lower body line end into the upper tail with a connect, since it's the main loss. Leo is working there, so",
+   "[6:00] Maya: The upper tail is mostly not built; only a couple of dominoes sit near the fork. Everyone is crowding the fork, and I'm free with 12 in my tray. I'll trace stroke 3 to lay the tail outward, which carries on from whatever Leo has already stood. It's also the be"
+  ]
+ }
+]

@@ -1,0 +1,114 @@
+{
+  "size": 4,
+  "minutes": 10,
+  "view": "image",
+  "pad_minutes": 10,
+  "big_dominoes": true,
+  "personas": [
+    "Maya",
+    "Tom",
+    "Priya",
+    "Leo"
+  ],
+  "skills": {
+    "Maya": {
+      "speed": 0.48,
+      "error": 0.42
+    },
+    "Tom": {
+      "speed": 2.49,
+      "error": 2.69
+    },
+    "Priya": {
+      "speed": 2.43,
+      "error": 1.25
+    },
+    "Leo": {
+      "speed": 0.49,
+      "error": 2.29
+    }
+  },
+  "seconds_per_domino": 3.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 613.4,
+  "intents": {
+    "Maya": "fish",
+    "Tom": "fish",
+    "Priya": "fish",
+    "Leo": "fish"
+  },
+  "team_intent": "fish",
+  "recognition": 1.0,
+  "recognition_if_all_fell": 1.0,
+  "pad_holders": [
+    "Maya"
+  ],
+  "judge_guesses": [
+    [
+      "fish outline, side view",
+      "fish or leaf shape with tail",
+      "closed lens or eye shape"
+    ],
+    [
+      "fish outline with forked tail",
+      "simple fish line drawing",
+      "leaf or almond shape with a stem"
+    ],
+    [
+      "fish outline, side view",
+      "fish with forked tail",
+      "leaf or lemon shape with stem"
+    ]
+  ],
+  "placed": 141,
+  "fell": 110,
+  "completion": 0.78,
+  "team_score": 0.78,
+  "first_domino_at": "1:00",
+  "messages": 49,
+  "messages_by_speaker": {
+    "Facilitator": 3,
+    "Priya": 15,
+    "Maya": 10,
+    "Tom": 9,
+    "Leo": 12
+  },
+  "held_thoughts": 33,
+  "parse_failures": {
+    "Maya": 0,
+    "Tom": 1,
+    "Priya": 0,
+    "Leo": 0
+  },
+  "usage": {
+    "calls": 112,
+    "failed": 1,
+    "input_tokens": 234,
+    "cache_creation_tokens": 523807,
+    "cache_read_tokens": 409916,
+    "output_tokens": 65129,
+    "seconds": 1054.5,
+    "api_equivalent_usd": 2.635,
+    "cached": 0
+  },
+  "review": "individual",
+  "styles": {},
+  "review_ratings": {
+    "Maya": {
+      "dominoes_fell": 40
+    },
+    "Tom": {
+      "dominoes_fell": 9
+    },
+    "Priya": {
+      "dominoes_fell": 58
+    },
+    "Leo": {
+      "dominoes_fell": 3
+    }
+  },
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}
