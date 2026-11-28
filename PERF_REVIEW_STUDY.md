@@ -601,7 +601,7 @@ reviewer changes.
 Count beats manager in 14/18 games (p = 0.031) and peer in 16/18 (p = 0.001). Forced vs free manager rating:
 9/18, no reliable difference. Managers give 3s and 4s (64 of 72 ratings), peers 4s and 5s (65 of 72). Claimed
 shares sum to 114% and rank-agree with the oracle at 0.68. Caveat: these games have almost no fixes, breaks or
-hidden work (11 of 18 games have none at all), so the oracle is close to sound dominoes plus planning credit and
+hidden work (8 of 18 games have none at all), so the oracle is close to sound dominoes plus planning credit and
 the count wins partly by construction.
 
 ### 15.4 Runner games (`results/perf_review5`, 6 games, no review during play, then all four systems)

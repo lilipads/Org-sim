@@ -50,7 +50,7 @@ def main():
     ap.add_argument("--roles", action="store_true", help="Eng / Design / PM roles (DESIGN_REVIEW_STUDY.md)")
     ap.add_argument("--design-mode", choices=["lone", "review", "open"], default=None)
     ap.add_argument("--designer-role", choices=["eng", "design", "pm"], default="design")
-    ap.add_argument("--review", choices=["none", "individual", "team", "manager", "peer", "forced"], default=None,
+    ap.add_argument("--review", choices=["none", "individual", "team", "manager", "peer", "forced", "calibrated"], default=None,
                     help="performance review condition (PERF_REVIEW_STUDY.md); overrides --evaluation")
     ap.add_argument("--styles", action="store_true", help="give each player a working style")
     ap.add_argument("--style-override", default=None,
@@ -273,7 +273,15 @@ def main():
             sas = {n: p["text"] for n, p in packets.items()}
             rv["self_assessments"] = sas
             rv["claimed_share"] = {n: p["share"] for n, p in packets.items()}
-            rv["ratings"] = manager.finish(game, sas)
+            fb = None
+            if args.review == "calibrated":
+                logs = {n: reviewmod.work_log(game.log, n, radius=8.0, outcome=True) for n in names}
+                with ThreadPoolExecutor(len(agents)) as ex:
+                    fb = dict(zip(names, ex.map(lambda a: reviewmod.peer_feedback(
+                        a, game.observe(a.name), heard[a.name], names, logs[a.name][0]), agents)))
+                rv["peer_feedback"] = fb
+                rv["peer_credit"] = {n: reviewmod.peer_credit(fb, n) for n in names}
+            rv["ratings"] = manager.finish(game, sas, fb)
             rv["manager_visits"] = manager.history
         elif args.review == "peer":
             logs = {n: reviewmod.work_log(game.log, n) for n in names}

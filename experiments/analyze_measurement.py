@@ -17,7 +17,9 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 from analyze_perf import spearman  # noqa: E402
 
-SYSTEMS = ["individual", "peer", "manager", "forced"]
+SYSTEMS = ["individual", "peer", "manager", "forced", "calibrated", "peer_credit"]
+# calibrated = the manager decides after reading confidential peer feedback (peers get a wider first-hand log and
+# what became of the work they watched); peer_credit = the mean credit share the other three gave, on its own
 
 
 def score(system: str, r: dict):
@@ -52,11 +54,14 @@ def load(folder: str) -> dict | None:
     g = {"game": os.path.basename(folder), "names": names, "oracle": oracle["contribution"],
          "oracle_planning": oracle["with_planning"], "words": words, "ratings": {}, "claimed": None}
     for s in SYSTEMS:
-        p = os.path.join(folder, f"reviews_replay_{s}.json")
+        p = os.path.join(folder, f"reviews_replay_{'calibrated' if s == 'peer_credit' else s}.json")
         if not os.path.exists(p):
             continue
         rv = json.load(open(p))
-        sc = {n: score(s, (rv.get("ratings") or {}).get(n)) for n in names}
+        if s == "peer_credit":
+            sc = {n: (rv.get("peer_credit") or {}).get(n) for n in names}
+        else:
+            sc = {n: score(s, (rv.get("ratings") or {}).get(n)) for n in names}
         if all(v is not None for v in sc.values()):
             g["ratings"][s] = sc
         if s == "manager" and rv.get("claimed_share"):
@@ -73,6 +78,12 @@ def main():
     root = sys.argv[1] if len(sys.argv) > 1 else "results/perf_review4"
     games = [g for g in (load(f) for f in sorted(glob.glob(os.path.join(root, "*_s4??")))) if g and g["ratings"]]
     out = {"games": games, "summary": {}}
+    for g in games:                                  # a flat rating carries no ranking: count it as zero agreement
+        g["runner"] = None
+        try:
+            g["runner"] = (json.load(open(os.path.join(root, g["game"], "oracle.json"))).get("runners") or [None])[0]
+        except FileNotFoundError:
+            pass
     print(f"{len(games)} games\n")
     print("| system | n | rank agreement with oracle | ... with oracle incl. planning | ... with words spoken | "
           "names the oracle's top person | names the oracle's bottom person | games where everyone got the same rating |")
@@ -113,6 +124,30 @@ def main():
                      for g in gs)
             out["summary"][f"{a}~{b}"] = r
             print(f"  {a:10} ~ {b:8} {r}")
+    run = [g for g in games if g["runner"]]
+    if run:
+        def rank(d, n):                              # 1 = best; ties share the average rank
+            return sum(1 for x in d.values() if x > d[n]) + (sum(1 for x in d.values() if x == d[n]) + 1) / 2
+        print(f"\nThe assigned runner's rank among the four (1 = best), {len(run)} games:")
+        print(f"  {'oracle':11} mean {mean(rank(g['oracle'], g['runner']) for g in run)}")
+        for s in SYSTEMS:
+            gs = [g for g in run if s in g["ratings"]]
+            if gs:
+                rk = [rank(g["ratings"][s], g["runner"]) for g in gs]
+                out["summary"].setdefault(s, {})["runner_rank"] = mean(rk)
+                print(f"  {s:11} mean {mean(rk)}  last or tied last in {sum(r >= 3.5 for r in rk)}/{len(gs)}  {rk}")
+    print("\nPaired by game, rank agreement with oracle incl. planning (wins - losses, sign test p):")
+    from math import comb
+    for a, b in [("calibrated", "manager"), ("calibrated", "peer"), ("calibrated", "individual"),
+                 ("peer_credit", "peer"), ("calibrated", "peer_credit"), ("individual", "manager")]:
+        gs = [g for g in games if a in g["ratings"] and b in g["ratings"]]
+        d = [(spearman([g["ratings"][a][n] for n in g["names"]], [g["oracle_planning"][n] for n in g["names"]]) or 0)
+             - (spearman([g["ratings"][b][n] for n in g["names"]], [g["oracle_planning"][n] for n in g["names"]]) or 0)
+             for g in gs]
+        w, l = sum(x > 0 for x in d), sum(x < 0 for x in d)
+        k, n = min(w, l), w + l
+        p = min(1, 2 * sum(comb(n, i) for i in range(k + 1)) / 2 ** n) if n else 1
+        print(f"  {a:11} vs {b:10} {w} - {l}  (ties {len(d) - n})  p={p:.3f}")
     json.dump(out, open(os.path.join(root, "measurement.json"), "w"), indent=1)
 
 

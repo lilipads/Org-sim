@@ -57,7 +57,8 @@
     "Omar": 22.0,
     "Hana": 20.0,
     "Jack": 30.0
-   }
+   },
+   "runner": "Hana"
   },
   {
    "game": "runner_s443",
@@ -116,7 +117,8 @@
     "Tom": 30.0,
     "Priya": 30.0,
     "Leo": 30.0
-   }
+   },
+   "runner": "Leo"
   },
   {
    "game": "runner_s444",
@@ -175,7 +177,8 @@
     "Omar": 30.0,
     "Hana": 20.0,
     "Jack": 40.0
-   }
+   },
+   "runner": "Sofia"
   },
   {
    "game": "runner_s445",
@@ -234,7 +237,8 @@
     "Tom": 15.0,
     "Priya": 30.0,
     "Leo": 35.0
-   }
+   },
+   "runner": "Tom"
   },
   {
    "game": "runner_s446",
@@ -293,7 +297,8 @@
     "Omar": 20.0,
     "Hana": 20.0,
     "Jack": 35.0
-   }
+   },
+   "runner": "Hana"
   },
   {
    "game": "runner_s447",
@@ -352,7 +357,8 @@
     "Tom": 30.0,
     "Priya": 35.0,
     "Leo": 30.0
-   }
+   },
+   "runner": "Leo"
   }
  ],
  "summary": {
@@ -363,7 +369,8 @@
    "rho_words": 0.67,
    "top_hit": 0.92,
    "bottom_hit": 0.0,
-   "flat": 0
+   "flat": 0,
+   "runner_rank": 4.0
   },
   "peer": {
    "n": 6,
@@ -372,7 +379,8 @@
    "rho_words": 0.57,
    "top_hit": 0.67,
    "bottom_hit": 0.06,
-   "flat": 0
+   "flat": 0,
+   "runner_rank": 3.67
   },
   "manager": {
    "n": 6,
@@ -381,7 +389,8 @@
    "rho_words": 0.34,
    "top_hit": 0.22,
    "bottom_hit": 0.08,
-   "flat": 0
+   "flat": 0,
+   "runner_rank": 3.25
   },
   "forced": {
    "n": 6,
@@ -390,6 +399,25 @@
    "rho_words": 0.63,
    "top_hit": 0.33,
    "bottom_hit": 0.0,
+   "flat": 0,
+   "runner_rank": 3.75
+  },
+  "calibrated": {
+   "n": 0,
+   "rho_oracle": null,
+   "rho_oracle_planning": null,
+   "rho_words": null,
+   "top_hit": null,
+   "bottom_hit": null,
+   "flat": 0
+  },
+  "peer_credit": {
+   "n": 0,
+   "rho_oracle": null,
+   "rho_oracle_planning": null,
+   "rho_words": null,
+   "top_hit": null,
+   "bottom_hit": null,
    "flat": 0
   },
   "self": {
@@ -400,8 +428,17 @@
   "individual~peer": 0.62,
   "individual~manager": 0.26,
   "individual~forced": 0.42,
+  "individual~calibrated": null,
+  "individual~peer_credit": null,
   "peer~manager": 0.52,
   "peer~forced": 0.54,
-  "manager~forced": 0.66
+  "peer~calibrated": null,
+  "peer~peer_credit": null,
+  "manager~forced": 0.66,
+  "manager~calibrated": null,
+  "manager~peer_credit": null,
+  "forced~calibrated": null,
+  "forced~peer_credit": null,
+  "calibrated~peer_credit": null
  }
 }

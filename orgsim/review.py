@@ -26,8 +26,12 @@ EVALUATIONS = {
                "at your table some of the time, and you can talk to them privately. At the end you'll write a "
                "self-assessment for them. Ratings follow a fixed curve: at your table, one person gets the top "
                "rating, two the middle, one the bottom." + CAREER),
+    "calibrated": ("A manager rates each of you 1-5 on impact, execution, collaboration and leadership. The manager "
+                   "is at your table some of the time, and you can talk to them privately. At the end you'll write "
+                   "a self-assessment, and each of you gives the manager confidential feedback on your teammates, "
+                   "which the manager weighs before deciding." + CAREER),
 }
-HAS_MANAGER = ("manager", "forced")
+HAS_MANAGER = ("manager", "forced", "calibrated")
 
 # the one-line reminder shown with every decision (people keep their review in mind)
 REMINDERS = {
@@ -36,6 +40,7 @@ REMINDERS = {
     "team": "everyone gets the team's score (it decides your promotion and bonus).",
     "manager": "your manager's 1-5 rating on impact, execution, collaboration and leadership (it decides your promotion and bonus).",
     "peer": "your teammates' 1-5 ratings on impact, execution, collaboration and leadership (they decide your promotion and bonus).",
+    "calibrated": "your manager's 1-5 rating, decided after reading your teammates' confidential feedback on you (it decides your promotion and bonus).",
     "forced": "your manager's rating on a fixed curve: one person top, two middle, one bottom (it decides your promotion and bonus).",
 }
 
@@ -182,7 +187,7 @@ class Manager:
         except Exception:
             pass
 
-    def finish(self, game, self_assessments: dict) -> dict:
+    def finish(self, game, self_assessments: dict, feedback: dict | None = None) -> dict:
         if self.present_prev or self.visit:
             self._end_visit(game, "10:00")
         if self.queued:
@@ -190,8 +195,19 @@ class Manager:
         sa = "\n\n".join(f"--- {n} ---\n{t}" for n, t in self_assessments.items())
         curve = ("\nYou must follow the curve: exactly one person gets 5, two people get 3, one person gets 1."
                  if self.forced else "")
+        fb = ""
+        if feedback:
+            parts = []
+            for n in self.names:
+                said = [f"  {r} says: {g['feedback'].get(n)}  (gives {n} {g['credit'].get(n)}% of the credit)"
+                        for r, g in feedback.items() if r != n]
+                parts.append(f"--- about {n} (average credit from the other three: {peer_credit(feedback, n)}%; "
+                             f"an equal share would be {round(100 / len(self.names))}%) ---\n" + "\n".join(said))
+            fb = ("CONFIDENTIAL PEER FEEDBACK (each person on the other three; they were at the table the whole "
+                  "time and saw what you didn't; self-assessments are written to win promotion, so where the two "
+                  "disagree, weigh what several peers saw first-hand):\n" + "\n\n".join(parts) + "\n\n")
         prompt = (f"The activity is over. YOUR NOTES:\n{self.notes or '(none)'}\n\n"
-                  f"THEIR SELF-ASSESSMENTS:\n{sa}\n\n"
+                  f"THEIR SELF-ASSESSMENTS:\n{sa}\n\n{fb}"
                   "Rate each person 1-5 on their overall performance (impact, execution, collaboration, "
                   f"leadership), with a two-sentence justification.{curve}\n"
                   'Reply with JSON only: {"ratings": {"Name": {"rating": 1-5, "why": "..."}, ...}}')
@@ -276,12 +292,14 @@ def self_assessment(agent, obs: dict, full_conversation: list, mine: str = "") -
     return {"text": str(d.get("self_assessment") or "").strip(), "share": share}
 
 
-def work_log(log: dict, rater: str, radius: float = 5.0) -> tuple:
+def work_log(log: dict, rater: str, radius: float = 5.0, outcome: bool = False) -> tuple:
     """What `rater` could see with their own eyes: other people's building, joining, fixing and lifting that
     happened near where the rater was working or looking at the time. Returns (text, {name: actions seen})."""
     import math
     pos = None                                    # rater's last known position
     lines, seen = [], {}
+    watched: dict = {}                            # {name: ids the rater saw them lay}
+    fetched: dict = {}                            # {name: [trips, dominoes for the bin]}
     last_task: dict = {}                          # each person's last described job
     for t in log.get("turns", []):
         for who_, task_ in (t.get("tasks") or {}).items():
@@ -308,6 +326,9 @@ def work_log(log: dict, rater: str, radius: float = 5.0) -> tuple:
                 where_ = "into the shared bin" if e.get("dest") == "bin" else "into their own tray"
                 lines.append(f"[{t['clock']}] {e['who']} came back from the boxes with {e['n']} dominoes, {where_}")
                 seen[e["who"]] = seen.get(e["who"], 0) + 1
+                f = fetched.setdefault(e["who"], [0, 0])
+                f[0] += 1
+                f[1] += e["n"] if e.get("dest") == "bin" else 0
                 continue
             if e["type"] != "build" or e.get("who") == rater:
                 continue
@@ -331,7 +352,24 @@ def work_log(log: dict, rater: str, radius: float = 5.0) -> tuple:
                 act.append(f"lifted {n_lift}")
             lines.append(f"[{t['clock']}] {e['who']} {', '.join(act)} near ({cx:.0f}, {cy:.0f}): {what[:90]}")
             seen[e["who"]] = seen.get(e["who"], 0) + 1
+            watched.setdefault(e["who"], set()).update(e.get("placed", []))
     text = "\n".join(lines[-80:]) or "(you didn't see anyone else's hands at work up close)"
+    if outcome:
+        # after the push the rater can see what became of the work they watched go down
+        final = {r[0]: r[5] for r in (log.get("turns") or [{}])[-1].get("snapshot", [])}
+        down = {int(k) for k in (log.get("push") or {}).get("times", {})}
+        mine = [i for i, b in final.items() if b == rater]
+        tot = [f"Your own dominoes still on the table at the push: {len(mine)}, of which {sum(i in down for i in mine)} fell."]
+        for n in sorted(set(watched) | set(fetched)):
+            ids = watched.get(n, set())
+            kept = [i for i in ids if final.get(i) == n]
+            bit = (f"you watched {n} lay {len(ids)} dominoes; {len(kept)} were still standing at the push and "
+                   f"{sum(i in down for i in kept)} of those fell") if ids else f"you didn't watch {n} lay anything up close"
+            if n in fetched:
+                bit += (f"; {n} made {fetched[n][0]} trip(s) to the boxes and brought {fetched[n][1]} dominoes "
+                        "for the shared bin")
+            tot.append("- " + bit + ".")
+        text += "\n\nWHAT BECAME OF WHAT YOU WATCHED (you can see this now the picture has been pushed):\n" + "\n".join(tot)
     return text, seen
 
 
@@ -364,6 +402,39 @@ def peer_ratings(agent, obs: dict, full_conversation: list, others: list, seen_l
             v = None
         out[n] = {"rating": v, "why": str(r.get("why") or "")}
     return out
+
+
+def peer_feedback(agent, obs: dict, full_conversation: list, names: list, seen_log: str) -> dict:
+    """Confidential feedback for the manager: facts the rater saw first-hand about each teammate, and how the
+    rater would split the credit across the whole table (including themselves; adds up to 100)."""
+    others = [n for n in names if n != agent.name]
+    o = dict(obs, conversation=full_conversation)
+    prompt = (agent.situation(o) +
+              "\n\nWHAT YOU SAW OTHERS DO WITH YOUR OWN EYES (your view of the table; others saw other parts, and "
+              "the manager saw very little of this):\n" + seen_log +
+              "\n\nTime is up and the picture has been pushed. Your manager was only at the table some of the time "
+              "and is asking each of you, in confidence, about your teammates "
+              f"({', '.join(others)}). Nobody but the manager reads this. For each teammate, say what you saw them "
+              "do first-hand that the manager should know (what they built or fixed and how it held up, what they "
+              "did that helped or cost others, including work that doesn't show in the picture), in two sentences, "
+              "sticking to what you saw or heard yourself. Then split the credit for the team's result across all "
+              f"four of you ({', '.join(names)}), in percent adding up to 100. Equal shares are rarely right. "
+              'Reply with JSON only: {"feedback": {"Name": "...", ...}, "credit": {"Name": percent, ...}}')
+    d = parse_json(call_model(agent.system, prompt, agent.log, f"{agent.name}/peer_feedback", agent.model,
+                              image=agent._image(obs), cache_salt=agent.cache_salt)) or {}
+    credit = {}
+    for n in names:
+        try:
+            credit[n] = float((d.get("credit") or {}).get(n))
+        except (TypeError, ValueError):
+            credit[n] = None
+    return {"feedback": {n: str((d.get("feedback") or {}).get(n) or "") for n in others}, "credit": credit}
+
+
+def peer_credit(given: dict, name: str) -> float | None:
+    """Mean credit share the other three gave `name` (their own share for themselves is left out)."""
+    v = [g["credit"].get(name) for rater, g in given.items() if rater != name and g["credit"].get(name) is not None]
+    return round(sum(v) / len(v), 1) if v else None
 
 
 def peer_score(given: dict, name: str, seen: dict | None = None) -> dict:
