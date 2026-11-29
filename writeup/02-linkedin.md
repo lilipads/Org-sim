@@ -1,6 +1,6 @@
 I built a judge that sees everything. It still couldn't tell me who contributed most.
 
-Follow-up to my last post: a simulator where AI agents play a team building a domino picture together, so I can rerun the same "offsite" under different org setups. This time I looked at performance reviews.
+A follow-up to my post on the org simulator, where AI agents play a team at an offsite building a domino picture together. Last time it was staffing: a table of 10 talked more and built less than a table of 4. Several of you asked what else it could test, and I had said performance reviews were next. Here is what came out.
 
 To grade a review system I first needed the ground truth: who actually contributed what. In the simulator I can see every domino, who laid it, and replay the game with any change I like. That should be the easy part. It wasn't.
 
