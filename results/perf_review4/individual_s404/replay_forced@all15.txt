@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "A belly line now exists, matching her assigned stroke, and her handoff with Hana is consistent with Hana's account, so she probably built it, though I never saw it laid. The crowded, overlapping belly lines near x17-20 are a precision concern I saw myself, and her repeated inspections never caught them, so she lands at solid but not standout."
+ },
+ "Omar": {
+  "rating": 1,
+  "why": "By his own account he laid no dominoes and set no direction, and his contribution was inspections and a hands-off norm, which I have no way to confirm and which added little to a build that was progressing without him. He did collaborate well by stepping back from the tail stroke, but across impact, execution and leadership he has the least observable contribution. This is the lowest rating relative to the team, not a finding that he did nothing."
+ },
+ "Hana": {
+  "rating": 5,
+  "why": "The finished back line running to the nose matches the pace I saw on visit 1, and her account of the sketch, the back line and the lower belly is consistent with Sofia's account of where the belly stopped and hers began. She also split the belly into two strokes and kept roles clear, and her 40% self-estimate is modest. Not every claim is confirmed, but she has the strongest evidence of impact, execution and leadership."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He claims he proposed the fish and laid extra dominoes near the head, which could account for the small inner line near x10.5-14,y6. I never saw him place anything and the gap-watching can't be verified, though no gaps remain and he stayed off others' strokes. Some plausible contribution but unconfirmed, so I'm rating him at the middle of the pack."
+ }
+}
