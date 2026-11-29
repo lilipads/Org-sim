@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "She laid the bottom line (about 40 dominoes) steadily, her sketch was clear and everyone used it, and she did the most coordination, including the hands-off rule and the final checks. She grabbed the pad, came across as a bit dominant, and was muddled about the pale strays, and she credits herself with a work split that Priya set up."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He took the lower tail lobe and finished it, was reliable and cooperative, and flagged the unconnected pale dominoes, but I only saw about 10 dominoes from him, mostly offers of help and join checks. This rating rests on what I saw, and I'll ask him about the rest before finalising, as his self-assessment claims more than I observed."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "She came up with the fish concept and the first plan, laid about 33 dominoes of the top line steadily, and delegated well to Leo and Tom. Her leadership was moderate because Maya's direction partly overtook her plan, and I only saw her checking the tail-fork strays, not clearing them."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "He offered unprompted to take the far ends and relieve the bottleneck, then laid about 31 dominoes toward the upper tail lobe, my second-highest count on the top line. He also spotted the nose risk early; his leadership was quiet, but he kept the work moving."
+ }
+}

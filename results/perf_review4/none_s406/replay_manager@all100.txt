@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "She was the most productive person at the table: she laid the bottom line from the tail, gave clear status updates, and reclaimed stray dominoes when supply ran short. Her call that the nose join didn't matter turned out right; I haven't attributed the doubled belly to anyone and will ask in the review."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He was idle early, partly because he was held back, but from 4:30 he laid about 22 dominoes and carried the top line to the nose. He spotted and fixed the nose gap and worked cooperatively, so his impact was real, though it came late."
+ },
+ "Hana": {
+  "rating": 4,
+  "why": "She set the fish idea and the plan, split the work, and laid the top line from the start with many careful checks, which gave the team a clear structure. She over-controlled the delegation by holding Jack and Omar idle for about 4 minutes, so the top line lagged, and Omar ended up finishing the line she said she would."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "He had the lowest output, laying only 1-3 dominoes per check and spending most of his time checking and asking questions. He showed good initiative by offering to take the top line at 2:30, but after being held off he was slow to deliver, and I'll follow up on what he was doing near the tail strays."
+ }
+}

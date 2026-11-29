@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "She proposed the fish and the role split, laid about 22 dominoes of the upper tail lobe cleanly, checked the join, and was supportive. She first said she would sketch the fish herself when Priya already had, and her self-assessment overstates how central her contribution was."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He assigned roles early, kept everyone informed, and laid about 37 dominoes of bottom line quickly and cleanly before handing off clearly to Leo. He waited about 2.5 minutes for Priya's line to arrive and could have started from the other end, which keeps him at solid rather than standout."
+ },
+ "Priya": {
+  "rating": 5,
+  "why": "She made the sketch and laid the roughly 40-domino top line, the longest critical-path stretch that every other piece depended on, and gave Tom clear countdowns and checked the tail junction. She was effectively the coordinator, and the plan followed her sketch."
+ },
+ "Leo": {
+  "rating": 1,
+  "why": "He laid about 16 dominoes cleanly, communicated well and double-checked his join, but had the smallest load and about 3 idle minutes early that he could have used to prep or help. The 1 is forced by the curve and reflects relative impact on a team with no real failures. I haven't seen the final push, so I can't say whether anyone's work held up."
+ }
+}

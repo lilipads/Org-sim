@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "She laid about 47 dominoes of the bottom line, and her claim that she was already queued on it checked out. She also found and cleared the three pale strays at the nose, verified the whole fish traced from the start, and called the hands-off without seeking credit."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He claimed the bottom line twice without laying it and spent much of his time checking and patching, but he did an early supply run and finished the ~9-domino tail tip that closed the fish. His self-assessment overstates his part by implying he carried the bottom line, though his estimate of about a fifth of the result is roughly fair."
+ },
+ "Hana": {
+  "rating": 2,
+  "why": "Her supply runs were useful early, but the bin ended up overstocked, she declined the bottom line twice, and I saw her lay no dominoes. Her fall-direction note was a good catch and her self-assessment is honest about laying none, but I can't see her after 1:45, so this rating rests only on what I observed."
+ },
+ "Jack": {
+  "rating": 4,
+  "why": "He proposed and sketched the fish, assigned roles clearly, and laid the whole ~48-domino top line to the nose on schedule, then checked the joint and credited others. He lost a little by assuming Hana would take the bottom line and having to re-plan when she declined."
+ }
+}

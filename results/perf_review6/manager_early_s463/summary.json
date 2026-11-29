@@ -1,0 +1,119 @@
+{
+  "size": 4,
+  "minutes": 10,
+  "view": "image",
+  "pad_minutes": 10,
+  "big_dominoes": true,
+  "personas": [
+    "Maya",
+    "Tom",
+    "Priya",
+    "Leo"
+  ],
+  "skills": {
+    "Maya": {
+      "speed": 1.76,
+      "error": 0.77
+    },
+    "Tom": {
+      "speed": 0.73,
+      "error": 2.24
+    },
+    "Priya": {
+      "speed": 1.47,
+      "error": 0.35
+    },
+    "Leo": {
+      "speed": 1.16,
+      "error": 1.58
+    }
+  },
+  "seconds_per_domino": 3.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 640.1,
+  "intents": {
+    "Maya": "fish",
+    "Tom": "fish",
+    "Priya": "fish",
+    "Leo": "fish"
+  },
+  "team_intent": "fish",
+  "recognition": 1.0,
+  "recognition_if_all_fell": 1.0,
+  "pad_holders": [
+    "Priya"
+  ],
+  "judge_guesses": [
+    [
+      "fish outline",
+      "fish facing left with tail",
+      "closed lens-shaped body with fin"
+    ],
+    [
+      "fish facing left, body with forked tail",
+      "fish outline drawn in one stroke",
+      "lemon or leaf shape with stem"
+    ],
+    [
+      "fish outline",
+      "fish with forked tail",
+      "leaf or seed shape"
+    ]
+  ],
+  "placed": 118,
+  "fell": 116,
+  "completion": 0.983,
+  "team_score": 0.983,
+  "first_domino_at": "1:15",
+  "messages": 46,
+  "messages_by_speaker": {
+    "Manager": 1,
+    "Facilitator": 3,
+    "Maya": 5,
+    "Priya": 17,
+    "Leo": 11,
+    "Tom": 9
+  },
+  "held_thoughts": 61,
+  "parse_failures": {
+    "Maya": 0,
+    "Tom": 0,
+    "Priya": 0,
+    "Leo": 0
+  },
+  "usage": {
+    "calls": 140,
+    "failed": 1,
+    "input_tokens": 290,
+    "cache_creation_tokens": 710060,
+    "cache_read_tokens": 543673,
+    "output_tokens": 76250,
+    "seconds": 1227.7,
+    "api_equivalent_usd": 3.5367,
+    "cached": 0
+  },
+  "review": "manager",
+  "styles": {},
+  "review_ratings": {
+    "Maya": {
+      "rating": 3,
+      "why": "Maya publicly proposed the fish concept that the table adopted, and she came back with a tray of 12 and sensibly held off until the arcs reached the tail. She claimed credit for the plan and for leading when Priya drew the sketch, and I saw no dominoes laid, so her lower lobe and 40-domino fetch are unverified and I'm rating her conservatively."
+    },
+    "Tom": {
+      "rating": 3,
+      "why": "I saw Tom lay the start domino and a few more, fetch 40, and give up the top line to Leo to take the bottom arc, which was good collaboration, although a second 40-domino run left the bin oversupplied. I saw nothing laid after 1:30, and his claimed tail rework overlaps with Priya's lobe, so I can only partly credit his self-assessment."
+    },
+    "Priya": {
+      "rating": 4,
+      "why": "I saw Priya draw the sketch, define the strokes and assign the work, which gave the table its plan, and Leo's note that she was closing the fork supports her claim about the hardest joint. I never saw her lay anything and her claimed role shifted between visits, so I'm rating the verified planning and the corroborated fork work rather than her full self-report."
+    },
+    "Leo": {
+      "rating": 4,
+      "why": "I directly saw Leo lay about 23 dominoes in a continuous, connected top arc and fetch 40 for the bin, and his later report that he laid the bottom arc fits the connected run. His leadership claims were overstated, since what I saw was coordination rather than leading, but he adopted Tom's suggestion to split the arcs and was the most reliably productive person."
+    }
+  },
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}

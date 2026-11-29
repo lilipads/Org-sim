@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She chose the fish, sketched it and assigned strokes clearly, and her checks of the middle crossing held up, which is strong leadership and collaboration. She laid no dominoes, and the nose joint she said she'd patch at 1:30 went to Hana, so her hands-on execution and impact are thin."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He laid about 38 dominoes of the top line steadily and reliably, the most volume on the team. His offset first domino left the line disconnected for about 4 minutes, and he only checked it at 3:15 and left the fix to Hana, so his proactivity and leadership were low, and his self-assessment leaves that error out."
+ },
+ "Hana": {
+  "rating": 5,
+  "why": "She laid about 37 belly dominoes quickly and cleanly, finished first, then diagnosed the offset and jammed domino at the nose and bridged it by about 4:45, which made the biggest difference to the team outcome. She was slow to start the fix, and it was announced repeatedly from 1:45, but she gave honest status (108 of 111) and kept people off the fragile joints."
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "He laid the tail (about 25 dominoes, the lowest volume) and closed the loop by 4:00, and he usefully spotted the middle offset at 5:15. But at 4:30 he duplicated the fix Hana was already making and had to be told to stop, his 'tail solid' updates were vague, and he mostly cheered afterward."
+ }
+}

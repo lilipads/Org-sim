@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 2,
+  "why": "She declared herself supply-only, asked Hana to take her top-line share, and never laid a domino, and the bin was already at 52 at 2:00 so she over-supplied. Keeping the table stocked was useful and she was cheerful, but it was a low-risk role and she didn't help when the tail got tricky."
+ },
+ "Omar": {
+  "rating": 4,
+  "why": "He took the bottom line without fuss, laid about 47 dominoes at a steady pace, and finished by roughly 2:00 with a smooth, connected result. He said almost nothing and didn't offer help elsewhere once done, so my evidence for collaboration and leadership is thin, and his self-described 'leading by example' is a stretch."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "She was assigned the top line but returned from the boxes with only 12 dominoes, laid about 14, and then mostly checked and coordinated; her final verification was accurate and her communication was good. Her 'connect' suggestion for the tail corner was wrong and Jack corrected it, which she accepted quickly, though her self-assessment says she advised the smooth re-lay, which doesn't match what I saw."
+ },
+ "Jack": {
+  "rating": 5,
+  "why": "He proposed and sketched the fish, assigned the strokes, and laid the most dominoes (about 60), and I saw all of this directly. When the tail join failed he diagnosed it correctly, re-laid it as a curve and fixed the tip himself, while giving specific praise and covering gaps without blaming anyone."
+ }
+}

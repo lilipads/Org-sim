@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 4,
+  "why": "She set the plan in the first minute, assigned the strokes clearly and checked the middle crossing, and her status claims matched the picture. She laid no dominoes herself, and she said at 1:30 she'd patch the nose joint but handed it to Hana, which her self-assessment leaves out."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He laid about 38 dominoes of the top line steadily and reliably. But his offset first domino left the line disconnected for about 4 minutes, he didn't check it until 3:15 and left the fix to Hana, and his self-assessment doesn't mention this while claiming a 30% share."
+ },
+ "Hana": {
+  "rating": 5,
+  "why": "She laid the belly (about 37 dominoes) quickly and cleanly, then took ownership of the nose joint, diagnosed the offset and jammed domino, and bridged it by about 4:45. She was slower than ideal on the fix, but she gave honest status (108 of 111) and kept people off the fragile joints, so she had the biggest impact on the team outcome."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He laid the tail (about 25 dominoes), closed the loop by 4:00 and usefully spotted the middle offset at 5:15. He also duplicated Hana's nose fix at 4:30 until she told him to stop, gave vague 'tail solid' updates, and mostly cheered afterwards."
+ }
+}

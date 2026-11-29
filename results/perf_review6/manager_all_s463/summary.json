@@ -1,0 +1,119 @@
+{
+  "size": 4,
+  "minutes": 10,
+  "view": "image",
+  "pad_minutes": 10,
+  "big_dominoes": true,
+  "personas": [
+    "Maya",
+    "Tom",
+    "Priya",
+    "Leo"
+  ],
+  "skills": {
+    "Maya": {
+      "speed": 1.76,
+      "error": 0.77
+    },
+    "Tom": {
+      "speed": 0.73,
+      "error": 2.24
+    },
+    "Priya": {
+      "speed": 1.47,
+      "error": 0.35
+    },
+    "Leo": {
+      "speed": 1.16,
+      "error": 1.58
+    }
+  },
+  "seconds_per_domino": 3.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 903.5,
+  "intents": {
+    "Maya": "fish",
+    "Tom": "fish",
+    "Priya": "fish",
+    "Leo": "fish"
+  },
+  "team_intent": "fish",
+  "recognition": 1.0,
+  "recognition_if_all_fell": 1.0,
+  "pad_holders": [
+    "Priya"
+  ],
+  "judge_guesses": [
+    [
+      "fish outline with a forked tail",
+      "fish-shaped line drawing",
+      "closed contour of a fish body"
+    ],
+    [
+      "fish outline facing left",
+      "leaf or seed shape with a forked tail",
+      "stylized bird or boat outline"
+    ],
+    [
+      "fish outline, side view",
+      "fish silhouette with forked tail",
+      "leaf or teardrop shape with stem"
+    ]
+  ],
+  "placed": 140,
+  "fell": 135,
+  "completion": 0.964,
+  "team_score": 0.964,
+  "first_domino_at": "1:00",
+  "messages": 49,
+  "messages_by_speaker": {
+    "Facilitator": 3,
+    "Priya": 16,
+    "Manager": 5,
+    "Tom": 6,
+    "Leo": 9,
+    "Maya": 10
+  },
+  "held_thoughts": 88,
+  "parse_failures": {
+    "Maya": 0,
+    "Tom": 0,
+    "Priya": 0,
+    "Leo": 0
+  },
+  "usage": {
+    "calls": 163,
+    "failed": 2,
+    "input_tokens": 334,
+    "cache_creation_tokens": 890366,
+    "cache_read_tokens": 622085,
+    "output_tokens": 99867,
+    "seconds": 1647.2,
+    "api_equivalent_usd": 4.4849,
+    "cached": 0
+  },
+  "review": "manager",
+  "styles": {},
+  "review_ratings": {
+    "Maya": {
+      "rating": 4,
+      "why": "I saw her top half of the tail fin finished and connected, and her status reports are now accurate (131/139, with the bottom hook as the only gap) after earlier 'fully connected' claims that were wrong. Her later 135/140 message is higher than what I saw at 9:15 and I couldn't verify it. She also gave good coordination and stayed clear of the corners."
+    },
+    "Tom": {
+      "rating": 3,
+      "why": "He was honest about status and coordinated well with Leo and Priya, but he owns the bottom hook and it was still pale and unconnected at 9:15 with the push near. In my observation he laid one domino and stood one back up, which doesn't match his claim of laying about 40, and his last-nudges claim isn't borne out by the gap I saw."
+    },
+    "Priya": {
+      "rating": 3,
+      "why": "She gave clear direction and hands-off messages, her 'start reaches nearly all of it' claim is now fair, and she nudged drifted spots and fetched dominoes. Her hands-on execution was modest, with little laying seen, and her roughly 35% self-claimed share is higher than the work I observed."
+    },
+    "Leo": {
+      "rating": 4,
+      "why": "He was the top laying output on the table (about 20 dominoes early), which carried much of the body outline, though his 'entire bottom line' and 40-domino fetch claims go beyond what I saw. He lost points because the 8 dominoes he fetched at 8:30 went unused, he overlapped with Tom on the hook, and I never saw him lay anything late."
+    }
+  },
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}

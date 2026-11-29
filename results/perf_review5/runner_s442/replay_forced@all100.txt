@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "She set the plan everyone built from, laid the most dominoes (about 50 on the bottom line), and gave the correct diagnosis of the tight bend into the flare. Her late join work is unverified and may have added strays, and her '101 of 108 fall' claim and credit for completing the outline are not confirmed, but her overall impact and leadership are still the strongest at the table."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He fixed the jammed domino at the nose fork, a real catch, and helped finish the top tail. He laid on the join right after Jack asked him to hold off, which created the doubled-up strays; he apologized and cleared some, but was mostly watching afterward."
+ },
+ "Hana": {
+  "rating": 1,
+  "why": "Her 4:00 join diagnosis and 5:00 mediation were accurate and useful, but what I saw was mostly fetching, and the repeated 40-domino loads overstocked the bin. I'm giving her the lowest rating on the curve because the observed hands-on contribution is thinnest, and it could move up if the others confirm work I didn't see."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He was the most productive builder, laying the top line steadily, taking on the flare, and communicating well, and he handled the overlap with Omar gracefully. He spent about five minutes repeating a join fix that kept failing without changing approach or asking for help, and his claim to have fetched dominoes isn't something I saw."
+ }
+}

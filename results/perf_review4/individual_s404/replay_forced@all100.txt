@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "Sofia reliably laid the upper belly stroke, stopped where agreed, checked the joins and spotted the doubled bit by asking rather than assuming. She communicated clearly and worked well with others, but she took less of a lead than Hana."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "Omar laid no dominoes that I saw, but he checked the joins repeatedly, confirmed the doubled section was fine and stood down at once when Hana already had the tail stroke. His impact was low but he was cooperative, and I'd like to hear what he did while I was away before moving this."
+ },
+ "Hana": {
+  "rating": 5,
+  "why": "I watched Hana draw the sketch, lay most of the back line and then the lower belly to the tail tip, and she verified the nose join. She also corrected overlaps clearly and politely, which prevented collisions and gave the table direction."
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "Jack's cheerful energy was real, but his offers to take the nose, belly and tail tip all overlapped with work Hana had already finished. He laid only about 8 dominoes late, which created the unintended doubled bit on the back, though he owned it honestly. I didn't see the direction-setting he claims, and his output was the lowest on the table."
+ }
+}

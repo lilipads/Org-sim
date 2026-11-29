@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 5,
+  "why": "She set the plan and delegated clearly, then laid the top line and upper tail lobe at a steady rate. She also diagnosed the sharp turn at the curl and nudged the joint so the lobe was connected, and she kept the team updated throughout. Her small mix-ups about who held the pad and the lower fork were minor next to that leadership and execution."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He noticed the bottom line wasn't connected at the start and fixed the join, which mattered for the whole run falling, and he built the front half of the bottom line reliably. His pace was slower than Maya's or Priya's, and offering to take the fork twice caused some overlap with Priya, though he backed off gracefully."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "She produced the sketch, split the bottom line to avoid collisions, and laid the back half and lower fork at a high rate, up to 10 per interval, even after her stroke failed to save twice. She also spotted the off-line domino and called the whole-run fall correctly, which makes her very strong on execution and collaboration. Her leadership was narrower than Maya's, and she didn't set the team's overall direction."
+ },
+ "Leo": {
+  "rating": 1,
+  "why": "He kept the bin supplied with four runs of 40 and later fixed the lower-fork gap himself, laying 5 dominoes and curling the tip, which was real, dependable work. Compared with teammates who shaped the plan, built the main lines and caught key joint problems, his impact and leadership were the least visible. The curve requires one low rating, and this is a narrow call rather than a verdict of poor performance."
+ }
+}

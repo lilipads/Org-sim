@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She was fast and productive, with about 40 dominoes on the belly by 3:00 and she found the top-line gap at the nose herself. But the belly is pale so that work didn't contribute to the fall, and she spent about 6 minutes on near-identical nose joins that never connected while not acting effectively on Omar's tight-domino advice; her self-claim of about 50 dominoes and leadership of the nose join overstates what I saw."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He laid about 25 dominoes on the upper fork and gave the sharpest diagnosis of the session at 7:30, a tight domino at the end of the start row, exactly where the picture fails. His fork looks disconnected and he didn't push the diagnosis hard enough to get it acted on, so a correct insight went unused; his claim of leading by reliability is generous."
+ },
+ "Hana": {
+  "rating": 4,
+  "why": "She caught the fatal start-at-the-tail flaw at 0:30 and proposed the nose start, which was the best contribution of the session, and her 6:30 diagnosis (only 3 fall, turn too sharp) matched what I saw. Her own fixes at the nose didn't connect and her lower fork looks disconnected, so the result still failed, but she stayed in her lane and communicated clearly."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "He set the plan and roles, laid the most dominoes on the top line and kept the mood positive, but his original plan was flawed (Hana fixed it), his top line stopped short of the nose, and he lifted 23 dominoes at 8:00. His nose links, which he kept others off, still failed, and his statements ('dry run', 'tail's done') were more confident than what I saw, so his self-assessment of the tail being closed and the top line being steady isn't supported by the outcome."
+ }
+}

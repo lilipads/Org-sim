@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 1,
+  "why": "She was reliable and laid 6-7 dominoes per round on the long bottom line, then checked belly joins and stood one back up. She was quiet with little initiative or chat, and her self-assessment overstates her leadership and collaboration compared with what I saw; as the lowest of a strong team she takes the forced bottom rating, which reflects relative standing rather than poor work."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He was a big contributor: he carried the top line round to the nose, fixed a belly gap, built the tail from peak to tip, and fixed the tight domino. His misstep was saying at 0:45 he would start the bottom line without doing it, and the repeated 'last gap, hands off' messages and tinkering from 8:30 to 9:45 cost the table focus."
+ },
+ "Priya": {
+  "rating": 5,
+  "why": "She proposed and sketched the fish, laid the most dominoes early, and built the bottom-line tail stretch from 5:15 to 7:00. She also delegated clearly, spotted the tight domino at the tail, and let go of her end when asked, so she was the strongest on impact, execution and leadership."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He laid almost nothing himself, but his quality control mattered: he found and fixed the nose break at 4:45, which kept the bottom line from stalling, fixed the belly seam, and reorganised the bottom-line plan at 5:00. His ratings were steady at 4 across the board, but his build output was far below Priya's and Tom's, which holds him at 3 under the curve."
+ }
+}

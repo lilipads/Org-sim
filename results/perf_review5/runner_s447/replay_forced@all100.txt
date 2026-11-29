@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "She was the most consistent builder: she finished the bottom line connected, ran a final whole-run check, and accurately reported the stray pale dominoes. Her self-assessment overstates her leadership, though, since Priya set the roles and the hands-off call, and her impact was a step below the plan and the nose fix."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He laid the upper tail steadily and built the bridge from the start line's live end, which fixed the main failure, and he took Priya's reassignment of the top line in stride. Within this forced curve he ranks just behind Priya and Maya overall because his leadership was modest (3) and his other contributions were solid rather than standout."
+ },
+ "Priya": {
+  "rating": 5,
+  "why": "She chose the fish, sketched it, assigned clear roles by name, and took over the top line herself when Tom was away. She also diagnosed the nose failure, flagged it openly, and set the hands-off rule, which is the strongest combined leadership and impact on the team."
+ },
+ "Leo": {
+  "rating": 1,
+  "why": "He made two fetch trips and started the lower tail late (about 3:45), finishing at 5:15, so his impact and leadership were the lowest on the team. He also misreported his return from the boxes (said 1:15, actually 1:45), and his self-assessment inflates his role, so he gets the lowest slot on the required curve despite finishing his tail and staying clear of the nose."
+ }
+}

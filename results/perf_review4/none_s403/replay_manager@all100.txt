@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "She set a clear, buildable plan, laid the full top curve steadily, and communicated honestly, though she lost about 30s at the start and her 3:00 check missed the break. Her leadership was mostly through planning, and I only saw part of the build, so I can't credit her with the final calls."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He was fast and effective on the bottom curve, but claimed it after Leo and Priya had volunteered, causing duplicate effort, and did little building afterward. At 3:00 he wrongly declared the fish connected and told Maya to stop, which could have cost the result; he admitted it right away, but he needs to verify before declaring done."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "After briefly doubling up on the bottom curve she pivoted well, sketched the tail and laid the lower lobe in about 2 minutes, and offered to help close the top gap. She was reliable and supportive, but her contribution was smaller in scope and she didn't drive direction or catch the problem."
+ },
+ "Leo": {
+  "rating": 5,
+  "why": "He spotted that the upper lobe was still disconnected against the team's belief, and when the nudge and bridge failed he relaid 11 dominoes and verified the fix, which decided the result. Part of the original break may have been his own, but his ownership, accurate reporting and willingness to redo the work make him the strongest contributor this round."
+ }
+}

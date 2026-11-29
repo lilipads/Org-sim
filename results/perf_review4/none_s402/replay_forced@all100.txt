@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "Fastest builder (about 30 dominoes by 1:15), and she spotted the break in Hana's top run unprompted and confirmed the fix, which I saw myself. She also gave Omar useful guidance on the notch and checked joints throughout, so her impact, quality focus and informal leadership were the strongest at the table."
+ },
+ "Omar": {
+  "rating": 1,
+  "why": "He laid nothing I saw until 1:45 despite saying he was tracing at 0:30, then built slowly (1-3 per interval), and his upper tail finished at 5:30 as the team's bottleneck. His self-assessment of steady work all session contradicts what I saw, and his later chatter added little substance, though he took guidance well and collaborated fine."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "She proposed and sketched the fish, assigned strokes clearly, laid about 28 dominoes, fixed her pale joint quickly and ran good checks. Telling Omar to wait for the top run cost about 1:15 of idle time, and her 40% self-estimate is higher than what I observed, so she lands in the middle."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He was steady and reliable, finishing about 30 dominoes on the lower tail by 3:00, then checking joins and offering Omar help, which is good collaboration. His start lagged slightly (first laying at 1:15 despite saying 0:30), and he showed less leadership or wider impact than Sofia."
+ }
+}

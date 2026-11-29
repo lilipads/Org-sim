@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 5,
+  "why": "She was the strongest executor I saw: she laid the whole bottom line steadily by 2:30, then took the lower tail lobe unprompted and finished it. She also gave Tom the clearest fix for the fin jam and stayed out of others' areas, though her leadership was more by example than by directing others."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "After a slow start he took on the hardest piece, the fin, kept communicating, and acted on Maya's and Leo's advice through three relays until it ended up dark. However, he reported the strays as out at 4:45 when three were still there at 7:15, and his self-assessment's framing of leaving them as a deliberate call doesn't match that report."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "She had very high output on the top line, started the build, and drew the body on the pad, which got work moving, and her final check was accurate. She lost some credit for overriding Tom's top-line claim and mostly cheering or checking from a distance during the fin trouble instead of helping."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He chose the fish, built the tail lobe (about 20 dominoes), and correctly diagnosed the fin jam at 6:15, but his early role assignments clashed with what Priya and Tom actually did. His 3:45 call that the fin was 'mostly caught' was premature, and his self-claim of directing the table overstates what I saw."
+ }
+}

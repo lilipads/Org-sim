@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "She proposed the fish, drew the sketch, laid by far the most dominoes (~70 including the top line, tail and start), and closed the tail join cleanly after redrawing it based on feedback. Her delegation was clear and her self-report matched what I saw, including honestly noting the one stray left by the dip."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He was reliable and steady, laying ~7 dominoes per interval so the belly is fully connected, and he handed off the tail join sensibly. He showed little initiative beyond his own stroke, and he said the strays under the back were cleared when one pale domino remains, a minor inaccuracy."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "She had a good eye, catching the sharp tail-corner risk and the double-line problem at the belly join early, and she coordinated well. However, I never saw her lay a domino, she said she'd build the tail but Sofia did it, and her 'looks good' calls missed a stray, though her own write-up fairly acknowledges her role was direction and review."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "His visual checks of the chain were accurate and he stayed out of the way, but I saw no laying or repairs despite offering to patch gaps and take the lower tail. His contribution was mostly late cheerleading, though he candidly acknowledged this in his self-assessment."
+ }
+}

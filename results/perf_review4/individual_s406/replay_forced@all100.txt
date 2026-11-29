@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "She chose the fish, sketched it, assigned roles, laid the most dominoes (~65), finished the upper tail and led the hands-off discipline at the end, which gave the table a clear plan and a connected result. She loses a little for leaving the three pale strays unfixed, but she is clearly the strongest on impact and leadership."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He steadily built about 40 dominoes on the bottom line and told people when he was already working, which avoided overlap, and he rightly backed off nudging a domino. His later contributions were mostly cheerleading, and the bunched stretch near his handoff with Hana shows the join was not fully clean."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "She was a strong collaborator who stopped when Omar answered and then took the hardest section, the belly through the crossing to the tail tip (~19 dominoes), and it connected. The bunched overlap with Omar's stretch is a shared handoff issue, and she did not drive the direction, so she lands solidly mid-curve."
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "I saw no dominoes laid by him, only checking and talking, and his offer to take the top line was unneeded because Sofia already had it. His inspections were supportive and he is honest about his small share, but he is the lowest of the four on visible impact, execution and leadership."
+ }
+}

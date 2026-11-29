@@ -201,6 +201,8 @@ def main():
                                                           share=(args.manager_share or (0.2 if low else 1 / 3)))
         if args.manager_window == "early":
             cfg.manager_schedule = [[0.0, 150.0]]
+        elif (args.manager_share or 0) >= 0.99:     # at the table from start to finish
+            cfg.manager_schedule = [[0.0, float(cfg.duration)]]
         manager = reviewmod.Manager(names, cfg.manager_schedule, calls, args.model, f"seed{args.seed}",
                                     forced=(args.review == "forced"), low_visibility=low, sees=args.manager_sees)
     agents = []

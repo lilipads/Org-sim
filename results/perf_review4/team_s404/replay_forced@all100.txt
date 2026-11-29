@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 1,
+  "why": "She was fast early, laying the roughly 31-domino belly line and finding the nose gap, but then spent minutes repeating near-identical join attempts that didn't work. She announced 'Join's in' when it wasn't connected and clashed with Jack at the nose, and her self-assessment claims leadership (such as proposing dry runs) that I didn't see, when no one dry-ran the chain."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He steadily laid the upper tail fork, made one sharp and probably correct diagnosis (the tight domino at the row end), and stayed off the nose rather than adding to the tangle. His visibility and influence were low and his work didn't connect to a working chain, but his own account of his share (about a quarter) matches what I saw."
+ },
+ "Hana": {
+  "rating": 5,
+  "why": "At 0:30 she saw that a tail start wouldn't fall and proposed the nose start, which saved the plan. She also laid the 11-domino lower tail fork and correctly diagnosed that only 3 dominoes fell because the turn was too sharp, then stayed in her lane and was honest that the nose joins weren't finished."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He set the vision, assigned roles, laid the most dominoes on the top line and accepted Hana's correction well. But his original design was flawed, he lifted 23 dominoes while clearing the nose, and he reported 'links are in' and 'tail's done' when the picture showed both still disconnected."
+ }
+}

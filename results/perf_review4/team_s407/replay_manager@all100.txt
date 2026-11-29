@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "She set the direction early, assigned the strokes and called hands-off at the end, which was solid leadership. She laid no dominoes, her pinch test couldn't be verified, and Priya ended up doing the lower curve and gap-closing she offered to take, so her build impact and execution were moderate."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He was fast and reliable on the top line, about 40 dominoes in roughly 1:15, finished by 1:45, and the run fell from the nose. Afterwards he only checked joints and offered help while Leo was slow on the tail and he never laid anything there, so his collaboration and overall impact were limited."
+ },
+ "Priya": {
+  "rating": 5,
+  "why": "She had the most output (about 62 dominoes) at a steady pace, then volunteered when free, carried the bottom line round the lower tail and closed the joint with Leo. She communicated clearly ('hold there, don't lay the last bit'), avoided duplicated work and verified the whole run, showing the strongest impact, collaboration and informal leadership."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He took the hardest stretch, the tail, and flagged the sharp-pinch risk early, but he had the slowest rate (about 24 dominoes) and kept the tail to himself at first. He then accepted Priya's help, held back as asked and checked the right side, so his collaboration and communication were good while his pace was middling."
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "She single-handedly laid the ~170-domino bottom line steadily, gave clear progress updates, and reclaimed strays when supplies ran short, which is the largest verified contribution to the connected fish. The doubled belly burned extra dominoes, but her impact and execution were the strongest on the team.",
+  "curve_imposed": true
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He was mostly checking and waiting for the first four minutes, but then self-started, ran the top line to the nose (~20 dominoes), and kept a positive, supportive tone. His initiative came late and the nose fix wasn't really needed, though he did cover the gap Jack left.",
+  "curve_imposed": true
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "She chose the fish, set the plan and stroke split, laid the top line from START, and kept checking and fixing kinks, which shows strong leadership and good execution. Her top line lagged and she held Jack back for a few minutes when he offered help, so she over-controlled slightly.",
+  "curve_imposed": true
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "He laid only about 11 dominoes and said at 3:30 he would take the top line to the nose, but did not follow through, so Hana had to redirect him and Omar ended up doing it. He was mostly cheerleading and checking, and was the likely source of the stray pale dominoes near the tail; his self-assessment also overstates his ownership.",
+  "curve_imposed": true
+ }
+}

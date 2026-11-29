@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 1,
+  "why": "She opted out of building and delivered 40 dominoes three times, which helped early, but the bin was full by 2:00 and she was idle from about 3:00, mostly saying cheers and hands off. She never offered to build or check, so her impact beyond supply was low, and her self-assessment overstates her leadership; I couldn't confirm whether anyone asked her to build."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He was the steadiest builder, laying about 47 dominoes on the bottom line in 9s with no fuss, checking his work, and leaving it fully connected. He was quiet and showed little collaboration or leadership beyond his own stroke, so he stays at 3 despite high, reliable execution."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "Her key contribution was judgement: she spotted the sharp tail corner, steered the fix, and verified the full run from the start at 5:00, which protected the result. Her build output was low (about 14 dominoes, from a 12-domino tray), and she said she would help Omar but I never saw her on the bottom line."
+ },
+ "Jack": {
+  "rating": 5,
+  "why": "He proposed and sketched the fish, assigned the strokes, laid about 35 dominoes on the top line and built the tail tip, and re-laid it as a smooth curve once the sharp corner was flagged, which got the fish fully connected. Some of his praise was generic, and he mostly accepted Hana's tail calls rather than checking first, but his leadership and execution were the strongest on the team."
+ }
+}

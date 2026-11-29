@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 4,
+  "why": "She set the plan with the fish concept and sketch, laid 50+ dominoes on the bottom line, and gave the technical advice on the bend, which made her the strongest on impact and leadership. I also saw her mix up the stroke and start-domino assignments early and move onto Jack's join late, and I can't confirm her claim that the join was finished, since pale strays remained."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He was proactive: he fetched 40 dominoes, fixed the jammed nose split, and helped carry the top tail into the flare. At 4:30 he laid a bridge right after Jack asked for a hold, which caused doubled-up work. He apologised, cleared the strays and stayed hands-off, but he needs to listen before acting."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "She kept the bin stocked with three 40-domino runs, correctly diagnosed the join at 4:00, and called out the Jack/Omar doubling-up at 5:00, which were useful enablement and coordination. I never saw her lay a domino, so her hands-on output was low, and I'd like to discuss that with her."
+ },
+ "Jack": {
+  "rating": 4,
+  "why": "He laid the top line steadily (60+ dominoes), took the bottom flare, and communicated clearly about where he was working, which shows reliable ownership and collaboration. His last five minutes on the join kept saying 'bridge is down' while it stayed pale, so execution there was mixed, and I'd want to hear how he'd debug it."
+ }
+}

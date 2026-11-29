@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 5,
+  "why": "She set the plan with the sketch and stroke assignments, laid the whole bottom line (about 40 dominoes) steadily, and ran the handoffs and final checks, and her status reports matched what I saw. She tended to take over (the pad), but it worked, and the table ended connected through both tail tips."
+ },
+ "Tom": {
+  "rating": 1,
+  "why": "He laid almost nothing until 3:00, then about 10 dominoes in the lower tail lobe, and mostly waited for permission, so his output was the lowest on the table. He was helpful and collaborative, spotting the unconnected pale dominoes, but his self-assessment overstates his role in planning and leadership, and I want to see more initiative from him."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "She proposed the concept and smooth style, laid the start and about 30 dominoes of the top line, delegated well, and accepted Maya's sketch gracefully. She had little say in the final plan and didn't help on the bottom line as Leo suggested, so her leadership was moderate and her claim to have set the roles overstates what I saw."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He offered early to take the far end of a line, which relieved the bottleneck, then laid about 30 dominoes on the top line toward the tail, reliably and on his own initiative. His leadership was limited to that proposal, and his claim that the table adopted his split is only partly borne out, since Priya didn't move to help on the bottom line as he suggested."
+ }
+}

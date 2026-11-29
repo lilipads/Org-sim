@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "She laid about 40 dominoes of the belly in one clean run from the nose, held her lane, and stopped where agreed so Priya could take over. She also accurately reported the roughly dozen unconnected pale dominoes at the upper tail, though her leadership was mostly ownership of her own piece rather than steering the group."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "I never saw him lay a domino, but he checked joints and fixed the jammed domino under the nose, which was a useful catch for the fall into the belly, and he deferred well when asked. Announcing takeovers of work Leo and Maya already had cost the team some time, and his own self-assessment (careful checking, a couple of small fixes, modest overall) matches what I saw, so I rate him a little below the others."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "She laid about 20 dominoes of the tail, saw early that the belly depended on the top line, took the belly's far end, and coordinated clearly, and she resolved a slight overlap with Leo's bridge. Her collaboration was the strongest at the table, and her impact was solid but smaller than Leo's."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "He proposed the design, laid almost the whole top line, and at 5:15 caught that the start alone wouldn't topple the whole fish and bridged the gap, which was the highest-impact moment I saw. He lost a little on collaboration because he twice turned down Tom's offers to take over parts of the top line, and he fussed at the upper-tail join for a long time."
+ }
+}
