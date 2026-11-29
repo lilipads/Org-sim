@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "Three peers who watched her (48%, 76%, 100%) consistently report she laid the bottom line from the nose through the belly (~12-25 dominoes, all fell), re-stood belly dominoes, handed off cleanly to Priya, and stayed clear of others to avoid bumps. Her self-assessment is accurate and modest, though her leadership was limited to supporting the plan and her impact was smaller than Priya's."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "Peers confirm he carried the top line toward the nose and laid the tail from the peak to the tip (27 dominoes seen by Priya, all fell), closed a belly gap and fixed the jammed tail domino, and stayed off others' stretches. However, he repeated 'closing the last gap' several times and kept working past his promised hands-off, which was risky near the push, and I never saw him place anything myself; the loose pale pair near the tail is also unexplained."
+ },
+ "Priya": {
+  "rating": 5,
+  "why": "She is the largest single contributor by consistent first-hand accounts (Leo, who watched 74%, counts 43 dominoes; Tom counts about 32 on the bottom line, Maya about 21), and she set the design, laid the start and most of the top line, and handed off cleanly. I also saw her give a clear two-minute call, an honest status update and a hands-off step-back instruction, though I'd still like to hear whether she ran a test."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "I saw him back hands-off and step-back and nudge Tom politely, and peers say he stood a few dominoes back up and spent his time checking joins and coordinating, which is useful discipline. But nobody watched him lay much or confirm his claimed fixes (the nose jam, the belly stray, a tail break), and the belly stray was joined with no one telling me who did it, so his impact is largely unverified and likely smaller than his self-assessment suggests."
+ }
+}

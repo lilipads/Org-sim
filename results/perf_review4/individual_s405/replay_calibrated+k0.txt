@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "Three peers independently confirm she laid about 40 dominoes of the belly line, all of which fell. She also found and reported the pale upper tail join, which got it fixed, and she set clean boundaries with Tom and Priya. Her last check was weaker, since she accepted the group view and didn't flag the pale pair, and she took on a more bounded role than Leo."
+ },
+ "Tom": {
+  "rating": 2,
+  "why": "First-hand peers saw only a couple of small fixes, a jammed domino nudged under the nose and one or two dominoes stood back up, and none saw him lay any stretch of line. His claimed quality-assurance role and 'about a dozen inspections' are uncorroborated, and he promised to shout if he saw anything pale yet stayed silent while pale dominoes were visible. He did defer gracefully and offer help, so this isn't a 1, but his verified impact was small."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "Maya, Tom and Leo (who saw nearly all of it) agree she laid the tail stroke, about 17-20 dominoes, all of which fell, and she gave the table clear updates and handled the handoff from Maya cleanly. Her verification was weaker: she earlier wrongly said everything was connected, and at the end she relied on Leo's word rather than checking the pale dominoes herself."
+ },
+ "Leo": {
+  "rating": 5,
+  "why": "Peers who watched him closely, especially Tom at 72%, confirm he proposed and sketched the fish and laid most of the top line (about 47 dominoes). He also did the nose rounding and the bridges, and repeatedly fixed the upper tail join until it was dark, then called hands-off. Small deductions for overlapping with Priya at the join and for a slightly overstated 'all dark' status while two pale dominoes were still visible, but his impact and leadership clearly lead the table."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "Three peers independently confirm she laid the start domino and the long top curve, drew the pad sketch the table built from, and kept her hands off the finished work. Her split of the work and her hands-off call are consistent with my own observations, though I couldn't verify her claim of inspecting the join, and her ~40% self-estimate is a bit generous."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "Peers who saw him (Leo, Maya) confirm he built much of the bottom curve and was cooperative, accepting correction right away and staying hands-off during the repair. But he told the table the upper tail lobe was lit when it was still pale, a verification miss on the one real break in the fish, and his self-assessment doesn't mention it."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "Leo (who saw all of her work) and Tom (77%) agree she sketched the tail and laid a clean, connected lower lobe of about 13 dominoes, then stayed hands-off. It was a solid but small, uncontested piece, with no evidence of broader leadership beyond her own corner."
+ },
+ "Leo": {
+  "rating": 5,
+  "why": "Tom and Priya watched essentially all of his work and Maya about half, and all three agree he caught that the upper lobe was unconnected, then escalated from a nudge and bridge to a full re-lay that made the fish fall. He also corrected a teammate's wrong report and kept the table hands-off during the repair, which was the most consequential contribution."
+ }
+}

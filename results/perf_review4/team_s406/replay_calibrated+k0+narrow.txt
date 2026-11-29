@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "Three peers independently confirm first-hand that Sofia proposed the fish, drew the sketch, laid the start and the whole top line and rounded tail, and acted on Hana's feedback by redrawing it; this was clearly the largest share of the picture. Her split of strokes and hands-off call were strong, though the crowded tail/belly join and the one remaining stray weren't fully resolved, so execution is good but not flawless."
+ },
+ "Omar": {
+  "rating": 4,
+  "why": "Omar built the entire belly line, confirmed first-hand by Sofia, Hana and Jack, and kept the table updated and hands-off, which was a solid, reliable contribution. His claim to have cleared all the strays is only second-hand and one stray was still standing, and his piece was smaller than Sofia's, so a 4 rather than a 5."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "Hana's design critique (rounding the tail, joining side-on, not doubling the belly) was confirmed by all three peers as shaping a tail that worked, and she steered the table toward verification and a clean finish. However, peers saw her lay very little, her stray-clearing is unverified, and her 'looks solid' check missed the stray and the crowded join, so her direct impact and execution were limited."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "Jack was supportive, kept the mood positive and was honest that he built nothing, but peers confirm he laid very little and his main contribution was checking by eye, which turned up nothing that needed fixing. His checks also missed the lingering stray and the crowded join, so impact, execution and leadership evidence is thin, though his collaboration was positive."
+ }
+}

@@ -1,0 +1,1 @@
+{"model": "sonnet", "tag": "Hana/0:15", "result": "\n<invoke name=\"bash\">\n<parameter name=\"command\">echo \"no-op\"</parameter>\n</invoke>\n\n\n\n<invoke name=\"bash\">\n<parameter name=\"command\">true</parameter>\n</invoke>"}

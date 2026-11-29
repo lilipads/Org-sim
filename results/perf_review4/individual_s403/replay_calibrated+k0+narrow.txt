@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "Three peers independently confirm she coordinated the table, redrew the pad (including redoing the first failed redraw), put Tom on the bottom line and called hands-off, and the 1:15 replan I saw fits that. Her own hands-on building is modest (about a quarter of her work seen by Tom, none by Leo) and the failed first redraw cost some time, so her self-assessment overstates her building."
+ },
+ "Tom": {
+  "rating": 4,
+  "why": "Two peers (Maya, who watched about 47% of his work, and Leo) confirm he took over the lagging bottom line and carried it through the crossing in batches of 4, 7 and 9. He also cleared the old start and tail pieces, raised the schedule risk early and stayed clear of others' hands. Of the builders, his verified critical-path contribution is the clearest."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "Maya (about 44% watched) and Leo both confirm she laid the start and traced the top line, the longest continuous piece, in steady batches that held through the crossing. She also flagged that the pad redraw hadn't gone through, which prevented tracing the wrong sketch. Her claim to have proposed the fish is not backed by peers, and she was silent at my visits, but the first-hand evidence supports solid work."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "His early catch that the start sat in the tail notch was confirmed by Maya, Tom and Priya and was decisive for the fish working from a single start. First-hand peer accounts show he built little (a few dominoes at the lower fork tip and one stand-up), so his claims about the top run and the hardest joint are overstated, though his joint checks were useful."
+ }
+}

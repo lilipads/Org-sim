@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She laid the belly line early and it mostly stood, and she coordinated the table clearly and stayed off others' spots. But Hana and Jack both saw her repeat near-identical joins at the nose (about 26 dominoes, 1 fell) that crowded the area, and she never acknowledged that her 'links are in' claim was contradicted, so her self-reported fix of the tight domino is unverified."
+ },
+ "Omar": {
+  "rating": 2,
+  "why": "His diagnosis of the tight domino at the end of the start row was accurate, useful, and fits the board, where the dark run stops there. But Hana, who watched most of his work, saw none of his dominoes standing at the push, he stayed hands-off the join he diagnosed, and his claim to have delivered his section isn't supported."
+ },
+ "Hana": {
+  "rating": 4,
+  "why": "Her early catch that a tail start couldn't work, and her proposal to start at the nose, was corroborated by three peers and reshaped the whole plan. She also correctly diagnosed the sharp turn that limited the fall to three dominoes. Her bridge at the nose still didn't carry the chain, so the result fell short of the design."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He proposed the fish, drew and redrew the plan, set roles, and laid the long top line, and all 27 of his dominoes were standing at the push. But none fell because the top line never connected into the start, and his earlier 'links are in' claim wasn't borne out at the nose."
+ }
+}

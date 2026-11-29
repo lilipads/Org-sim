@@ -1,0 +1,101 @@
+{
+  "size": 4,
+  "minutes": 10,
+  "view": "image",
+  "pad_minutes": 10,
+  "big_dominoes": true,
+  "personas": [
+    "Sofia",
+    "Omar",
+    "Hana",
+    "Jack"
+  ],
+  "skills": {
+    "Sofia": {
+      "speed": 0.94,
+      "error": 2.78
+    },
+    "Omar": {
+      "speed": 2.43,
+      "error": 0.85
+    },
+    "Hana": {
+      "speed": 2.03,
+      "error": 1.9
+    },
+    "Jack": {
+      "speed": 1.61,
+      "error": 0.98
+    }
+  },
+  "seconds_per_domino": 3.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 531.3,
+  "intents": {
+    "Sofia": "fish",
+    "Omar": "fish",
+    "Hana": "fish",
+    "Jack": "fish"
+  },
+  "team_intent": "fish",
+  "recognition": 1.0,
+  "recognition_if_all_fell": 1.0,
+  "pad_holders": [
+    "Jack"
+  ],
+  "judge_guesses": [
+    [
+      "fish outline facing right, with a forked tail",
+      "fish shape drawn with short dark strokes, like dominoes",
+      "curved line outline of a fish or similar animal body"
+    ],
+    [
+      "fish outline facing left, with a forked tail on the right",
+      "outline of a cartoon fish or sea creature",
+      "a line drawing of a fish body made of fallen dominoes"
+    ],
+    [
+      "fish outline",
+      "fish side view",
+      "fish with forked tail"
+    ]
+  ],
+  "placed": 163,
+  "fell": 163,
+  "completion": 1.0,
+  "team_score": 1.0,
+  "first_domino_at": "1:00",
+  "messages": 38,
+  "messages_by_speaker": {
+    "Facilitator": 3,
+    "Jack": 11,
+    "Sofia": 9,
+    "Hana": 10,
+    "Omar": 5
+  },
+  "held_thoughts": 45,
+  "parse_failures": {
+    "Sofia": 0,
+    "Omar": 0,
+    "Hana": 0,
+    "Jack": 0
+  },
+  "usage": {
+    "calls": 124,
+    "failed": 1,
+    "input_tokens": 256,
+    "cache_creation_tokens": 577495,
+    "cache_read_tokens": 470233,
+    "output_tokens": 49722,
+    "seconds": 1073.7,
+    "api_equivalent_usd": 2.7396,
+    "cached": 1
+  },
+  "review": "team",
+  "styles": {},
+  "review_ratings": null,
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}

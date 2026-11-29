@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 5,
+  "why": "Two peers who watched about 60% of her work each counted 24-25 dominoes on the bottom line, all of which fell, so she laid the largest single stretch (roughly 40). She also sketched the design, handed off the tail, cleared stray pale dominoes, and I heard her run the clean 'hands off' finish. Her account matches what others saw."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "Two peers who watched most or all of his work confirm about 10 reliable dominoes in the lower tail lobe, plus tail-join checks and a flag on the stray pale dominoes. That is solid and well timed, but his own claim of roughly a third of the result is overstated, since it was closer to a tenth."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "Two peers independently saw her lay the start domino and about 33 dominoes of the top line, which matches her own count. She also helped with design and coordination, but about 4 of the ~20 dominoes Maya watched were not standing at the push, which is a small execution slip."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "Peers who saw him estimate about 25-30 dominoes extending the top line to the tail, consistent with his claim, and his early offer to take the far ends eased the time pressure. One or two dominoes he laid were still standing after the push, which fits the weak doubled joins I noted, and his self-estimate of a quarter of the result is honest."
+ }
+}

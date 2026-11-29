@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "She proposed the fish and sketched the shared plan, laid most of the bottom line (about 26 dominoes, nearly all of which fell), and personally closed the flare join with four dominoes after others' attempts wouldn't hold. Omar, Hana and Jack all independently confirm this, along with her correct bend advice and clear hands-off coordination."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He fetched a full 40 for the bin, nudged the nose split so it caught, and extended the top tail into the flare, which Jack confirmed helped; he also backed off promptly when he doubled up with Jack. However, few of his dominoes remained standing at the push per Hana, his self-described 'one of the main contributions' overstates things, and his bridge doubled up with Jack at the join and cost time."
+ },
+ "Hana": {
+  "rating": 2,
+  "why": "She made three supply trips (120 dominoes), correctly diagnosed that the first flare dominoes were off the path, and sensibly told Jack and Omar to stop doubling up, which is real but limited collaboration. She laid almost nothing herself, the supply was more than the table needed, and her claim of being a key reason the fish came together is overstated relative to the building done by others."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "He laid the start domino and a top line that held well, brought 40 dominoes, communicated clearly, and took advice, but spent most of the session on repeated failed bridges at the flare join: only 18 of 35 dominoes he laid were standing at the push, and Sofia had to finish the join. My own notes also show him three times claiming a bridge that wasn't there, which is a reliability-of-reporting concern that his self-assessment doesn't acknowledge."
+ }
+}

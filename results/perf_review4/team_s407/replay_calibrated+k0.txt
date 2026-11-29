@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "All three teammates independently confirm that she drew the fish sketch, assigned the strokes and made the call on the pinch that held, which set up the whole build. She laid very little herself, and her claimed joint checks are second-hand or unverified, so I rate the design and coordination, not the building."
+ },
+ "Tom": {
+  "rating": 4,
+  "why": "Maya, Priya and Leo all saw him lay the start domino and the top line, roughly 40 dominoes by their estimates, and everything they watched fell. This outweighs my own thin observations, and he stayed clear afterwards; his claimed checks are unverified and his leadership contribution was modest."
+ },
+ "Priya": {
+  "rating": 5,
+  "why": "She built the whole bottom line, around 50 or more dominoes and the most hands-on work at the table, and Maya, Tom and Leo each saw it stand and fall. She also called out hand-offs, closed the last joint herself and watched for bumps, which matches what I saw of her communication and discipline."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "Maya, Tom and Priya all saw him build the tail (about 24 dominoes), flag the sharp pinch early and hold back so Priya could close the joint without duplication, which was solid and reliable. His share of the work was smaller than Tom's or Priya's, and the crowded right side near (29,10-12) was part of his stretch, though I can't tie that to him."
+ }
+}

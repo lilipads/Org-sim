@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "Three peers confirm she laid the belly line across the table and communicated clearly, kept roles and hands-off boundaries clean, and pushed for dry runs. But she re-laid the same start-to-belly join repeatedly from about 7:00 without it connecting, never acknowledged that the board contradicted the earlier 'links are in', and her claim to have re-seated the tight domino is not backed by anyone else."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "Hana, who watched over half his work, confirms he laid and re-laid the upper tail fork, and he correctly diagnosed the too-tight domino at the end of the start row, which fits where the dark run stops. However, his own section sits downstream of the stall and contributed nothing to the fall, and he stayed off the actual problem, so his insight never became a fix."
+ },
+ "Hana": {
+  "rating": 4,
+  "why": "Three peers independently confirm her early catch that a tail start couldn't work, which led to the redesign with the start at the nose, plus her correct diagnosis of the too-sharp first turn. She also laid the lower fork and bridged the start into the top line, and coordinated well; the nose still stalled, so the result fell short, but she contributed the most verified substance."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He proposed the fish, drew and redrew the plan, laid the long top line and set clear roles, which gave the table its structure. But his nose clearing and links did not make the start fall through, his earlier 'links are in' claim was not borne out, and the nose ended up reworked by several people, so his claim of a substantial share of the result is overstated."
+ }
+}

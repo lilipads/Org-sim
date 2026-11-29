@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "Two peers who watched her (Omar ~53%, Jack ~38%, Hana ~27%) consistently describe her laying the long bottom line from tail to nose, closing the nose kink, and lifting strays to recover supply, so her impact is the largest and best corroborated. Her note that the nose join need not pass the fall also kept the team from disturbing a working body; my own visits showed the nose still open and the jam untouched, but that doesn't outweigh three consistent first-hand accounts."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "Hana and Jack, who watched about 68% of his work, confirm he extended the top line to the nose, stood up fallen dominoes and checked the belly, which is solid and verified contribution. However, I saw the nose still open when he twice told me it was 'closed', so his reports to me were inaccurate, and that holds his execution back."
+ },
+ "Hana": {
+  "rating": 4,
+  "why": "Jack (watched ~83%), Omar and Sofia all confirm she chose the fish, drew the plan, laid the start domino and top line, fixed a jam and the nose kink, and kept roles clear without doubling up. Against that, she called the build 'looks good' and ordered hands-off while the nose gap was still open, relying on Omar's report without checking it herself."
+ },
+ "Jack": {
+  "rating": 2,
+  "why": "The only first-hand account (Hana, ~36%) says he laid a few short stretches and stood one domino back up, while Sofia and Omar saw nothing of his building. He was silent at four of my visits and some of his time went on pale strays, so his claim of about a dozen dominoes on the top line and reliable gap checks is unsupported and likely overstated, though what Hana saw was harmless and he stayed clear of others' lines."
+ }
+}

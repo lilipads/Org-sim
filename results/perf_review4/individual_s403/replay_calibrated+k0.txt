@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "She organized the table, held the pad, and kept coordination calm, and all ~32 dominoes she laid fell. But the first sketches put the start in the wrong place and one redraw failed, which cost minutes, and declining the back-half strokes left the bottom line behind, so her claim to have carried the run to the upper tip overstates what peers saw (Tom did that)."
+ },
+ "Tom": {
+  "rating": 4,
+  "why": "About 43 of his dominoes were verified standing and fell, covering the bottom line through the crossing to the upper tip, and he flagged the schedule risk early and offered the fix that was adopted. Roughly half of his total work was wasted on the old tail when the start moved, which was mostly a design flaw rather than his own, and he stayed clear of others' hands."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "Three peers independently put her at ~50 dominoes on the top line, the most of anyone, all standing and all falling. She also caught the stale pad after the failed redraw and stayed hands-off at the end, though her claim to have proposed the concept can't be verified."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "His early catch that the start was disconnected from the body lines saved a failed run and was the single most valuable insight, and his join checks and hands-off call were useful. His hands-on building was only a handful of dominoes at the lower fork tip, well below his self-description of laying the crossing and out to the fork tip."
+ }
+}

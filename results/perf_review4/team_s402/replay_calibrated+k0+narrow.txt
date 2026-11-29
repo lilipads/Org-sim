@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She laid the back, which fell dark and connected, and she coordinated clearly, but she spent several minutes lifting and re-laying the notch and tail join without the top tail ever catching. Her claim that about 105 of 120 dominoes fell is overstated, since my last visit showed the back arc dark only to x~23 and a gap in the tail."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "His belly was dark and held, and he kept the table updated and deferred to Sofia at the tail join. His bridge toward the top tail never connected, and his earlier 'bridge is in' claim was premature, so the picture was left incomplete."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "She drew the sketch, numbered the strokes and gave useful tail-curve advice, but only Sofia saw her build, and the top tail she laid stayed pale because the fall never reached it. Her planning was a real contribution, but her claimed third share isn't backed by the visible result."
+ },
+ "Jack": {
+  "rating": 4,
+  "why": "Omar watched all of his work and confirmed he laid the bottom tail cleanly, it went dark, and he spotted the off-line domino and passed it to Omar. He did less than he could have once his stroke was done, since his offer to take the top tail went unused and he never built anything more, but he was the most reliable on the table."
+ }
+}

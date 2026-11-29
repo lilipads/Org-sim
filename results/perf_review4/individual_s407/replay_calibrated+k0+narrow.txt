@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "Priya saw her lay the upper tail lobe, and it held and connected, and Priya's account also supports her helping to coordinate who took which stroke. Her fish idea and join checks are only her own account, and her piece was smaller than Priya's or Tom's, so this is solid but not standout."
+ },
+ "Tom": {
+  "rating": 4,
+  "why": "Leo watched about 30% of Tom's bottom line and confirmed it was laid cleanly and carried through to the lower lobe, and Tom's timing calls on the handoff were corroborated. His piece was a large part of the body and his coordination was tight, though the claim that he built the entire line is only partly verified."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "Tom confirms she sketched the plan the table built from, and Maya saw her lay part of the top line, which matches her account of the roughly 40-domino stroke that everything else joins to. Her updates let Tom start on time; she slightly overstated her role in assigning the lobes, since Maya took the upper one."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "Leo's work is the best verified: all three teammates saw him lay the lower tail lobe in careful batches, and it connected cleanly to Tom's line. His piece was smaller and dependent on Tom's handoff, so his idle time wasn't a fault, but his impact and leadership were more limited than Tom's or Priya's."
+ }
+}
