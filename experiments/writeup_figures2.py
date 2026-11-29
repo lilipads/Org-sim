@@ -157,7 +157,7 @@ def review_scores(folder, names):
     def load(tag):
         p = os.path.join(ROOT, folder, f"reviews_replay_{tag}.json")
         return json.load(open(p)) if os.path.exists(p) else None
-    for label, tag in [("Individual count", "individual"), ("Manager who read the peer accounts", "calibrated"),
+    for label, tag in [("Individual count", "individual"), ("Manager who read the peer accounts", "calibrated+k0+narrow"),
                        ("Manager, forced ranking", "forced"), ("Manager who watched the whole game", "manager@all100"),
                        ("Manager, drops by and listens", "manager"), ("Peers, 1-5 rating", "peer")]:
         rv = load(tag)

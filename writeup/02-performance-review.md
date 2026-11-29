@@ -12,8 +12,8 @@ animal from what fell. Design history, pilots and dead ends are in
    in 16 of 46 games.
 2. **A manager's rating is limited by the rating step, not by what the manager sees.** A manager who watched
    the whole game was no more accurate than one who dropped by and listened.
-3. **Asking peers to compare teammates with themselves was as accurate as counting output**, and a manager
-   who read those accounts did better than a manager alone.
+3. **Asking peers to compare teammates with themselves was as accurate as counting output.** It looked
+   better than a manager's rating, though not reliably so at this sample size.
 4. **When promotion was each player's only goal, players moved effort toward what the review rewarded.** The
    review that measured well (peer accounts read by a manager) also produced the best pictures, in three of
    three seeds.
@@ -140,20 +140,23 @@ with a comparison changed that.
 | System | Rank agreement with the reference judge | With words spoken |
 |---|---|---|
 | Individual count | 0.66 | 0.15 |
-| Peer comparisons, pieced together | 0.66 | 0.13 |
-| Manager who read the peer accounts | 0.61 | 0.20 |
+| Peer comparisons, pieced together | 0.66 | 0.25 |
+| Manager who read the peer accounts | 0.48 | 0.13 |
 | Manager, forced ranking | 0.58 | 0.40 |
 | Manager alone | 0.40 | 0.48 |
 | Peer 1-5 rating | 0.40 | 0.35 |
 
-- The manager who read peer accounts beat the manager alone in 15 of 20 non-tied games across all 24
-  (p = 0.041).
 - The count and the peer comparisons agree with the judges about as well as the judges agree with each
   other (0.65). The manager alone is below the lowest pair of judges.
+- The peer comparisons beat the manager alone in 16 of 23 games across all 24 (p = 0.09), and the manager
+  who read them beat the manager alone in 13 of 20 non-tied games (p = 0.26). Both point the same way;
+  neither is reliable at this size. The count beat the manager alone in 14 of 18 (p = 0.03).
+- The manager's own rating step lost part of what the peers supplied: 0.48 after the manager, 0.66 before.
 - Restricting comparisons to peers who had watched at least a third of a teammate's work did not change
   accuracy (same result in 17 of 23 games).
 - Giving peers a summary of how much of the work they had watched actually fell raised the peer figure to
-  0.76. That summary is computed from the same push the judges score, so we report the figure without it.
+  0.76 and the manager who read them to 0.61 (better than the manager alone in 15 of 20, p = 0.04). That
+  summary is computed from the same push the judges score, so the table reports the figures without it.
 - In the six games with an assigned supply runner, every system ranked the runner at or near the bottom
   (mean rank 3.2 to 4.0 of 4). In three of those games the runner made one trip, so we do not claim the
   ranking was wrong.
@@ -180,7 +183,7 @@ Consistent in all three seeds:
 - Under individual count, players fetched for themselves (6 to 11 trips against 0 to 3 under team outcome).
 - Under a manager who listens, players talked about 50% more than under count or team outcome.
 - Under a manager who reads peer accounts, every picture fell completely, and was 90% laid by 2:30 to 4:00
-  against 3:15 to 8:15 elsewhere.
+  against 3:15 to 8:45 elsewhere.
 
 In two of three seeds, a manager who left after the opening was followed by a failed picture. Players said
 what they were doing while the manager was there ("fetching 40 for the bin is visible, useful work the
@@ -230,8 +233,7 @@ took one, and went back to building. The model's player at 100 tables never buil
 - **One game, one model family, a fish nearly every time.** Effect sizes do not transfer. The value is in
   the mechanisms made visible.
 - **The reference judge is one of six.** Result 3's ordering holds against all six for the count, the peer
-  comparisons and the manager with peer accounts (figure, bars), and does not for forced ranking, which
-  ranges from 0.20 to 0.58.
+  comparisons (figure, bars), and does not for forced ranking, which ranges from 0.20 to 0.58.
 - **Few seeds, many comparisons.** Six seeds give a best possible p of 0.03; no correction was made for the
   number of contrasts. Result 4 has three seeds.
 - **Replayed managers never spoke to the players.** They could not ask questions or receive private notes,
@@ -249,5 +251,5 @@ The usual account of a bad review is that the reviewer could not see enough. Her
 everything did no better, and six judges who saw everything disagreed with each other about as much as a
 count or a set of peer comparisons disagreed with any of them. Two things follow for this game. The order
 of contributors is partly a choice of definition, made before anyone is rated. And the information a team
-has about itself is held by its members in pieces; a format that collects comparisons from them kept more
-of it than a 1-5 scale filled in by one observer.
+has about itself is held by its members in pieces; a format that collects comparisons from them appeared to
+keep more of it than a 1-5 scale filled in by one observer, and matched a plain count.

@@ -25,4 +25,4 @@ But the first finding has stuck with me. We usually blame bad reviews on manager
 
 How does your team define it?
 
-Lab report with all the numbers: https://github.com/lilipads/org-sim/blob/main/writeup/02-performance-review.md
+Lab report with all the numbers (writeup/02-performance-review.md): https://github.com/lilipads/org-sim
