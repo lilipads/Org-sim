@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "Maya showed solid leadership in visits 1-2, the wrap-up and morale, and her hands-off call fits what I saw in the picture. She hasn't said who placed what or mentioned the doubled cluster, and her claim to have extended the line to the upper fork tip conflicts with what I saw Tom do, so her execution credit is unverified."
+ },
+ "Tom": {
+  "rating": 5,
+  "why": "I saw Tom build the bottom line through the crossing to the upper tip and defer well at the lower join, so his execution and collaboration are directly observed and match his account. He took on the hardest segment, though I couldn't confirm he cleared the tails or verified the chain independently of Maya."
+ },
+ "Priya": {
+  "rating": 1,
+  "why": "The curve forces one 1, and Priya has the least verified contribution: I never saw or heard her after visit 1, where she correctly avoided building from the stale sketch. Her claims to have proposed the fish, laid the start and top line, and earned a 30% share are unconfirmed, and the picture can't attribute anything to her, so this reflects thin evidence rather than demonstrated poor work."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "Leo checked the lower join and crossing, called hands off the crossing, and openly disclosed the extra domino at the lower join, which is honest and low risk. I didn't see him build much or see the sketch fix he claims, so his impact is less verified than Tom's."
+ }
+}

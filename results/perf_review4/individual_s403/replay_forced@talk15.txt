@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "Her 'hands off, let it run' call at 6:15 was sensible and showed real leadership and collaboration, and I saw nothing to fault. I can't verify her claims about designing the fish or laying the bottom line, so her impact and execution are unconfirmed."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "I saw Tom take Leo's nudge on board and work well with others, and the line he was responsible for was complete. His claims of picking up the lagging bottom line are plausible but I didn't observe them, so I can only credit solid collaboration and a finished line."
+ },
+ "Priya": {
+  "rating": 1,
+  "why": "I never saw or heard Priya contribute, and no one else mentioned her, so I have no observed evidence of impact, execution, collaboration or leadership. This is the lowest rating because the curve requires one, not because I saw poor work from her; her claimed 30% share and the top line are unverified and I'd confirm them in the review."
+ },
+ "Leo": {
+  "rating": 5,
+  "why": "I directly observed strong quality control and good collaboration from Leo, plus some leadership, and his call to leave the extra domino near (18-19, 13) has held up in the finished fish. His self-assessment matches what I saw, so this is the best-evidenced contribution on the team."
+ }
+}

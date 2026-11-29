@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "Her earlier catch of the pale fin is a verified contribution, and she showed good quality awareness and collaboration, including echoing hands-off at the end. I did not see her lay the belly line she describes, so her impact stays moderate on what I confirmed."
+ },
+ "Tom": {
+  "rating": 1,
+  "why": "I saw no dominoes laid and no visible fix from him, and his quality-check role was thin, because he said he would shout if he saw pale yet missed the two pale dominoes. His claimed joint fixes were not seen by me, so his impact is the most limited on the team."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "She showed calm, sensible leadership and collaboration, reporting the lower tail dark and offering to step in if anything was pale. Her check was overconfident, since the two pale dominoes near (22.7-23, 8.2) went unnoticed, and I never saw who laid the lower tail, so I am not crediting her for it by name."
+ },
+ "Leo": {
+  "rating": 5,
+  "why": "His fin fix in visit 5 is the one contribution I verified directly, and in the last visit he called hands-off and kept everyone clear of the final push. He is the strongest on verified impact and control, though I did not see who closed the (22,11.5) joint, so I am not crediting him for it until I ask at the debrief."
+ }
+}

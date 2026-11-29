@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "Maya's early hands-off calls fit the stable result and show reasonable leadership, but I never saw her check the chain herself and she may not have known about the kink at the lower join. Her claims of drawing the design and 111 of 111 checked are unverified and overlap with Priya's and Leo's claims."
+ },
+ "Tom": {
+  "rating": 5,
+  "why": "I directly saw Tom verify the bottom line soundly and defer well to Leo's input, which is the strongest observed mix of execution and collaboration on the team. His 8:00 hands-off call echoed Maya's rather than leading, so the 5 rests on observed work and not on his self-reported 24 dominoes, which I couldn't confirm."
+ },
+ "Priya": {
+  "rating": 1,
+  "why": "The only contribution I observed from Priya was the stale-sketch flag at 1:30, which was useful but small, and I never saw her place a domino or speak otherwise. This is the lowest rating because of the thinnest observed evidence, not proof of poor work, and her 30% self-estimate and top-line claims remain unconfirmed pending a one-on-one."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "I saw Leo verify the work at visit 2 and make the 'hands off the crossing' call, and the crossing stayed clean, which supports his execution and leadership. He left an extra domino at the lower join untidied, and I couldn't confirm his claim that he caught the original start-position flaw, so I'm rating on what I saw."
+ }
+}

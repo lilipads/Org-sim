@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "Her 6:15 hands-off call was calm, fit the picture, and protected the result, which counts for leadership and collaboration. I never saw what she built or checked, and her claim to have designed and planned the fish overlaps with Priya's and Leo's claims, so I can't credit it."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "I saw Tom confirm the bottom line through the crossing, thank Leo, and take the correction without friction, which shows good collaboration and responsiveness. I didn't see his building, so his claim of about 24 dominoes on the bottom line is unverified and I can't rate his execution above solid."
+ },
+ "Priya": {
+  "rating": 1,
+  "why": "I never saw or heard Priya, and no teammate mentioned her, so I have no verified contribution to rate. This is a rating on missing evidence, not proof of poor work, and her claims about the concept, top line and verification need confirming in a private conversation and at the push."
+ },
+ "Leo": {
+  "rating": 5,
+  "why": "I saw Leo check the lower join, report it accurately, and set the hands-off rule at the crossing. Tom's thanks to Leo and Leo's own account of the join match what I saw. The stray domino he left is the one open risk, and the push will show whether that call was right."
+ }
+}

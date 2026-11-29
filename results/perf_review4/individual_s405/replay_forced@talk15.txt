@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "The belly was complete and dark when I visited, which fits her claim of owning that stroke, though I didn't see who laid it. She also reported the unconnected upper tail dominoes, but all I heard her say in my visit was an echo of 'looks great, hands off'. That makes her leadership claims hard to credit beyond her own stroke."
+ },
+ "Tom": {
+  "rating": 1,
+  "why": "His self-described role was quality checking and he said he'd shout if anything went pale. A pale pair at the fork was visible and he didn't call it, so the one thing he claimed to own failed. I saw no evidence that he built anything, and his supportive tone doesn't make up for the missed check."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "She gave the team one accurate status on the lower tail, offered to step in if anything was pale, and set clear handoffs. This matched what I saw and showed strong collaboration. She missed the pale pair at the fork, and I can't confirm her build output."
+ },
+ "Leo": {
+  "rating": 5,
+  "why": "He set the plan in the first minute, split the work and kept the team on one sketch. He called the hands-off and push-ready close-out, and the fish was dark from the start apart from a small pale pair at the fork that he missed in his 'all dark' call. His claims about the top line, the nose turn and the upper tail join are self-reported and I couldn't verify who placed what, but his leadership was visible and decisive."
+ }
+}

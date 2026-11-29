@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "Her collaboration is verified: she stayed off Hana's corner, offered to clear stragglers, and her 7:30 report that the chain stops at the bottom right was accurate. I never saw her lay anything, so her claim of about 38 dominoes and half the body outline is unverified, and her execution is unconfirmed."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "The upper tail is now connected, which matches his claimed stroke, but I didn't see him this visit and can't tell who closed the gap, so I can't credit him for it. His self-assessment is plausible and consistent with the picture, which supports a middle rating pending confirmation."
+ },
+ "Hana": {
+  "rating": 5,
+  "why": "She is the one I directly saw leading and coordinating: she announced her moves, told others to keep clear of her corner, and kept inspecting it, and her self-account of setting the plan and strokes fits what I saw. Her impact is mixed because her one domino at the lower tail didn't connect the right-side loop, but she is still the strongest-evidenced contributor."
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "The curve forces one 1, and he has the least supporting evidence: I never saw or heard him build or contribute, and his claimed lower tail overlaps with Hana's account of relaying it herself. This reflects the lack of verifiable evidence rather than proven poor work, and I should check directly what he built and revisit the rating."
+ }
+}

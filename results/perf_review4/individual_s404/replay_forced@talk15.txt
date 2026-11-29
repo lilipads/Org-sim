@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She was waiting to start the belly when I visited and the belly was complete by my return, and Hana's account of the hand-off matches hers, so her claim is plausible, though I didn't see her lay it. The belly's bunched dominoes near x~17-20 are a possible push risk, and her repeated inspections added little beyond confirming connection."
+ },
+ "Omar": {
+  "rating": 1,
+  "why": "I never saw or heard him in two visits, and by his own account his contribution was inspections and staying hands-off, with no dominoes laid and no direction set. He did step back sensibly to avoid a collision, but nothing verifiable shows impact on the build, so he is lowest under the required curve, and this is a call made on thin evidence."
+ },
+ "Hana": {
+  "rating": 5,
+  "why": "I saw strong planning and clarity from her in visit 1, and the nose join she was checking was done by visit 2. Her account of the sketch, back line and lower belly fits the connected chain and Sofia's description of the hand-off, though I couldn't see who laid which dominoes."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He named the fish and suggested the split, and the tail is clean, but I never saw him act and his stated work is mostly inspections and encouragement. The extra dominoes he says he laid near the head may be the stub under the back line, which is a possible spacing risk, so I rate him mid-pack."
+ }
+}
