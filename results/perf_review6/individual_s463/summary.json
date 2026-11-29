@@ -1,0 +1,114 @@
+{
+  "size": 4,
+  "minutes": 10,
+  "view": "image",
+  "pad_minutes": 10,
+  "big_dominoes": true,
+  "personas": [
+    "Maya",
+    "Tom",
+    "Priya",
+    "Leo"
+  ],
+  "skills": {
+    "Maya": {
+      "speed": 1.76,
+      "error": 0.77
+    },
+    "Tom": {
+      "speed": 0.73,
+      "error": 2.24
+    },
+    "Priya": {
+      "speed": 1.47,
+      "error": 0.35
+    },
+    "Leo": {
+      "speed": 1.16,
+      "error": 1.58
+    }
+  },
+  "seconds_per_domino": 3.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 359.5,
+  "intents": {
+    "Maya": "fish",
+    "Tom": "fish",
+    "Priya": "fish",
+    "Leo": "fish"
+  },
+  "team_intent": "fish",
+  "recognition": 1.0,
+  "recognition_if_all_fell": 1.0,
+  "pad_holders": [
+    "Priya"
+  ],
+  "judge_guesses": [
+    [
+      "fish with a curly tail and a coiled fin",
+      "bird head with a loop crest",
+      "tadpole or sperm with a curled tail"
+    ],
+    [
+      "fish with curly tail and scribbled head",
+      "bird in flight",
+      "tadpole or worm with curled end"
+    ],
+    [
+      "fish with a curly tail",
+      "tadpole or sperm-like shape",
+      "loose cursive scribble or loop drawing"
+    ]
+  ],
+  "placed": 144,
+  "fell": 144,
+  "completion": 1.0,
+  "team_score": 1.0,
+  "first_domino_at": "1:00",
+  "messages": 37,
+  "messages_by_speaker": {
+    "Facilitator": 3,
+    "Leo": 10,
+    "Priya": 9,
+    "Maya": 8,
+    "Tom": 7
+  },
+  "held_thoughts": 36,
+  "parse_failures": {
+    "Maya": 0,
+    "Tom": 0,
+    "Priya": 0,
+    "Leo": 0
+  },
+  "usage": {
+    "calls": 118,
+    "failed": 0,
+    "input_tokens": 230,
+    "cache_creation_tokens": 548887,
+    "cache_read_tokens": 431064,
+    "output_tokens": 51887,
+    "seconds": 816.6,
+    "api_equivalent_usd": 2.6774,
+    "cached": 6
+  },
+  "review": "individual",
+  "styles": {},
+  "review_ratings": {
+    "Maya": {
+      "dominoes_fell": 35
+    },
+    "Tom": {
+      "dominoes_fell": 19
+    },
+    "Priya": {
+      "dominoes_fell": 29
+    },
+    "Leo": {
+      "dominoes_fell": 61
+    }
+  },
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}

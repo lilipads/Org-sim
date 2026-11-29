@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 5,
+  "why": "I saw her lay 3 dominoes at 3:30 and 3 more at 3:45, and her bottom line was connected to the start, which is the strongest verified output on the table. My early doubt about her load is mostly settled by that visible work, though I didn't see her help with the nose gap."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "At 3:45 he accurately reported that the upper tail was down but pale, so the nose joint wasn't catching, and my own view of the table matched his report. He then offered to look at it with Priya and inspected the joint, which was honest, useful collaboration. I can only credit him for that report and his 2 dominoes, since I never confirmed he laid the start or traced the top line."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "Her early direction was strong, and her checking is what exposed the nose problem. But she said 'nose is hooked in' at 3:30 when it wasn't, so her follow-through on connection was weak when I saw it. I didn't see her place dominoes or deal with the gap, so I can't confirm the start and top-line work she claims."
+ },
+ "Leo": {
+  "rating": 1,
+  "why": "I saw him lay only 2 dominoes at 3:45, and no lower tail had appeared by 4:00 even though it was his assignment. He delivered a 40-domino load earlier and is now contributing, but I saw nothing of his role in the nose gap. His claim of 80 dominoes is beyond what I confirmed, so he gets the lowest rating on the curve, as the least verified contributor rather than a poor one."
+ }
+}

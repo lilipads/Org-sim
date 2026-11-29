@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "She reported the upper lobe done at 3:30 and the picture backs it up, and her cross-checking of the join and her split of the work were good for collaboration. Her execution is claimed rather than observed, and her claim to the concept and direction overlaps with Tom's, so I credit leadership as shared."
+ },
+ "Tom": {
+  "rating": 5,
+  "why": "His bottom-line completion report at 3:45 matched what I saw (connected and joined to the tail), and I saw him keep assigning work and checking joins, so he has the strongest evidence on execution and leadership. His account of waiting for Leo's lobe is consistent with the finished, fully connected table, though I never saw who placed which domino."
+ },
+ "Priya": {
+  "rating": 1,
+  "why": "I saw no building, sketching or planning from her, and her checks of the tail junction can't be attributed to her even though the junction held. Her claims to the sketch, the plan and a 35% share are not backed by anything I saw or by what Maya and Tom said, which leaves her impact the least evidenced of the four. This is the lowest rating by relative evidence only, since the top line was built by someone and may well have been her."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "His claim to the lower lobe is modest and fits what Tom said (the lobe was handed to him at 3:45 and is connected). He was silent while I was there, so I have no direct view of his work or collaboration, and I give a solid but unspectacular rating."
+ }
+}

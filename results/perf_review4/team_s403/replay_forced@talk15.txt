@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "She gave the first hands-off call and set the timing, which was a small, observed sign of leadership and coordination, and Tom's earlier thanks to her suggests she contributed. I haven't verified her claims about the sketch and the bottom line, and her account of leading overlaps with Priya's and Leo's, so I can't rate her higher."
+ },
+ "Tom": {
+  "rating": 5,
+  "why": "The one thing I saw him do, his whole-run check in visit 1, was accurate, and the finished fish (both tail tips connected) supports his account of finishing and verifying the tail. His self-assessment was modest and consistent with what I saw, and he showed good coordination on handoffs and on flagging the pale dominoes."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "I saw nothing independent from her, but her account is specific and consistent with the others' (accepting Leo's offer, the start domino and the first stretch of the top line, timed inspections), and she was ready at hands-off. She gets a middle rating on thin evidence, with her own estimate of a 30 percent share seeming plausible."
+ },
+ "Leo": {
+  "rating": 1,
+  "why": "I saw nothing of his build, and the cluttered doubled patch on the top curve, which is the stretch he says he laid and a possible weak spot at the push, is the one thing in the picture that could trace back to him. This is the lowest rating by a thin margin because the curve forces one, and I would revisit it if the patch holds and he can show what he built."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "I directly saw her set the pace and call the 30-second warning and 'hands off' for the endgame, which is real leadership. Her 3:30 and 3:45 claims didn't match what I saw, and I can't confirm her self-described bottom-line work or the pale-piece fixes, so I'm holding her at the middle."
+ },
+ "Tom": {
+  "rating": 1,
+  "why": "I haven't seen him build anything in visits 3-9, and his 3:30 'Lower lobe's done' claim and his self-reported two batches of lower-lobe work are unsupported by what I saw, even though the lobe is intact. He is the lowest-rated on observed evidence, and the rating should be revisited if he or others can show what he actually laid."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "She kept hands off at the end and the run held together, but I saw no work from her this visit and her fork-stray claim is unsupported. Her concept and top-line start can't be checked against my notes, so she lands in the middle on the little I can verify."
+ },
+ "Leo": {
+  "rating": 5,
+  "why": "He had the highest output I personally saw (21 dominoes), the only concrete build work I could attribute to anyone. His self-reported 30 is above what I saw, but he is still the best-supported contributor, though I saw no activity from him in the last visit."
+ }
+}

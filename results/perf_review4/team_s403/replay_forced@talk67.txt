@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 5,
+  "why": "She is the only person whose coordination I saw directly: she called the 30-second warning and hands-off, which matches her account of running the table's handoffs and final check. A small knock is that she says she cleared the pale dominoes on the top line, yet one stray was still there at my last visit, but the picture was otherwise clean and connected."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He supported the team and followed Maya's lead, his earlier status check was accurate, and his account (lower tail lobe, flagging the pale dominoes) is modest and fits what I saw of the connected bottom tail. I never saw his hands, and his leadership claims are a stretch for someone who followed rather than led."
+ },
+ "Priya": {
+  "rating": 1,
+  "why": "I observed almost nothing from her beyond a generic 'fingers crossed', and I can't tie any piece to her. Her claims to have set the plan and assigned the roles conflict with what I saw of Maya's coordination and with Tom's and Leo's accounts, and her 30 percent share is unverified, so she gets the lowest rating on a tight curve."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "His account of building the top line out to the upper tail lobe fits the connected top tail I saw, and he signed off in line with the team at 9:45. But I can't confirm he built it, and he was silent for six visits, which doesn't match his claims of proposing the split and directing handoffs, so I'm giving him a neutral rating rather than crediting or penalizing him."
+ }
+}

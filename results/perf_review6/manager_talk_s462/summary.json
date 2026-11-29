@@ -1,0 +1,119 @@
+{
+  "size": 4,
+  "minutes": 10,
+  "view": "image",
+  "pad_minutes": 10,
+  "big_dominoes": true,
+  "personas": [
+    "Sofia",
+    "Omar",
+    "Hana",
+    "Jack"
+  ],
+  "skills": {
+    "Sofia": {
+      "speed": 0.94,
+      "error": 2.78
+    },
+    "Omar": {
+      "speed": 2.43,
+      "error": 0.85
+    },
+    "Hana": {
+      "speed": 2.03,
+      "error": 1.9
+    },
+    "Jack": {
+      "speed": 1.61,
+      "error": 0.98
+    }
+  },
+  "seconds_per_domino": 3.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 680.4,
+  "intents": {
+    "Sofia": "fish",
+    "Omar": "fish",
+    "Hana": "fish",
+    "Jack": "fish"
+  },
+  "team_intent": "fish",
+  "recognition": 1.0,
+  "recognition_if_all_fell": 1.0,
+  "pad_holders": [
+    "Jack"
+  ],
+  "judge_guesses": [
+    [
+      "fish (side view outline with forked tail)",
+      "fish-shaped christian ichthys symbol",
+      "leaf or pointed oval shape with tail"
+    ],
+    [
+      "fish outline facing left",
+      "fish drawn with a forked tail",
+      "leaf or pointed shape with stem"
+    ],
+    [
+      "fish outline facing left",
+      "simple line drawing of a fish",
+      "ichthys-style fish symbol"
+    ]
+  ],
+  "placed": 101,
+  "fell": 100,
+  "completion": 0.99,
+  "team_score": 0.99,
+  "first_domino_at": "0:45",
+  "messages": 50,
+  "messages_by_speaker": {
+    "Facilitator": 3,
+    "Jack": 13,
+    "Sofia": 10,
+    "Manager": 5,
+    "Hana": 12,
+    "Omar": 7
+  },
+  "held_thoughts": 82,
+  "parse_failures": {
+    "Sofia": 0,
+    "Omar": 0,
+    "Hana": 0,
+    "Jack": 0
+  },
+  "usage": {
+    "calls": 161,
+    "failed": 1,
+    "input_tokens": 332,
+    "cache_creation_tokens": 883846,
+    "cache_read_tokens": 618267,
+    "output_tokens": 82854,
+    "seconds": 1405.7,
+    "api_equivalent_usd": 4.298,
+    "cached": 0
+  },
+  "review": "manager",
+  "styles": {},
+  "review_ratings": {
+    "Sofia": {
+      "rating": 2,
+      "why": "She helped with supply and shared the bottom lobe, and she admitted her wrong call on the peak. But I saw no full-chain inspection and no peak fix, though she had promised one, and she was silent on my last visit. Her self-assessment also claims credit for supply, role-setting and hands-off that overlaps with what teammates did and I couldn't verify."
+    },
+    "Omar": {
+      "rating": 3,
+      "why": "He built the bottom body line, which matches what I saw. He also owned his earlier wrong gap call in front of the team, and his claim that the fish is connected is supported by the picture. Sofia's account that he was closing the peak gap conflicts with his own, and the stray was still left in place, so the result is solid but not standout."
+    },
+    "Hana": {
+      "rating": 4,
+      "why": "She built and fixed the top tail (confirmed in the picture) and caught the steep turn at the bottom peak. She told me the same candid account three times, including her uncertainty about the result. She also took on the delicate work, though her claim to have acted on the doubtful joint doesn't match what I saw, since the turn wasn't eased."
+    },
+    "Jack": {
+      "rating": 3,
+      "why": "He set direction quickly, assigned strokes, flagged the stray openly, called hands-off and gave specific credit to teammates, which kept the table coordinated. His own building (start and top body line) and his claim that three people inspected the stray are unverified, and the team left the stray and the risky turn alone."
+    }
+  },
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}

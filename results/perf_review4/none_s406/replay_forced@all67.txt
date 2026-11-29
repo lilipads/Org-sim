@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "She was the top producer by a clear margin (about 71 pieces in the stretches I watched), and she kept the team focused on a single connected run and called hands-off. She left the nose gap and strays unfinished, but no one else matched her output. I can't confirm her claim of 'well over a hundred' pieces or the nose inspections, since I only saw my own visits."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He gave a good early diagnosis and stayed friendly and engaged, but his status report that the nose was 'closed' was wrong, and on my last visit he was only cheering. The nose gap I saw was still open, so his claim of closing the tip doesn't hold, and his role of owning the nose was not delivered."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "Her early read that nearly everything would fall looked accurate, and Sofia's account supports that she set up the lanes and assigned the bottom line. But she signed off with 'all set from me' without checking the nose join or the pale bits, so leadership was middling. Her design and lane-splitting claims are only partly corroborated by what I saw."
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "His contribution was small and quiet (about a dozen pieces by his own account), and his earlier statement that the nose looked connected was wrong. He signed off with 'great fish' and 'ready when you are' without verifying anything, and he did not use the idle time to help close the gap. His self-assessment was honest about the modest scale, but impact, execution and leadership were all the lowest on the team."
+ }
+}

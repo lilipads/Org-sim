@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "My notes show good collaboration and communication, and she supported the hands-off discipline at the end. I saw only modest hands-on evidence for her work, so her fuller claims about the belly line and the inspections are largely unverified by me."
+ },
+ "Tom": {
+  "rating": 1,
+  "why": "In what I watched he only said 'looks great' and 'hands off.' I never saw him build or check anything, and he said he would shout about anything pale while the pale pair stayed unflagged. This is the lowest rating on thin evidence rather than proven poor work, and I still need to ask him directly what he built or checked."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "She reported the lower tail down and dark at 8:15, and the picture confirmed it. She also kept the team calm and offered to fix anything, so execution, collaboration and leadership were solid. Her contribution looks narrower in scope than Leo's design and top-line work."
+ },
+ "Leo": {
+  "rating": 5,
+  "why": "He set the fish design and plan, closed the fin gap, and called hands-off at the end, which I saw and which matches my earlier notes on his impact and leadership. His 'all dark' claim was slightly overstated because a pale pair was left where the top line meets the fin, but that is a minor verification miss, not a build failure."
+ }
+}

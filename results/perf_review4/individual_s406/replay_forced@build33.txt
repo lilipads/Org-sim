@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "I saw the strongest output (10 dominoes at 2:15, 1 at 2:30), a clear split of the work, and her keeping Jack informed. Her claims to have proposed the fish and drawn the sketch are self-reported and I haven't confirmed them, and I still need to ask her about the pale strays on her stretch, but she has the most observed evidence of impact and collaboration."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "I saw solid output and a clean handoff at visit 1, and he checked with Hana before nudging a domino, which is good collaboration. I haven't confirmed that he fixed the off-side domino, and his self-estimate of a 30 percent share isn't something I can verify."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "Her output at visit 2 (5 dominoes at 2:15 and 5 at 2:30) finished the bottom line, and I saw her call hands off at 5:45, which is real execution and leadership. I have little evidence on her communication, and the doubled-up stretch near the tail crossing is still unresolved, so I need to ask whether it's hers."
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "I never saw him lay anything, and the inspections he describes haven't visibly fixed the doubled-up stretch, so his impact is unproven by anything I observed. He did collaborate well earlier by staying off the top line, but with no demonstrated contribution he sits lowest, and I'd revisit this if he can show what he found."
+ }
+}

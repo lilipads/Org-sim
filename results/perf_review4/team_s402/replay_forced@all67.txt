@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She was calm and honest and tried fixes at 7:00 and 7:15, but they left no visible result, and her 'about a dozen short' estimate for the tail looks high and the belly-turn jam went unconfirmed. Her self-assessment says the tail was handled, but the tail is still pale, so I'm crediting only the effort I saw."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He placed a bridge near (27, 8.8), a concrete contribution I could see, but it never fed the tail and he never explained why. I can't credit his claim that the belly handed the fall into the tail, because the tail is still pale and he stayed silent during my visits."
+ },
+ "Hana": {
+  "rating": 5,
+  "why": "She is the only one whose contribution I directly saw shape the work: her precise early instructions gave the table a workable plan, and the dark body stayed connected. This is the best-supported rating on thin evidence, and I'm discounting her claim of laying the top tail because I never saw it and she didn't drive the notch or the connect."
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "He was friendly but passive: he offered the top of the tail and never placed it, and I saw nothing he built. His claim that the bottom tail fell dark contradicts the tail still being pale, so the lowest rating on the curve rests on no observed contribution, not on proof he did nothing."
+ }
+}

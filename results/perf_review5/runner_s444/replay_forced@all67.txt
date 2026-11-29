@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "Her account of supplying 120 dominoes in three trips is plausible and consistent with the bin staying stocked. I only saw her echo the hands-off call, so her impact is real but narrow and mostly unverified by me, and she places no dominoes herself."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "The bottom line, about 40% of the dominoes by his account, was clean and connected in the picture, so his execution and impact are backed by what I saw. I never saw him help with the tail or top, so collaboration and leadership are solid but narrow."
+ },
+ "Hana": {
+  "rating": 1,
+  "why": "By her own account she laid only 14 dominoes and her main contribution was checking, which I never saw. She also claims she called the hands-off, but I saw Jack call it and Sofia echo it, so her leadership claims look overstated. This is the lowest rating on a forced curve and rests on limited observation, so I'll revisit it after the fall result and the private conversations."
+ },
+ "Jack": {
+  "rating": 5,
+  "why": "I saw Jack's timely hands-off call and accurate 'fish is ready' status myself, and the picture matched it: a dark, connected run from the start. His self-assessment (plan, most of the top line, tail fix) fits what I saw, though I still want to ask about the doubled top section."
+ }
+}

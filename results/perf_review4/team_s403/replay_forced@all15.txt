@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 5,
+  "why": "I directly saw her coordinate the group, keep it calm, and call the 'hands off' countdown at the right time. Her account of the bottom line and the Tom and Leo handoffs is backed by Tom's and Priya's accounts, so she has the strongest combined record on leadership and collaboration."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "I saw him verify the run from the nose to both tails and communicate clearly, and his lower-tail work matches Maya's account of the handoff. His self-assessment is modest and accurate, but his contribution was a bounded stretch of the build, so he lands in the middle."
+ },
+ "Priya": {
+  "rating": 1,
+  "why": "This low rating is forced by the curve and reflects the thinnest corroborated record, not poor work. Her contributions to the top line's first stretch and the checking are plausible, but her claim to have set the plan and assigned roles conflicts with Maya's and Tom's accounts and nobody backs it, and I only saw her cooperating with the hands-off call."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "Maya and Priya both independently confirm that he offered to carry the top line toward the tail, and he stayed engaged through the wrap-up. I never saw what he built, so I can't credit his specific claims (such as the ~30 dominoes), but I'm not penalizing him for that."
+ }
+}

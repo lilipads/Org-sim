@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 1,
+  "why": "I have no direct evidence of her supply work. Her only trace in my notes is an echo of Jack at visit 7, and the bin counts and trips are her own report, though she was honest that she placed no dominoes. This is the lowest rating on a forced curve because her contribution is the least verified, not because I saw poor work."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "Jack's report puts him on the bottom line, and that arc was intact and dark all the way through, which fits his account of laying about 47 dominoes. I never saw him work, though, so I can't attribute the arc to him or credit his leadership or collaboration beyond his own report."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "I heard her agree to the plan at 5:30, and Jack independently reports that she did the checks, which fits her account of verification and coordination work. I never saw her lay dominoes or inspect the doubled patch, and her claim to have called hands-off overlaps with what I saw Jack do, so I'm rating only what I can verify."
+ },
+ "Jack": {
+  "rating": 5,
+  "why": "He is the only one whose leadership I saw directly: time checks, the 30-second warning and the hands-off call at 9:30, and his claim that the run was connected held up when I looked at the picture. He also chose the fish, drew the plan and gave the tail an owner, though I can't verify who placed which dominoes, so this rating rests on the observed leadership and the intact build."
+ }
+}

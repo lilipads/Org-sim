@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "I saw her take the nose strays, coordinate, and say she'd check the whole fish, and the joint ended up clean and connected. However, her claim to have built the entire bottom line conflicts with what I saw, since Omar extended it to the tail, and I never saw her place anything myself."
+ },
+ "Omar": {
+  "rating": 5,
+  "why": "I saw him spot that the bottom line stopped short of the tail, announce he would carry it on, and then report the tail tip closed, which matched the finished picture. His proactive, clear communication, and his catching the nose-joint risk, are the best-verified contributions at the table."
+ },
+ "Hana": {
+  "rating": 1,
+  "why": "Her supply role was useful but indirect, and I saw no direct evidence of it or of her shaping the build in my visits. Against teammates with observed, picture-matching contributions, she ranks lowest on the curve, though the gap is narrow and rests on limited visibility."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "In visit 1 he communicated clearly and positively, and the top line is intact and connects through the nose, which fits his claim of proposing the plan and building it. I couldn't verify who built what or see him in the last stretch, so this is a solid but provisional rating."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 5,
+  "why": "I saw her stand a domino back up, tell the team about her nudge near the lower tail tip, and confirm the crossing was clean, which is the kind of ownership and honesty that protects a build. Priya's account that she handed Maya the crossing-to-tail stretch matches Maya's own claim, and the picture was still fully connected at my last check."
+ },
+ "Tom": {
+  "rating": 1,
+  "why": "The curve requires a 1, and I give it to Tom because he has the least verified contribution: I saw nothing from him and he placed no dominoes. His supply work (two 40-domino batches, bin kept stocked) is plausible and partly consistent with what others said, so this is a relative ranking on thin evidence, not a finding of poor work."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "She was a steady, supportive presence: she backed hands-off at 5:15 and made a good wrap-up call at 9:15 that kept hands clear before the push. Her claim to have built the top line is plausible but not something I saw, so her rating rests on light leadership and collaboration."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "I saw him set a sound process early (leave it alone, stay clear of the tail, call out knocks), and his design and role assignments are plausible. I never watched him build, and his 35% share seems high given that the others built and fetched too."
+ }
+}

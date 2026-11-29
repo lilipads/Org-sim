@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She collaborated well early and offered a whole-tail check, but I never saw it done, and she laid nothing in the visit I observed. She ended up echoing 'great fish' with the others, and her self-reported six inspections are not something I saw, so she gets a middle rating."
+ },
+ "Omar": {
+  "rating": 5,
+  "why": "He had the most observed laying (17) and carried the critical path, closing the tail gap earlier, so he was the standout on impact and execution. His leadership was modest because he set the tone and ran the countdown but never verified the tip before the push, and this rating is provisional until the judges confirm the fall result."
+ },
+ "Hana": {
+  "rating": 1,
+  "why": "I observed no laying from her, and she promised a fork check I never saw, then called 'hands off' and 'timber' with nothing tested. Her self-assessment claims about 40% of the result and verified connection, which my observations don't support, so she ranks lowest on observed work."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He laid 15 dominoes, which is strong early output and a real contribution to the build. Late in the session he only echoed the group and offered no checking or help, and his claim of repeated joint inspections is not something I observed."
+ }
+}

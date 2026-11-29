@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "Her coordination calls to Hana and Jack were clear and kept the table organised. She announced the belly join as closing four times (7:00, 7:15, 8:45, 9:15) with no lit result, and the belly line and join are still pale, so she did not deliver the job she owned."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "His diagnosis of the tight domino at the end of the start row was correct and useful, and he made no unsupported claims that I saw. But he chose to stay off the problem while the gap stayed open, and his tail fork is still split and pale, so impact and execution are limited."
+ },
+ "Hana": {
+  "rating": 5,
+  "why": "She was the most active and directive at the table, kept adjusting the plan when the nose join failed, and her self-assessment is candid that the run was not complete. Her 9:00 claim that the top bridge was in is not supported, since the back line is still pale, so this is the best of a weak set rather than a strong result."
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "I saw and heard nothing from him on this visit, he never answered Hana's calls, and his earlier 'links are in' claim was not borne out. His self-reported top line and finished tail are contradicted by the board, where the back line is pale and the tail fork is split."
+ }
+}

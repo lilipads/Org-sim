@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "She laid by far the most (about 34 dominoes) and gave Hana clear direction. She was also trying to close the start-to-belly join, though the join is unproven and her announcements repeated, so this is the best of a weak set rather than a finished result. Her self-assessment claims the belly line was across by the three-minute mark, but I saw it still pale and unconnected."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He gave one specific, useful diagnosis (a too-tight domino at the end of the start row) and passed it to Sofia, which helped collaboration, though I haven't verified it. He laid nothing on my last visit and his upper fork is unverified, so his self-reported output is credited only provisionally."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "She was given the top bridge, but I saw her lay nothing, the top line is still pale, and I never got a reply on the tail crossing, so I can't credit any output. She was honest that the nose joins weren't finished, and her design-change story is plausible but I haven't verified it, so she lands in the middle."
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "He claims the whole top line, the nose links and a working dry run, but the table shows nothing connected and the top line pale, and he laid only 13 dominoes. His one verified contribution was standing two dominoes back up, and he said nothing on my last visit, so his self-assessment is contradicted by what I saw."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "I saw her verify both tail lobes and call for hands off, and her check matched the picture, which shows solid protective, team-minded instinct. Her contribution beyond that is mostly self-reported (concept, plan, top curve) and her 35 percent share looks inflated, so her leadership is modest."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "I saw him independently confirm that the whole fish lights up from the nose, advise leaving the loose dominoes alone, praise Leo and call hands off, which is good verification and collaboration. His bottom-curve claim fits the picture but I didn't see it built, and his leadership was mostly advice."
+ },
+ "Priya": {
+  "rating": 1,
+  "why": "I have no direct observation of her on any of my three visits, and her claim to have built the lower tail lobe is plausible given the intact tail but uncorroborated by me or her teammates. This low rating reflects the forced curve and the lack of evidence relative to the others, not a demonstrated problem, and I haven't held her silence against her."
+ },
+ "Leo": {
+  "rating": 5,
+  "why": "Both teammates praised him ('Nice one Leo') on my first visit, and the fish was fully connected including both tail lobes from then on. His own account, relaying the upper lobe as a branch off the bottom curve after finding it wasn't lighting up, fits that evidence, though I didn't see him do it myself."
+ }
+}

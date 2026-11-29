@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "I saw her make the hands-off call and keep morale up, which is real but light leadership. I never saw her lay or fix anything, and her claimed 3:30 inspection and the sketch are self-reported, so I'm giving her a middle rating pending confirmation."
+ },
+ "Tom": {
+  "rating": 1,
+  "why": "I only ever saw him make statements ('looks like the whole fish falls', 'hands off'), never lay or fix anything, so his claim to have built the top line and start is unconfirmed. With no observed work and the crowded right-side joint still untested, I can't credit impact or execution, so he rates lowest, though this could change if the team confirms his work."
+ },
+ "Priya": {
+  "rating": 5,
+  "why": "She is the only person whose contribution I directly observed: she closed gaps in the outline and made the hands-off call, and her account of building the bottom line and closing the final joint fits what I saw. This rests on earlier visits, and the push result is still untested, so the rating is conservative but still the strongest."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He was reliable and collaborative, and his hand-off account of the tail is plausible, but I did not see him this last visit. His extra domino at 3:45 after Priya said hold is unexplained and may have contributed to the crowded right-side joint, so I'm holding him at the middle."
+ }
+}

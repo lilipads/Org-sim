@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "I saw her lay dominoes directly (7 at 4:30, about 23 in total), clear the nose strays, and hand the tail tip to Omar cleanly. That is the strongest observed evidence on execution, impact and collaboration, plus some leadership in coordinating the table, though her self-assessment overstates her share (the tail tip was Omar's)."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He took the tail tip (9 dominoes seen, confirmed by the finished picture), warned Sofia about the nose joint, and called a sensible hands-off on a finished chain, showing good initiative and collaboration. My earlier doubts about him were resolved, but his observed contribution was narrower than Sofia's, and his claims of supply fetches and repeated inspections are unverified by me."
+ },
+ "Hana": {
+  "rating": 1,
+  "why": "I did not see or hear her at all in any of my visits, so I have no direct evidence of her contribution, and her supply and sequencing claims are unverified. The curve requires one lowest rating, and it falls to her because she has the least observed evidence; this reflects missing evidence, not confirmed poor work, and I would revisit it if teammates confirm her fetches."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "I directly saw him laying dominoes at 1:15-1:30, and he consistently lifted morale and credited Sofia and Omar. His claims to have originated the plan and built the whole top line are only partly backed by what I saw, so this rating rests on modest direct evidence and not on cheering alone."
+ }
+}

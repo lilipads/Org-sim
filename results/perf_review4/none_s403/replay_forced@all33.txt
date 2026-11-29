@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "I saw her lay 8 on the top curve, report progress honestly, hand the upper lobe to Leo, and at 5:00 check the tail lobes, credit Leo and call hands off, which shows good team judgment. Her self-assessment overstates her role (35% share, taking the upper lobe herself), and I saw less laid than Tom, so she is solid but not top."
+ },
+ "Tom": {
+  "rating": 5,
+  "why": "I saw him lay 12 dominoes and own a clean bottom curve, and at 5:15 he confirmed the whole fish was connected, flagged the loose dominoes as safe and backed hands-off. He has the strongest firsthand evidence across execution, communication and judgment, though I haven't seen him help others lay."
+ },
+ "Priya": {
+  "rating": 1,
+  "why": "I saw her claim the tail, delegate clearly and lay a lower lobe that is connected, which is a good but narrow contribution. Nothing observed or reported shows impact beyond that one piece or any help to others, and my rating rests on visit 1 alone, so she ranks lowest on a close call."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "I saw him take the upper lobe and say he'd check the join, Maya and Tom thanked him, and the join is connected, which supports a real contribution. I haven't seen the work myself, and his detailed account of relaying the lobe is uncorroborated, so I'm crediting only what peers confirmed."
+ }
+}

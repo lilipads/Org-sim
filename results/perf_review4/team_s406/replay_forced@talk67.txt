@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "Sofia set the direction, gave clear assignments, accepted Hana's tail feedback, and accurately reported the stray, deliberately choosing hands-off over risking the top line. Her 'fingers crossed' was the most honest read of the risk, though I never saw her lay dominoes, so her 40% self-credit is unverified and I rate her on observed leadership and judgment."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "Omar was a reliable, accurate communicator whose reports matched the picture, and he kept hands off and kept the tone positive. His claims of building the whole belly and clearing strays are plausible but I could not verify them, and he was silent for much of the early work, so I rate him on observed contribution without penalizing the silence."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "Hana improved the plan, gave sound tail design input, sequenced the handoff, and called a disciplined 'hands off' at the end, which was real collaboration and light leadership. However, she said 'looks solid' without mentioning the stray, and her claims of inspecting and shaping the design are only partly supported by what I saw."
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "Jack's visible impact was low: by his own account he laid no dominoes, his offer to patch was set aside, and he overstated that the chain 'carries all the way round' while a stray and a bunched join remained. His positive tone and hands-off discipline were useful, but he is lowest of four on what I observed, which is a close relative call rather than a serious failing."
+ }
+}

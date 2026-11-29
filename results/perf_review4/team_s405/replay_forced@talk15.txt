@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "I never saw or heard her at the table, so I can't rate her on direct observation. Her claim to the bottom line is consistent with what the others said about who owned it, and the bottom line was built and connected, so I'm giving a middle rating rather than penalizing her for my absence."
+ },
+ "Tom": {
+  "rating": 1,
+  "why": "He worked proactively early on and apparently built key stretches, but I saw him call 'hands off' three times and then keep touching the tail tip with about a minute left, risking the whole run. His self-assessment says he stepped back and left the run alone, which contradicts what I saw, and the curve puts him lowest because of that lapse in restraint and accuracy."
+ },
+ "Priya": {
+  "rating": 5,
+  "why": "I saw her coordinate from the start (plan, delegation, timing), call the two-minute warning and run the status check and step-back before the push, and the finished run was nearly fully connected. A few stray dominoes near the tail suggest she didn't check that area closely, but her leadership and team coordination were the strongest I observed."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "I saw him hold the team to 'hands off' and step back, and he gave useful quality checks, and his account of fixing the nose break fits what others described. I never saw his hands on a domino, so his execution is mostly self-reported, which keeps him at a solid middle rating."
+ }
+}

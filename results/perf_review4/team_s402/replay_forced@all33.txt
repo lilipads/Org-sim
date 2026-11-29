@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She read the right edge accurately and communicated clearly, but I never saw either announced fix land, since the tail is still pale. Her hands-off requests also froze the team at the critical gap for about 1.5 minutes, and her claim of about 105 connected dominoes doesn't match the two unlinked gaps I saw."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "His belly line is dark up to his bridge near (27, 9-10), a real contribution I saw, though his earlier overstatement of the bridge is still on record. He then laid nothing I saw in the late visits and deferred to Sofia while the tail stayed pale."
+ },
+ "Hana": {
+  "rating": 1,
+  "why": "Over five visits I saw her lay no dominoes, and the top tail she says she built is still pale, so her impact and execution are unverified. Her fallback instruction at 6:45 had coordination value, but nobody acted on it and it didn't change the outcome."
+ },
+ "Jack": {
+  "rating": 5,
+  "why": "He was the top builder in my earlier visits, which is the strongest verified contribution on the team, and his self-report that he found and flagged an off-path domino fits what I saw. He held back in recent visits and that cost some time, but he still has the most observed work."
+ }
+}

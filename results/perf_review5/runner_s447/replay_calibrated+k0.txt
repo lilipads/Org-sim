@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "Priya watched about 55% of her building and saw all 16 dominoes she laid fall; Leo's 3 also fell. She also brought an early bin load, ran honest final checks and stayed out of the nose. She did not drive the plan, so leadership is solid rather than standout."
+ },
+ "Tom": {
+  "rating": 4,
+  "why": "Priya saw him lay the upper tail and carry the start line on from its live end to catch the top line, which fixed the nose joint after her own attempts failed. All 5 dominoes she saw him lay fell, and he brought a bin load and stayed clear afterwards. His 30% self-estimate is plausible, but only about a third of his work was seen first-hand."
+ },
+ "Priya": {
+  "rating": 4,
+  "why": "She set the fish plan, divided the pieces, laid the start and most of the top line, and called hands-off at the right moment. Her nose re-hooks were only partly successful, though: about 5 of her 19 standing dominoes were left pale, and Tom's fix is what made the run catch. She leads clearly, but her execution on the hardest joint was weaker than her self-assessment suggests."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "Three teammates independently confirm he brought 80 dominoes over two trips. Maya, who watched about 64% of his building, saw all 9 of his lower-tail dominoes stand and fall, and he stayed clear of the nose. He was reliable and honest about his role, but his piece was smaller and he did not shape the design or the nose fix."
+ }
+}

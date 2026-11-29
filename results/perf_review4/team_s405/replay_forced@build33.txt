@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "Her account of owning the bottom line and the belly now reading as connected is plausible, and the belly seam looks fine. I didn't see or hear her this visit and her join check is unverified, so I can only give her a middling rating."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He did a lot of hands-on building (top line round the nose, then the tail) and kept updating the table, and I saw his stand-ups. But he kept working after twice saying 'hands off', and he hasn't answered for the pale tail strays in his own stretch, so his execution is not verified."
+ },
+ "Priya": {
+  "rating": 5,
+  "why": "I directly saw her call time checks, have everyone step back, and keep the team on a clear end-of-task plan, and her self-account of the sketch and hand-offs fits that. Her 'nearly everything falls' claim rested on a count with no test run I saw and the tail strays were still pale, so it is not fully verified, but she is the strongest on leadership and collaboration."
+ },
+ "Leo": {
+  "rating": 1,
+  "why": "In what I observed he only spoke ('looks good from here', step back) and never acted on Tom's belly-stray request, and his reassurance wasn't backed by any checking. His self-assessment claims nose and belly fixes that I couldn't confirm, and the belly fix is also claimed by Tom."
+ }
+}

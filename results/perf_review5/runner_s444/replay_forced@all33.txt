@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "Her bin supply from visit 1 and her accurate echo at 8:15 are verified, and her self-assessment is honest that she supplied the builders and did not place dominoes. The impact is real but modest and mostly indirect, and I saw little leadership beyond the supply job."
+ },
+ "Omar": {
+  "rating": 1,
+  "why": "In every visit I saw him lay or check nothing, only agree at 5:45, and the bottom line's intact condition doesn't show who built it. Jack's word that he built it is unverified and his ~47-domino claim is his own, so this is the lowest-evidence rating, given with low confidence and a real risk of under-crediting work I couldn't observe, to be revisited after asking him and Jack and Hana at review."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "I saw her diagnose the tail problem and check the run in visit 1, and she coordinated with good collaboration and moderate leadership, which supports her view that her impact was mostly indirect. Her hands-on building was modest, so she sits at solid but not top."
+ },
+ "Jack": {
+  "rating": 5,
+  "why": "I watched him run the close at 8:00, 8:30 and 9:30 with accurate, consistent timing and stop calls, and the fish was complete and dark from the start, which is strong on execution, collaboration and leadership. His praise of others isn't evidence of their work, and I haven't seen him direct anyone beyond timing, but he has the most directly observed contribution on the team."
+ }
+}

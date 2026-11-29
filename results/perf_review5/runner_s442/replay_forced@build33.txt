@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "She gave the table the clearest direction and communication I saw: a plan, a division of labour, and hands-off calls with requests to stay clear of the join. I'm not crediting her claim to have closed the join, because it was still open after her two stated attempts, so my 5 rests on her planning, collaboration and leadership rather than on a finished execution."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He communicated well, offered to cover gaps, and by his account supported the nose fork and top tail, though my recent evidence on him is thin and partly old. His claim that nearly everything connected doesn't match the open join, and he still owed the nose-to-tail check."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "She was a supporting contributor with decent collaboration, such as flagging the doubled-up work at the join and staying hands-off, but I never saw her lay anything and can't verify her supply and inspection claims. I'm rating her on limited evidence, not on proven weak performance."
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "He repeatedly said he would look at or close the join and check the fall from the nose, yet the join was still open and the check never happened, and he handed the join to Sofia late. His top-line and start-domino work may have been solid, but his stated commitments didn't match results on the most critical open item, so he is lowest on a forced curve with otherwise close evidence."
+ }
+}

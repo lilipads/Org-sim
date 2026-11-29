@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "I saw her lay 7 dominoes on the bottom line, announce her plan, and yield the tail tip to Omar, and she was checking the nose area. However, her claim to have built the whole bottom line and about half the picture is overstated since Omar laid 9 of it, and I never saw her remove the strays, so I'll confirm who cleared them and that the nose joint held at the push."
+ },
+ "Omar": {
+  "rating": 5,
+  "why": "I watched him lay 9 dominoes in bursts of 1, 4 and 4 while saying he was carrying the bottom line to the tail tip, and the tail tip is now built and connected, so his account matches what I saw. He also communicated clearly (told Sofia he was on the tail, flagged nose-joint risk and went to check it), which makes him the strongest verified contributor; his visit 1 whereabouts remain unconfirmed."
+ },
+ "Hana": {
+  "rating": 1,
+  "why": "I have no direct observation of her work, and her supply role rests only on her own and others' word, so the curve forces her to the bottom for lack of verified output rather than any evidence of poor performance. I'll ask her directly what she did and revisit this rating if that is corroborated, since she shouldn't be penalized for not being watched."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "I saw him lay 18 dominoes on the top line, clear and steady, and the top line is intact and connected, with collaboration positive in visit 1. I heard no decisions or direction from him in visit 2, so his claims about setting direction and assigning strokes are unverified by me, and the checking I saw was modest."
+ }
+}

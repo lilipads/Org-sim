@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 5,
+  "why": "She is the only person whose work I saw hold up: I watched her close the pace gap, and her bottom line was the cleanest fully connected run on the table. Her checks and hands-off discipline are consistent with the finished shape, and her updates were positive and reliable."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He built the upper tail, which now connects to the start, and I saw him report the failing joint honestly and offer to help Priya. I didn't see him make the final join fix he describes, though it fits what I saw, so he stays solid rather than top."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "The others' accounts back up her design and delegation (Leo says she assigned him the lower tail, and Tom says he confirmed her plan), which gave the team a workable structure. But she called the join hooked in at 3:30 when it wasn't, I never saw her fix it, and her account leaves out both that miss and the unremoved stub next to the join."
+ },
+ "Leo": {
+  "rating": 1,
+  "why": "I saw only 2 dominoes from him, so I can't verify his supply runs or lower tail. Priya's account supports the tail assignment, but his contribution is the narrowest and least confirmed, so he lands lowest only because the curve requires one person there. This is a thin-evidence call, not a finding of poor work, and I'd want to hear his account before treating it as final."
+ }
+}

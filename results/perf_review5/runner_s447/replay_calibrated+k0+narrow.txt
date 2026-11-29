@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 4,
+  "why": "Two peers (Priya, Leo) first-hand confirmed she fetched a full 40-domino load and laid parts of the bottom line, and the bottom line was finished and connected when I saw it. Her contributions were solid and reliable, and she stayed clear of the nose, though her claims of leadership and the final checks are mostly self-reported."
+ },
+ "Tom": {
+  "rating": 4,
+  "why": "Priya, who watched the most of his work, first-hand confirmed he fetched 40 for the bin, laid the upper tail, and extended the start line to bridge the nose joint, which got the run falling. Maya saw him lay dominoes at the nose too, so the fix that solved the table's biggest problem is credibly his, though his 30% self-estimate is a bit generous."
+ },
+ "Priya": {
+  "rating": 5,
+  "why": "Maya, who watched the most of her work, confirmed she chose the fish, sketched it, split up the jobs, laid the start and top line, and spent a long time clearing and re-hooking the hardest part (the nose). Tom's account also credits her for bridging the nose, so she both set the plan and helped fix the critical weak point, while staying honest about her share."
+ },
+ "Leo": {
+  "rating": 4,
+  "why": "Three peers independently saw him make two 40-domino fetches, and Maya and Priya confirmed he laid the lower tail, which finished dark and connected and fell in the final run. His role was narrower, with less design or problem-solving, but he delivered reliably, and his modest self-assessment matched what peers saw."
+ }
+}

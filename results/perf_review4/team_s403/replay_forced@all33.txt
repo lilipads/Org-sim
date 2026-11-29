@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 5,
+  "why": "She is the best-evidenced contributor: I saw clear delegation in visits 1-2 and consistent, well-timed hands-off calls at 8:00 and 9:30. I can't credit her for the table's outcome or confirm she built the bottom line, but her leadership, collaboration and execution were solid and directly observed."
+ },
+ "Tom": {
+  "rating": 1,
+  "why": "The curve requires someone at the bottom, and Tom has the least observed evidence: he echoed 'hands off' without adding anything new, and I never saw him build. His connectivity check in visit 2 was accurate and he was cooperative, and his claim to have built the lower tail lobe is plausible but unconfirmed, so this reflects thin evidence and not poor work."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "In visit 1 I saw dependable top-line work and care for quality, and at 9:45 she backed the hands-off plan. Her claims to have proposed the fish, assigned roles and built the top line overlap with Maya's and Leo's accounts and I couldn't verify them, so impact and execution stay thin."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He showed a good situational read at 1:15-1:45 and, at 9:45, was the first to report on his own section, which signals ownership. I can't tie him to the tails or confirm his claim of the top-line extension, so his impact and execution are unverified."
+ }
+}

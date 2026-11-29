@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "Maya was the second most productive builder (15 laid), backed Tom's fix, and probably flagged the jam, all solid contributions to a fully connected fish. Her large claims for the bottom line and tail lobe are only partly verified by what I watched, and I never confirmed whether she laid the pale strays."
+ },
+ "Tom": {
+  "rating": 5,
+  "why": "Tom laid the most dominoes I saw (about 20), owned the fin, and bridged the gap there, and the final picture shows the fin connected, which supports his fix. His self-account matches my notes and is candid about the three strays and the limits of his share, and he kept to the hands-off rule."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "Priya laid 12, inspected the fin, and kept a steady quality-control and rules role with good collaboration. Her claims to have drawn the sketch, assigned strokes and run the final check overlap with others' claims and are unverified, so her impact and leadership read as solid rather than standout."
+ },
+ "Leo": {
+  "rating": 1,
+  "why": "Leo laid the fewest dominoes I saw (7), was silent and not seen laying on my last visit, and his early status update and hands-off rule were useful but modest. His self-assessment claims the plan, the sketches and finding the jam, which overlap with Maya's and Priya's claims and aren't confirmed by my notes, so the low rating is relative and rests on limited observed output, not silence alone."
+ }
+}

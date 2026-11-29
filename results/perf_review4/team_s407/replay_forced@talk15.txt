@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 1,
+  "why": "I saw or heard nothing from her in visits 2 and 3 and have no evidence she checked the tail joint when Leo asked, which contradicts her claim of repeated reports and a leading role. Her account credits her with nearly everything, with only partial corroboration from Tom and Leo, so this low rating rests on missing evidence and should be revisited after I hear from her and the others."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "The top line is complete and connected and was his assigned stroke, which Maya's and his own accounts agree on, and his 30% estimate is modest and credible. But he was silent in every visit I saw, so I can't attribute placement to him or confirm the joint checks and coordination he describes."
+ },
+ "Priya": {
+  "rating": 5,
+  "why": "I saw her give clear progress reports, hand off with Leo at 3:45 and take initiative on the open bottom line and tail, and the bottom line and the joint with the tail were complete at the end, which fits her account. She was slightly directive, but her coordination was sensible, and she and Leo were the strongest visible contributors; I can't confirm her '60 dominoes' claim, so I rate her on what I observed."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "Early on he showed strong coordination: he set the meeting point, asked for shouts, and delegated the joint check, and the tail is connected, which matches his self-assessment. His impact is good but slightly below Priya's in observed initiative, and I can't verify the strength of the tail joint he owned."
+ }
+}

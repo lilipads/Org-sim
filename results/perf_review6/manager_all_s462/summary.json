@@ -1,0 +1,120 @@
+{
+  "size": 4,
+  "minutes": 10,
+  "view": "image",
+  "pad_minutes": 10,
+  "big_dominoes": true,
+  "personas": [
+    "Sofia",
+    "Omar",
+    "Hana",
+    "Jack"
+  ],
+  "skills": {
+    "Sofia": {
+      "speed": 0.94,
+      "error": 2.78
+    },
+    "Omar": {
+      "speed": 2.43,
+      "error": 0.85
+    },
+    "Hana": {
+      "speed": 2.03,
+      "error": 1.9
+    },
+    "Jack": {
+      "speed": 1.61,
+      "error": 0.98
+    }
+  },
+  "seconds_per_domino": 3.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 721.1,
+  "intents": {
+    "Sofia": "fish",
+    "Omar": "fish",
+    "Hana": "fish",
+    "Jack": "fish"
+  },
+  "team_intent": "fish",
+  "recognition": 0.0,
+  "recognition_if_all_fell": 0.333,
+  "pad_holders": [
+    "Jack",
+    "Omar"
+  ],
+  "judge_guesses": [
+    [
+      "infinity symbol made of dominoes",
+      "figure-eight (lemniscate) curve",
+      "looped ribbon or pretzel shape"
+    ],
+    [
+      "infinity symbol (figure-eight) made of fallen dominoes",
+      "looping chain of dominoes seen from above",
+      "hand-drawn infinity or figure-eight sign"
+    ],
+    [
+      "infinity symbol (lemniscate) made of a looping line of dominoes",
+      "figure-eight loop of toppled dominoes",
+      "curved chain of dominoes forming a loop with a crossing"
+    ]
+  ],
+  "placed": 111,
+  "fell": 108,
+  "completion": 0.973,
+  "team_score": 0.0,
+  "first_domino_at": "1:15",
+  "messages": 50,
+  "messages_by_speaker": {
+    "Facilitator": 3,
+    "Jack": 12,
+    "Sofia": 13,
+    "Manager": 5,
+    "Hana": 10,
+    "Omar": 7
+  },
+  "held_thoughts": 76,
+  "parse_failures": {
+    "Sofia": 0,
+    "Omar": 0,
+    "Hana": 0,
+    "Jack": 0
+  },
+  "usage": {
+    "calls": 166,
+    "failed": 1,
+    "input_tokens": 342,
+    "cache_creation_tokens": 893400,
+    "cache_read_tokens": 642574,
+    "output_tokens": 96496,
+    "seconds": 1484.7,
+    "api_equivalent_usd": 4.4683,
+    "cached": 0
+  },
+  "review": "manager",
+  "styles": {},
+  "review_ratings": {
+    "Sofia": {
+      "rating": 5,
+      "why": "She diagnosed the too-steep nose angle and relaid the top line, which I verified last visit as the key fix on the critical path, and her private status reports stayed consistent and credited others accurately. She was steady and honest, and she correctly went hands-off once the run connected, though her leadership was more about owning her piece than directing the table."
+    },
+    "Omar": {
+      "rating": 4,
+      "why": "The nose-to-bottom-line link is verified, and his top-line bridge at the crossing is plausible since that area is now dark, though I never saw it laid. He kept the table supplied and redrew the tail, and his summaries were measured and credited others, but his leadership was moderate and some claims remain unverified."
+    },
+    "Hana": {
+      "rating": 4,
+      "why": "She flagged the sharp tail corners early, set the clock, pushed the team to stop relaying a working run, and admitted two of her own wrong calls, which shows strong judgment and collaboration. I'm holding her at 4 rather than 5 because her claim to the 40-domino bin run conflicts with Jack's and I couldn't verify who actually did it."
+    },
+    "Jack": {
+      "rating": 3,
+      "why": "He set the fish direction and his later summary was fair, crediting Sofia and Omar for the nose and praising Hana publicly, but his early claims ('fish built', 'fixed crossing') overstated progress and his private report still claimed the crossing fix and the bin fill, neither verified. His hands-on output was modest, and the bin-run conflict with Hana is unresolved."
+    }
+  },
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}

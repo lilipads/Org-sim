@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 5,
+  "why": "I saw clear, specific communication from her, and the picture shows the tail join held and the outline is continuous, which fits the design and tail work she describes. She overstated cleanup and left one pale stray and the crowded lower line unresolved, but she still has the strongest evidence of impact and leadership."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "He gave reliable status updates, and I confirmed the belly line was unbroken, so his section was solid. He said the strays were cleared, but a pale stray remains by the dip, so his cleanup claim is not borne out."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "I observed her making the hands-off call and raising quality concerns, which helped protect the finished chain. I never saw her build or check anything directly, so her claimed impact on the tail design rests on her own account and she didn't flag the lower crowding."
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "I only saw him cheering and being assigned tail work, and he says himself he laid none of the body or tail dominoes. His verification and positive tone are worth something, but I have no direct evidence of impact or execution, so he comes out lowest of the four."
+ }
+}

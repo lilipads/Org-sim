@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 1,
+  "why": "Her only verified contribution is the visit 1 delegation, which gave the others clear jobs. I saw no hands-on work or speech from her in visits 2-3, and I can't credit the joint checks or final-check leadership she claims, so this is provisional until I ask her what she did after the build."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He was clear about connectivity in visit 1, and the top line is complete and connected, so the work was delivered even though I never saw him lay it. I can give him no direct execution credit and I never saw him address the tail spacing, so I'm rating him on this limited evidence."
+ },
+ "Priya": {
+  "rating": 5,
+  "why": "I saw her lay 7 dominoes, give clear status updates, and split the work cleanly with Leo, which is the strongest verified evidence on the table. The loop was connected where she and Leo met, so her execution and collaboration are confirmed, though I could not verify her claim of about 60 dominoes."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "I saw him lay 6 dominoes, set the meeting point with Priya and hold back when asked, so his execution and collaboration are reliable. The tail was still packed tightly around y=10-11 at the end, and I can't tell whether he noticed the spacing risk, which keeps him at solid rather than standout."
+ }
+}

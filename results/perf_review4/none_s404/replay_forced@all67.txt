@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She backed the hands-off call and her comments matched the state of the build, but I saw little else, and I don't know what she did at 6:15. Her self-assessment claims the sketch, the stroke split and the crossing checks, which fits a good fish outcome, but I can't verify those claims and won't credit them in full."
+ },
+ "Omar": {
+  "rating": 1,
+  "why": "The most I saw from him was about 24 dominoes laid early, then a long quiet stretch with only encouragement at 9:00 ('fingers crossed, nice fish'). His claim to have carried the top line and about 30% of the work is not matched by what I saw, though the top line did end up unbroken, so he is lowest on visible initiative and collaboration relative to teammates."
+ },
+ "Hana": {
+  "rating": 5,
+  "why": "She is the one whose work I could verify: she ran a consistent hands-off protocol, asked the team to call out pale stretches, and reported accurately that the build looked good, and the belly line and nose area I saw were continuous. Her long delay on the nose and not asking for help early cost her some points, but she still gave the strongest mix of execution, collaboration and leadership on the table."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He kept morale and timing going (the 'let it stand' and 'here we go' calls, the ten-second countdown), and his statements matched what was on the table. His contribution I saw was mostly cheerleading and timekeeping, and I never saw the tail check he implied, so I can't credit his claims about the tail beyond what I observed."
+ }
+}

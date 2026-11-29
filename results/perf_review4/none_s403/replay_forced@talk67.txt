@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 5,
+  "why": "I saw her top-curve work and her hands-off call at 5:30 myself, and her split of the work is corroborated by what Priya and Tom report. That is the strongest observed evidence of impact, execution and some leadership on the table, though I couldn't attribute individual placements."
+ },
+ "Tom": {
+  "rating": 1,
+  "why": "Others describe him as well into the bottom curve, but in my visits he mostly echoed status and suggested leaving the loose dominoes. That is the least visible contribution and leadership on the table, so he is lowest by relative comparison rather than on any clear failure."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "I saw her finish the lower lobe, and she offered to check the join, which shows good execution and collaboration. The pale dominoes at the join were still loose at 10:00, so I can't credit her with closing that gap."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "Maya and Tom thanked him for the upper-lobe fix, which matches his own report, so his execution and collaboration look solid. His claim that the two loose dominoes are harmless is unverified, though, and he left them unfixed with the push result still unknown."
+ }
+}

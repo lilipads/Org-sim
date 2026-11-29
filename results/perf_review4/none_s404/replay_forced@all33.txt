@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "Collaboration was fine, and she may have set the plan early, but I never saw her lay anything, so her impact and her claimed middle fix are unverified. She said 'all good' without mentioning the nose, and her claim that the stray dominoes don't affect the outline doesn't fit an unjoined nose that could stall the push."
+ },
+ "Omar": {
+  "rating": 1,
+  "why": "I saw little visible output from him and he didn't raise issues. His claim of the top line as his central contribution is undercut by others having fixed that line, and by his saying he left the nose to Hana when it's still unjoined. This is the lowest rating on thin evidence, so he should get a fair chance to show what he laid before it's final."
+ },
+ "Hana": {
+  "rating": 5,
+  "why": "I saw her lead consistently: she called hands-off, asked people to point out pale stretches, and gave an accurate status report, and protecting the build was sound judgment. I didn't see her lay the closing pieces, and her self-assessment says she bridged the nose, which doesn't match my last visit (three pale dominoes still there), so this rating rests on observed leadership rather than her account of the nose."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "He was the strongest on tail execution in my earlier visits and kept morale and collaboration good, cheering at 7:15 and 7:30. He told me the fish was 'solid from nose to tail' when three nose dominoes were still pale, which is mild overstatement, and he didn't lead on the open nose gap."
+ }
+}

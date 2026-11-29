@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 5,
+  "why": "I saw her accurately check the tail join and call hands-off to protect the build, which the table followed, and the fish stayed intact. Her plan, collaboration and leadership are the best supported by what I saw, though her claim of a 35 percent share is her own estimate."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "I saw him independently check the full chain, correctly judge the loose dominoes harmless and support hands-off, which shows careful, reliable execution. I didn't see him build the bottom curve, and his leadership beyond that is self-reported, so I rate him solid but below Maya."
+ },
+ "Priya": {
+  "rating": 1,
+  "why": "I saw nothing of her contribution on any visit, and no teammate mentioned her work, so her tail design and lower lobe remain uncorroborated self-report. This is the lowest rating only because the required curve forces one person there and she has the least verified evidence, not because I saw poor work. I'd revisit it if teammates confirm what she built."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "Maya and Tom said 'Nice one Leo' at 5:00-5:15, which backs his claim that he fixed something significant near the tail, and the tail ended up connected. I didn't see the work and his account conflicts slightly with Maya's and Priya's about who took the upper lobe, so I can't give him more credit than that."
+ }
+}

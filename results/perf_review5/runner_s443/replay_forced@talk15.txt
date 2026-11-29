@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 1,
+  "why": "She was active and supportive with regular updates, but she gave inaccurate information: she wrongly said the lower fork was Tom's after Priya had claimed it, and she said her upper lobe was done when its last dominoes were still pale. Her self-assessment claims everything was connected, which conflicts with what I saw, and reliable status reporting matters most when the table relies on it."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "He coordinated clearly, handed the lower fork to Priya cleanly and committed to checking tail joins. But I never saw that check happen, and the upper lobe tip was still disconnected and the tail area crowded when I left, so his talk was ahead of his observable results."
+ },
+ "Priya": {
+  "rating": 5,
+  "why": "In my visit she was clear and accurate: she claimed the lower fork, split the work well and asked Tom to check the tail joins, and the fork now looks connected to its tip. I couldn't see who placed those dominoes, so this rests on her coordination and the fork's condition, not on her claim of 44 dominoes or the sketch."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He turned up late (first heard at 5:00) but made a useful catch by spotting the upper lobe break and flagging it to Maya. His offer to close a lower fork gap didn't match anything I could see, and his supply runs and fork work are unverified, so I'm giving him credit only for the flag."
+ }
+}

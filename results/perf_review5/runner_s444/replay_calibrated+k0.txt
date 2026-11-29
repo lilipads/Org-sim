@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "Three peers independently confirm three 40-domino supply runs and regular bin updates, so the builders were never short, which was a real enabling role. She laid almost nothing and the supply ran well past what the 113-domino fish needed, so her impact and execution were useful but limited."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "Jack saw about 43% of his work: roughly 20 dominoes on the bottom line, laid without prompting, and the line joined up cleanly and fell. Nobody else saw him build, and his claim to about half the outline isn't verified, so I'm rating solid but cautious, with little visible collaboration or leadership."
+ },
+ "Hana": {
+  "rating": 4,
+  "why": "Jack, who watched all of her building, confirms about 14 dominoes laid, all of which fell, and her diagnosis that the sharp tail corner wouldn't carry the fall led to the fix that made the run connect. Her hands-on building was modest and she brought nothing to the bin, but her repeated checks, clear section ownership and push for hands-off were real contributions."
+ },
+ "Jack": {
+  "rating": 4,
+  "why": "Two peers who watched him closely (Omar about 48%, Hana about 62%) agree he laid the most dominoes (about 29-31), and I saw him run the clock and call hands-off myself. He re-laid the failed tail tip as a smooth curve and nudged a misaligned domino at the join, and he set the plan and kept the table organised, but the topple was still unseen when I made these notes."
+ }
+}

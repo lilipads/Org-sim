@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "She reported progress openly, asked for feedback on the nose kink, and the bottom line is connected, but I can't verify her claim of well over a hundred dominoes. The doubled stretch and tangle in the middle of her line looked unaddressed, and her polish went to the nose rather than the risky middle."
+ },
+ "Omar": {
+  "rating": 5,
+  "why": "In my last visit he was the strongest at the table: he found a gap at the join, said he was fixing it, and asked Sofia to shout if she had already closed it, which was good quality control that avoided double work. His self-report is consistent with what I saw (top line to the nose, honest status updates), though a thin gap at the nose still showed, so I'm rating on observed behavior rather than his claimed quarter share."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "She set the fish design and the lanes early, which is credible given the clear direction I saw on earlier visits, and that structure is likely why the build could run in parallel. She went silent and gave no direction on my last visit, and I can't confirm what she placed herself, so her contribution stays solid but not standout."
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "He was silent on my last two visits and I never saw him contribute to connecting the build, and the stray unconnected pieces near the tail may be his, though that's unconfirmed. I credit his candor about his modest role and his stated discipline about hands-off and waiting for the go-ahead, but I saw no evidence of his work, so he comes out lowest under the curve."
+ }
+}

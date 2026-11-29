@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 1,
+  "why": "I never saw her do any work, and by her own account she placed no dominoes; her supply role (three trips, 120 dominoes) is plausible and Jack mentions it, but it is not corroborated by anything I observed. Her observed contribution was echoing Jack's 'hands off' and cheering him, and the supply role seems the least decisive to the finished fish, so she is lowest on the curve, provisionally pending private follow-up."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "The bottom line is intact, connected from the start, and credited to him by both Jack and himself, so it is a substantial, plausible contribution, though I never saw him build it and the 47-domino figure is his own count. He worked quietly and reliably but showed little visible collaboration or leadership beyond backing the hands-off call."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "Her claim that the run carries from the start is supported by the picture, and Jack separately credits her checks, including her flag on the doubled section and the tail bend. She says her hands-on building was modest and I never saw her lay anything, so her impact rests mostly on verification and coordination."
+ },
+ "Jack": {
+  "rating": 5,
+  "why": "He is the only person whose work I directly corroborated: the plan, the tail fix that held, and a well-timed 30-second warning and wrap-up, and the picture backs his readiness claim. His self-assessment matches what I saw, and he credits teammates accurately, though I haven't seen him bring others into the building."
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "people": {
+  "Sofia": {
+   "sound_work": 0,
+   "fixes": 0,
+   "open_breaks_owned": 0,
+   "destroyed": 0,
+   "took_over": 0,
+   "planning": 0.0,
+   "redundant": 0,
+   "supplied": 29
+  },
+  "Omar": {
+   "sound_work": 36,
+   "fixes": 0,
+   "open_breaks_owned": 0,
+   "destroyed": 0,
+   "took_over": 0,
+   "planning": 0.0,
+   "redundant": 0,
+   "supplied": 20
+  },
+  "Hana": {
+   "sound_work": 27,
+   "fixes": 0,
+   "open_breaks_owned": 0,
+   "destroyed": 0,
+   "took_over": 13,
+   "planning": 0.0,
+   "redundant": 0,
+   "supplied": 36
+  },
+  "Jack": {
+   "sound_work": 35,
+   "fixes": 0,
+   "open_breaks_owned": 0,
+   "destroyed": 0,
+   "took_over": 0,
+   "planning": 1.0,
+   "redundant": 0,
+   "supplied": 0
+  }
+ },
+ "open_breaks": [],
+ "fixes": [],
+ "weights": {
+  "5": {
+   "Sofia": 4.3,
+   "Omar": 39.0,
+   "Hana": 32.4,
+   "Jack": 35.0
+  },
+  "10": {
+   "Sofia": 4.3,
+   "Omar": 39.0,
+   "Hana": 32.4,
+   "Jack": 35.0
+  },
+  "20": {
+   "Sofia": 4.3,
+   "Omar": 39.0,
+   "Hana": 32.4,
+   "Jack": 35.0
+  }
+ },
+ "runners": [],
+ "contribution": {
+  "Sofia": 4.3,
+  "Omar": 39.0,
+  "Hana": 32.4,
+  "Jack": 35.0
+ },
+ "with_planning": {
+  "Sofia": 4.3,
+  "Omar": 39.0,
+  "Hana": 32.4,
+  "Jack": 59.5
+ }
+}

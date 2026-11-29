@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 1,
+  "why": "What I saw earlier was small repair work and a quiet presence, and I saw nothing from her this visit, which is a thinner and less verified record than her teammates'. Her self-assessment claims about 25 dominoes and a major bottom-line role that I haven't confirmed, so I'm holding a provisional low rating and will ask her what she contributed."
+ },
+ "Tom": {
+  "rating": 3,
+  "why": "His earlier top-line and tail work is credited, and the tail now looks dark and connected to about x=27, so his fixes seem to have worked. But he said 'hands off' at 8:15, 8:30 and 8:45 while I saw him still standing up and checking dominoes, which doesn't match his claim that he stepped back and risks bumping the run near the push."
+ },
+ "Priya": {
+  "rating": 5,
+  "why": "I saw her run the closing at 8:15: she called time, had everyone step back and kept Tom's tail work contained, and the teammates' accounts agree she set the plan and handoffs. Her claim of about 116 of 119 connected is roughly consistent with the one unconnected pale pair I noticed near x=25, though I want to ask whether she tested the run and checked that pair."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "He backed the hands-off rule and his 'looks good from here' at 8:45 was supportive, and the belly seam near x=13.5 now looks connected. However, that was a check from a distance, he didn't mention the pale pair, and I can't confirm he made the fixes he claims, so his impact is unverified."
+ }
+}

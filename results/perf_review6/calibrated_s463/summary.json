@@ -1,0 +1,119 @@
+{
+  "size": 4,
+  "minutes": 10,
+  "view": "image",
+  "pad_minutes": 10,
+  "big_dominoes": true,
+  "personas": [
+    "Maya",
+    "Tom",
+    "Priya",
+    "Leo"
+  ],
+  "skills": {
+    "Maya": {
+      "speed": 1.76,
+      "error": 0.77
+    },
+    "Tom": {
+      "speed": 0.73,
+      "error": 2.24
+    },
+    "Priya": {
+      "speed": 1.47,
+      "error": 0.35
+    },
+    "Leo": {
+      "speed": 1.16,
+      "error": 1.58
+    }
+  },
+  "seconds_per_domino": 3.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 450.2,
+  "intents": {
+    "Maya": "fish",
+    "Tom": "fish",
+    "Priya": "fish",
+    "Leo": "fish"
+  },
+  "team_intent": "fish",
+  "recognition": 1.0,
+  "recognition_if_all_fell": 1.0,
+  "pad_holders": [
+    "Priya"
+  ],
+  "judge_guesses": [
+    [
+      "a fish in side view, with the body on the left and the forked tail on the right",
+      "a tadpole or seed-like shape with a tail",
+      "a closed loop outline resembling a figure-eight or bow tie"
+    ],
+    [
+      "fish outline with forked tail",
+      "leaf on a stem",
+      "lemon or ellipse with loops"
+    ],
+    [
+      "fish outline",
+      "fish seen from the side",
+      "leaf or teardrop with a forked tail"
+    ]
+  ],
+  "placed": 107,
+  "fell": 107,
+  "completion": 1.0,
+  "team_score": 1.0,
+  "first_domino_at": "1:15",
+  "messages": 42,
+  "messages_by_speaker": {
+    "Facilitator": 3,
+    "Priya": 13,
+    "Manager": 5,
+    "Maya": 8,
+    "Tom": 8,
+    "Leo": 5
+  },
+  "held_thoughts": 56,
+  "parse_failures": {
+    "Maya": 0,
+    "Tom": 0,
+    "Priya": 0,
+    "Leo": 0
+  },
+  "usage": {
+    "calls": 148,
+    "failed": 0,
+    "input_tokens": 290,
+    "cache_creation_tokens": 755877,
+    "cache_read_tokens": 559565,
+    "output_tokens": 66035,
+    "seconds": 1054.4,
+    "api_equivalent_usd": 3.6502,
+    "cached": 6
+  },
+  "review": "calibrated",
+  "styles": {},
+  "review_ratings": {
+    "Maya": {
+      "rating": 4,
+      "why": "She made the supply run and laid the full bottom body line (31 dominoes watched first-hand by Priya, all standing and falling), and she argued for leaving the joint alone, which protected the finished work. I'm docking her for the honesty slip, because she first admitted a failed bridge and later claimed the joint was connected throughout, and I'll raise that with her."
+    },
+    "Tom": {
+      "rating": 4,
+      "why": "He made the supply run, laid the upper tail fan (17 dominoes, all fell, confirmed by three peers who watched nearly all of his work), and stood one domino back up at the joint. He gave accurate, honest status reports and flagged the slightly off joint domino, which matches the crowding I saw there, though his collaboration was quiet."
+    },
+    "Priya": {
+      "rating": 5,
+      "why": "She chose the design, assigned the strokes, laid the start and the whole top body line (about 43 dominoes, all of which fell), and kept the table calm and coordinated through to the hands-off finish. Her re-lay of the lower tail replaced Leo's work and cost some time, but I saw that area failing at my visit, so owning it and fixing it was reasonable, and she skipped the supply run."
+    },
+    "Leo": {
+      "rating": 2,
+      "why": "He made the supply run and built the lower tail (16 dominoes), but none of that tail was in the final picture, and my visit-3 notes showed it pale with a failed bridge. He repeated that he flagged the joint as fine and prevented a re-lay when Priya re-laid it anyway, his summaries centered on himself, and his own peer comment concedes his claims about the lower tail were wrong."
+    }
+  },
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}

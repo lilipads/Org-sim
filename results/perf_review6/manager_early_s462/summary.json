@@ -1,0 +1,119 @@
+{
+  "size": 4,
+  "minutes": 10,
+  "view": "image",
+  "pad_minutes": 10,
+  "big_dominoes": true,
+  "personas": [
+    "Sofia",
+    "Omar",
+    "Hana",
+    "Jack"
+  ],
+  "skills": {
+    "Sofia": {
+      "speed": 0.94,
+      "error": 2.78
+    },
+    "Omar": {
+      "speed": 2.43,
+      "error": 0.85
+    },
+    "Hana": {
+      "speed": 2.03,
+      "error": 1.9
+    },
+    "Jack": {
+      "speed": 1.61,
+      "error": 0.98
+    }
+  },
+  "seconds_per_domino": 3.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 466.7,
+  "intents": {
+    "Sofia": "fish",
+    "Omar": "fish",
+    "Hana": "fish",
+    "Jack": "fish"
+  },
+  "team_intent": "fish",
+  "recognition": 0.0,
+  "recognition_if_all_fell": 1.0,
+  "pad_holders": [
+    "Hana"
+  ],
+  "judge_guesses": [
+    [
+      "curling wave or swoosh",
+      "rope or whip with a loop",
+      "comet tail or ribbon"
+    ],
+    [
+      "curling wave or swoosh line",
+      "curled tail or hook shape",
+      "dominoes toppled along a curved path"
+    ],
+    [
+      "a curling wave or swoosh line",
+      "a curled tail or whip-like stroke",
+      "a hook or question-mark shape"
+    ]
+  ],
+  "placed": 212,
+  "fell": 101,
+  "completion": 0.476,
+  "team_score": 0.0,
+  "first_domino_at": "1:15",
+  "messages": 51,
+  "messages_by_speaker": {
+    "Manager": 1,
+    "Facilitator": 3,
+    "Hana": 14,
+    "Sofia": 13,
+    "Jack": 10,
+    "Omar": 10
+  },
+  "held_thoughts": 65,
+  "parse_failures": {
+    "Sofia": 0,
+    "Omar": 0,
+    "Hana": 0,
+    "Jack": 0
+  },
+  "usage": {
+    "calls": 137,
+    "failed": 0,
+    "input_tokens": 286,
+    "cache_creation_tokens": 716271,
+    "cache_read_tokens": 534139,
+    "output_tokens": 75757,
+    "seconds": 1046.0,
+    "api_equivalent_usd": 3.5459,
+    "cached": 0
+  },
+  "review": "manager",
+  "styles": {},
+  "review_ratings": {
+    "Sofia": {
+      "rating": 3,
+      "why": "She fetched 40 for the bin as I saw, and she called out her spots to the table. But she laid only about 13 dominoes in my sightings, and I never saw her drive the plan or assign the bottom line, which was Hana's work. Her claims of 36 of 40 tail dominoes placed, 30 more fetched, and staying on the tail the whole time are unverified and look generous."
+    },
+    "Omar": {
+      "rating": 4,
+      "why": "I saw him fetch 40 for the bin, lay about 23 dominoes, and check joins, which was useful. He coordinated with Sofia on stroke 4, which is good collaboration. I couldn't confirm all his later claims, such as joining Jack's line into the chain, but he did nothing I saw that overstated his role."
+    },
+    "Hana": {
+      "rating": 5,
+      "why": "I saw her draw the fish plan and assign roles. Her long bottom line was the best-connected stretch of the picture, and her private claims matched what I saw. Her self-assessment is consistent with my notes, with strong leadership and solid execution."
+    },
+    "Jack": {
+      "rating": 2,
+      "why": "In my sightings he fetched only 12 dominoes and laid about 15, and his top line was pale with a gap short of the main chain, so his join wasn't done. His self-assessment (about 50 laid, a 40-domino bin run, leading the plan) is well beyond what I saw. He does get some credit for trying to bridge the gap late and for flagging the weak join."
+    }
+  },
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}

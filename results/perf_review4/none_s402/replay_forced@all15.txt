@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "I have one check of hers at 3:15 and nothing from this visit, so her claims about the bottom line and the verification role are unverified, though the verification role is plausible given that check. I'm not marking her down for silence, so she gets a middle rating pending what she and the others say about her role."
+ },
+ "Omar": {
+  "rating": 5,
+  "why": "He is the best-evidenced contributor: his earlier upper-tail report matched the table, the finished tail is connected and smooth, and I saw him lay dominoes in my earlier window. His communication was clear and steady, so he earns the top rating on what I verified myself."
+ },
+ "Hana": {
+  "rating": 1,
+  "why": "I saw one check and one 'all good, hands off', which shows agreeableness but no verified work. Jack credited her with the tail while she claims stroke 1, and her 40% self-estimate of the result is far beyond anything I observed. The lowest rating is relative, since someone must take it on thin evidence, and I'd revisit it if she or others document her design and coordination."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "I saw him act as the informal coordinator, with quality checks, status requests, calm leadership and generous credit to others, which is strong collaboration and leadership. I never saw him lay dominoes, so his claim to the lower tail is unverified and his impact and execution rest mostly on that."
+ }
+}

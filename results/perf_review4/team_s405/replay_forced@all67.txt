@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "I saw calm, useful coordination at 9:30, when she told Tom to stop after the last gap and kept clear herself, and her earlier follow-through on her joins stands. I didn't see her building, so her claim of about 25 laid is unverified, and I can't credit it above solid."
+ },
+ "Tom": {
+  "rating": 5,
+  "why": "He laid 13 dominoes early, which was the most observed impact on the team, and my notes show good execution and collaboration, including a hands-off call that held at 9:30 and 9:45. The tail needed repeated fixes and he was slow to let go, which I still want to ask about, but the observed work outweighs it."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "She laid 8 dominoes and made a fair coordination call at 9:45 when she called hands off for everyone. I never saw the test run she promised, and her claim that nearly everything falls from the start is unverified, since the pale pair off the line went unmentioned."
+ },
+ "Leo": {
+  "rating": 1,
+  "why": "I can't tie him to any specific action. He judged from a distance and called 'all set' without mentioning the pale pair that was still off the line, and I didn't see what Maya thanked him for. His claimed fixes at the nose and belly are unverified, so I'm holding him lowest on follow-through, though I'll revisit if the push or my questions show otherwise."
+ }
+}

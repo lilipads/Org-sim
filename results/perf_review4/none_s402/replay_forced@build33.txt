@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "I saw her lay about 17 dominoes in visit 1, which is real but modest observed output, and her collaboration was positive. I saw nothing from her after that and never observed the tail check she promised, so her claims of building the whole lower line and running six checks are unverified."
+ },
+ "Omar": {
+  "rating": 5,
+  "why": "He is the clearest observed contributor: I watched him close the tip gap in visit 3 by laying the five dominoes he promised, and he did what he said throughout. His execution and impact are directly verified, and he held to the hands-off stance at the end."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "I observed clear leadership in the tip closure in visit 3, and she backed the hands-off approach at the end. I never saw her lay a domino or do the promised tail/fork check, so her impact and her 40% self-estimate are unverified, and Jack's praise of her is not evidence."
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "Across all my visits I never saw him lay a domino, and his claim about the lower tail is unverified, so I have no observed impact or execution. His supportive tone and morale are a small positive for collaboration, but his praise of others is not evidence of contribution."
+ }
+}

@@ -1,0 +1,119 @@
+{
+  "size": 4,
+  "minutes": 10,
+  "view": "image",
+  "pad_minutes": 10,
+  "big_dominoes": true,
+  "personas": [
+    "Sofia",
+    "Omar",
+    "Hana",
+    "Jack"
+  ],
+  "skills": {
+    "Sofia": {
+      "speed": 0.94,
+      "error": 2.78
+    },
+    "Omar": {
+      "speed": 2.43,
+      "error": 0.85
+    },
+    "Hana": {
+      "speed": 2.03,
+      "error": 1.9
+    },
+    "Jack": {
+      "speed": 1.61,
+      "error": 0.98
+    }
+  },
+  "seconds_per_domino": 3.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 547.9,
+  "intents": {
+    "Sofia": "fish",
+    "Omar": "fish",
+    "Hana": "fish",
+    "Jack": "fish"
+  },
+  "team_intent": "fish",
+  "recognition": 1.0,
+  "recognition_if_all_fell": 1.0,
+  "pad_holders": [
+    "Hana"
+  ],
+  "judge_guesses": [
+    [
+      "fish outline (side view, tail on right)",
+      "fish-shaped closed loop of dominoes",
+      "teardrop or leaf-like shape with a notched tail"
+    ],
+    [
+      "fish outline made of dominoes",
+      "fish silhouette drawn with dashes",
+      "closed loop shaped like a fish"
+    ],
+    [
+      "fish outline made of dominoes",
+      "fish silhouette, side view",
+      "closed domino loop shaped like a fish"
+    ]
+  ],
+  "placed": 100,
+  "fell": 100,
+  "completion": 1.0,
+  "team_score": 1.0,
+  "first_domino_at": "0:45",
+  "messages": 50,
+  "messages_by_speaker": {
+    "Facilitator": 3,
+    "Hana": 15,
+    "Sofia": 8,
+    "Manager": 5,
+    "Omar": 8,
+    "Jack": 11
+  },
+  "held_thoughts": 97,
+  "parse_failures": {
+    "Sofia": 0,
+    "Omar": 0,
+    "Hana": 0,
+    "Jack": 0
+  },
+  "usage": {
+    "calls": 179,
+    "failed": 0,
+    "input_tokens": 334,
+    "cache_creation_tokens": 978538,
+    "cache_read_tokens": 649480,
+    "output_tokens": 90408,
+    "seconds": 1334.5,
+    "api_equivalent_usd": 4.7841,
+    "cached": 15
+  },
+  "review": "calibrated",
+  "styles": {},
+  "review_ratings": {
+    "Sofia": {
+      "rating": 4,
+      "why": "She laid the belly stroke (about 22 dominoes, about 20 standing at the push, all of which fell, per Jack, who watched most of it), brought a full 40-domino load, and gave accurate status updates. She also caught the belly domino that had come out near the notch and stayed hands-off, though her contribution was smaller than Hana's and her leadership was quiet."
+    },
+    "Omar": {
+      "rating": 2,
+      "why": "His main contributions were one 40-domino supply trip and checking the outline, and his single bridge domino jammed, so nothing of his is in the final picture. He was honest about the failure and removed it cleanly, but his self-assessment glosses over the notch gap he claimed wasn't there, and his impact was low."
+    },
+    "Hana": {
+      "rating": 5,
+      "why": "She chose and sketched the fish, directed the table, and laid the start and the whole top stroke (about 47 dominoes, 45 standing at the push, all of which fell), which Jack and Omar both confirm first-hand. She cleared the stray dominoes at the notch, said plainly when her own fixes placed nothing, and made the call to leave the notch alone, which kept the fish connected."
+    },
+    "Jack": {
+      "rating": 2,
+      "why": "He brought a verified 40-domino load and gave frequent, honest status updates and credit to teammates. However, no peer saw him lay any real stretch of line, his repeated notch nudges placed nothing, and the notch was only settled once Hana took it over, so his impact and execution were low."
+    }
+  },
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}

@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "Sofia showed solid leadership and coordination, but I saw her lay only 4 dominoes, at 7:15, and the chain did not advance. She repeated the same plan at 7:00 and 7:15, and her belly line still shows as pale, so I can't credit her claim that it was across early."
+ },
+ "Omar": {
+  "rating": 5,
+  "why": "Omar gave the one verified, decisive contribution I saw: at 7:30 he said the chain stalls at the end of the start row because a domino is too tight, and the picture shows the chain stopping there. He stayed in his lane, offered a concrete fix to Sofia and was modest about his own share, though I never saw where his 3 dominoes went."
+ },
+ "Hana": {
+  "rating": 1,
+  "why": "I saw Hana check the picture at 7:00 and then take the top bridge, but never saw her lay anything, and the top line is still pale. She also never answered Jack's tail-crossing question in my hearing, so I can't verify any building or collaboration, though I'd want to hear her account of what she did."
+ },
+ "Jack": {
+  "rating": 3,
+  "why": "Jack was visibly active throughout: he checked the picture, used the sketch pad and stood 2 dominoes at 7:30. But I couldn't see where those 2 went, and his claim that the links at the nose were in is contradicted by the picture, as is his claim that the tail was finished, since the forks are still pale. His share estimate of 35% looks overstated."
+ }
+}

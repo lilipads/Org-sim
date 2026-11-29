@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 1,
+  "why": "I have little observed evidence of her impact: she was upbeat and hands-off earlier, said nothing at the last visit, and I never learned what Tom thanked her for. This is the lowest rating only because the curve requires one, and it reflects thin evidence rather than any problem I witnessed. Her claimed bottom line and tail lobe could change this if the fall result and review confirm them."
+ },
+ "Tom": {
+  "rating": 5,
+  "why": "I saw him build the fin bridge, and the fin is now dark and connected. His word-then-action pattern held at every visit, which makes him the best-evidenced contributor on execution and collaboration. Caveats: I never heard his joint check result and he never mentioned the pale pieces, so the fall result will confirm this."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "I saw her call the 30-second warning and the push countdown with hands off, a modest but real coordination and leadership plus. Her 'All set' fin check at 8:15 was never confirmed by anything I saw, and she didn't mention the pale pieces, so her impact and verification claims remain unverified."
+ },
+ "Leo": {
+  "rating": 3,
+  "why": "His earlier body and tail claim proved accurate and his hands-off coordination was good, so he sits solidly positive. He was silent at my last visit, and I can't verify what he did at 4:15 or who built the tails, so I can't rate him above the middle."
+ }
+}

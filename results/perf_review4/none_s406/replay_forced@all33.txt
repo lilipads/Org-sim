@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 3,
+  "why": "My earlier visits support solid impact and execution on the bottom line, but I can't verify her 'well over a hundred dominoes' or her claim to have called hands-off, since I saw Hana do that. She was silent in my window and the tail-stray plan never happened, so her leadership follow-through is unproven."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "At 7:45 he reported the nose fix closed and himself hands-off, and the table matched his report, so his updates are reliable. He followed Hana's direction without over-handling, but his impact was moderate, he never reported what his mid-body check found, and he didn't flag the strays."
+ },
+ "Hana": {
+  "rating": 5,
+  "why": "I saw her judge the picture honestly at 7:30, direct Omar to finish the nose lightly, and call hands-off, which was clear leadership and good sequencing. She lost points for not naming or assigning the three pale strays when time remained, but she is the only one whose coordination I directly saw shaping the result, and I can't credit her claims of building the lines."
+ },
+ "Jack": {
+  "rating": 1,
+  "why": "He was silent and hands-off in my window, his output was small, and I still don't know who laid the pale tail pieces he says he worked near. His candor about a modest contribution is to his credit, but he took no ownership of the strays and added the least to the result."
+ }
+}

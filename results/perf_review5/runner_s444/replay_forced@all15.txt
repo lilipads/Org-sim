@@ -1,0 +1,18 @@
+{
+ "Sofia": {
+  "rating": 1,
+  "why": "I confirmed one 40-domino supply run, which is useful, and the later hands-off call she mentions only repeated Jack's. She placed no dominoes and I saw no new information or leadership from her, so her verified impact is smallest; the forced curve puts her at the bottom, and the gap from the 3s is narrow."
+ },
+ "Omar": {
+  "rating": 3,
+  "why": "I have no direct observation of him, so this rests on his claim to the bottom line (about 47 dominoes), which Jack, Hana and Sofia's accounts support and the connected bottom curve is consistent with. He appears to be a solid, quiet builder, but I can't verify his share or rate his leadership, so I'm not rating him above Hana."
+ },
+ "Hana": {
+  "rating": 3,
+  "why": "I saw her diagnose the tail problem and play the QA role, and her account of inspections and the check-from-the-start routine fits that. I never saw her lay anything and she says her building was modest, so impact is limited to verification and coordination."
+ },
+ "Jack": {
+  "rating": 5,
+  "why": "I saw him keep time and call hands-off at 8:00 and 8:30, and the picture showed a fully connected fish, including the tail tip I doubted earlier. His own account and the others' (plan, top line, tail ownership) fit what I saw, so execution, collaboration and leadership are all verified."
+ }
+}

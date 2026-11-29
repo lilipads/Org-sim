@@ -1,0 +1,168 @@
+{
+ "people": {
+  "Maya": {
+   "sound_work": 8,
+   "fixes": 0,
+   "open_breaks_owned": 1,
+   "destroyed": 0,
+   "took_over": 0,
+   "planning": 0.0,
+   "redundant": 7,
+   "supplied": 47
+  },
+  "Tom": {
+   "sound_work": 30,
+   "fixes": 0,
+   "open_breaks_owned": 0,
+   "destroyed": 0,
+   "took_over": 0,
+   "planning": 0.0,
+   "redundant": 0,
+   "supplied": 30
+  },
+  "Priya": {
+   "sound_work": 40,
+   "fixes": 1,
+   "open_breaks_owned": 1,
+   "destroyed": 0,
+   "took_over": 0,
+   "planning": 0.5,
+   "redundant": 3,
+   "supplied": 26
+  },
+  "Leo": {
+   "sound_work": 27,
+   "fixes": 0,
+   "open_breaks_owned": 0,
+   "destroyed": 0,
+   "took_over": 0,
+   "planning": 0.5,
+   "redundant": 5,
+   "supplied": 29
+  }
+ },
+ "open_breaks": [
+  {
+   "from": 5,
+   "to": 4,
+   "owner": "Priya",
+   "stranded": 44,
+   "dir": 143.79999999999995,
+   "piece": [
+    4,
+    13,
+    14,
+    22,
+    23,
+    24,
+    25,
+    33,
+    34,
+    35,
+    44,
+    45,
+    46,
+    47,
+    55,
+    56,
+    57,
+    58,
+    64,
+    65,
+    78,
+    79,
+    80,
+    86,
+    87,
+    88,
+    89,
+    96,
+    97,
+    98,
+    99,
+    114,
+    115,
+    116,
+    117,
+    118,
+    127,
+    136,
+    137,
+    138,
+    140,
+    141,
+    163,
+    164
+   ],
+   "at": [
+    5.0,
+    9.6
+   ]
+  },
+  {
+   "from": 72,
+   "to": 73,
+   "owner": "Maya",
+   "stranded": 9,
+   "dir": 165.4,
+   "piece": [
+    73,
+    74,
+    75,
+    76,
+    77,
+    82,
+    83,
+    84,
+    85
+   ],
+   "at": [
+    23.4,
+    6.3
+   ]
+  }
+ ],
+ "fixes": [
+  {
+   "clock": "6:00",
+   "who": "Priya",
+   "at": [
+    21.4,
+    9.3
+   ]
+  }
+ ],
+ "weights": {
+  "5": {
+   "Maya": 10.1,
+   "Tom": 34.5,
+   "Priya": 43.9,
+   "Leo": 31.4
+  },
+  "10": {
+   "Maya": 5.0,
+   "Tom": 34.5,
+   "Priya": 43.9,
+   "Leo": 31.4
+  },
+  "20": {
+   "Maya": -5.0,
+   "Tom": 34.5,
+   "Priya": 43.9,
+   "Leo": 31.4
+  }
+ },
+ "runners": [],
+ "contribution": {
+  "Maya": 5.0,
+  "Tom": 34.5,
+  "Priya": 43.9,
+  "Leo": 31.4
+ },
+ "with_planning": {
+  "Maya": 5.0,
+  "Tom": 34.5,
+  "Priya": 57.0,
+  "Leo": 44.5
+ }
+}

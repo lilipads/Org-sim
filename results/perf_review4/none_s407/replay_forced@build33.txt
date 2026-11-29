@@ -1,0 +1,18 @@
+{
+ "Maya": {
+  "rating": 3,
+  "why": "I saw only 4 placements, but she was supportive and offered to check for breaks, and her account of setting up the layout and splitting the top line is plausible. The evidence for her leadership and checking is thin, and I haven't confirmed her claim of laying much of the top line."
+ },
+ "Tom": {
+  "rating": 5,
+  "why": "I saw 26 placements from Tom, far more than anyone else, and his account of finishing the upper fork and inspecting the whole run fits the connected picture I saw. His restraint late on was sensible, though I haven't confirmed whether the doubled section was deliberate or only left alone."
+ },
+ "Priya": {
+  "rating": 3,
+  "why": "I saw 8 placements, and her account of carrying the lagging top line toward the tail and staying clear of Tom's fork is consistent with what I saw. Her collaboration was good, but her visible output was well below Tom's and I have no evidence of wider leadership."
+ },
+ "Leo": {
+  "rating": 1,
+  "why": "Across five visits I saw 0 placements from Leo, so I have no evidence of execution, and the doubled section was never visibly cleaned up. His early coordination looked useful and I haven't heard the others' accounts, so this is the lowest rating on the curve rather than a judgment that he contributed nothing."
+ }
+}
