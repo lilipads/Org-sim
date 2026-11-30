@@ -20,7 +20,7 @@ for c in "$@"; do
   esac
   mkdir -p $d
   python3 experiments/pilot_live.py --view image --big --model sonnet --seed $s $F --goal elaborate --supply 0 \
-    --out $d > $d/console.txt 2>&1 &
+    --preset-sketch results/elaborate/design/octopus.json --preset-animal octopus --out $d > $d/console.txt 2>&1 &
 done
 wait
 for c in "$@"; do
