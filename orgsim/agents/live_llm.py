@@ -9,6 +9,8 @@ from __future__ import annotations
 from ..live import Decision, LiveAgentBase
 from .llm import MODEL, CallLog, call_model, parse_json
 
+UNLIMITED = 10 ** 6         # a supply this large is shown to players as unlimited
+
 RULES_V2 = """THE ACTIVITY: DOMINO ART
 You're at a team offsite, sitting at a table with {n_others} colleagues. The table's job: build a
 picture of an ANIMAL out of dominoes, in {minutes} minutes. Your table decides which animal and how
@@ -203,7 +205,7 @@ class LiveLLMAgent(LiveAgentBase):
             star = "* " if m.get("new") else "  "
             pointing = f", pointing at {m['pointing']}" if m.get("pointing") else ""
             convo.append(f"{star}[{m['clock']}] {m['speaker']} (to {fmt_to(m['to'])}{pointing}): {m['text']}")
-        sup = ", ".join(f"{k}: {v}" for k, v in obs["supply"].items())
+        sup = ", ".join(f"{k}: {v if v < UNLIMITED else 'as many as you want'}" for k, v in obs["supply"].items())
         mins_left = obs["remaining"] / 60
         return "\n".join([
             f"Time: {obs['clock']} into the activity, {mins_left:.1f} minutes left.",

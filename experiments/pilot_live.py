@@ -68,7 +68,8 @@ def main():
                     help="peers read data on the value of fetching for the shared bin before rating")
     ap.add_argument("--goal", choices=["recognise", "elaborate"], default="recognise",
                     help="elaborate: score = recognition x how elaborate the fallen picture is (judge panel)")
-    ap.add_argument("--supply", type=int, default=None, help="dominoes available to the table (default 250)")
+    ap.add_argument("--supply", type=int, default=None,
+                    help="dominoes available to the table (default 250; 0 = unlimited)")
     ap.add_argument("--ambition", action="store_true",
                     help="score = recognition x ambition x uniqueness against the other tables in the round")
     ap.add_argument("--manager-share", type=float, default=None,
@@ -115,7 +116,8 @@ def main():
         W, H, supply = 60, 40, 250
         phys = Physics()
         freehand = 0.3
-    supply = args.supply or supply
+    from orgsim.agents.live_llm import UNLIMITED
+    supply = (UNLIMITED if args.supply == 0 else args.supply) if args.supply is not None else supply
     world = table_world("table", W, H, supply, phys)
     if args.pad_minutes is None:
         args.pad_minutes = args.minutes
@@ -235,6 +237,9 @@ def main():
                 "To fetch: \"fetch\": {\"n\": how many, \"for\": \"me\" or \"bin\"}.\n\nTHE TABLE\n"), 1)
         if args.leisure:
             rules = rules.replace("THE TABLE\n", reviewmod.LEISURE_RULES + "THE TABLE\n", 1)
+        if supply >= UNLIMITED:
+            rules = rules.replace(f"- There are {supply} dominoes for the whole table.",
+                                  "- There are as many dominoes as you want: the supply never runs out.", 1)
         if args.goal == "elaborate":
             rules = rules.replace("The table succeeds if the judge recognizes your animal.", (
                 "Your table's score has two parts, multiplied: whether the judge recognizes your animal, and how\n"
