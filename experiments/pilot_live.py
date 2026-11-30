@@ -68,6 +68,9 @@ def main():
                     help="peers read data on the value of fetching for the shared bin before rating")
     ap.add_argument("--goal", choices=["recognise", "elaborate"], default="recognise",
                     help="elaborate: score = recognition x how elaborate the fallen picture is (judge panel)")
+    ap.add_argument("--preset-sketch", default=None,
+                    help="a JSON file of strokes: the design is fixed and on the pad from the start (locked)")
+    ap.add_argument("--preset-animal", default=None, help="the animal the preset sketch shows (what judges should see)")
     ap.add_argument("--supply", type=int, default=None,
                     help="dominoes available to the table (default 250; 0 = unlimited)")
     ap.add_argument("--ambition", action="store_true",
@@ -117,6 +120,7 @@ def main():
         phys = Physics()
         freehand = 0.3
     from orgsim.agents.live_llm import UNLIMITED
+    preset = json.load(open(args.preset_sketch)) if args.preset_sketch else None
     supply = (UNLIMITED if args.supply == 0 else args.supply) if args.supply is not None else supply
     world = table_world("table", W, H, supply, phys)
     if args.pad_minutes is None:
@@ -140,6 +144,7 @@ def main():
                      scratchpad_until=args.pad_minutes * 60 if args.pad_minutes > 0 else None,
                      freehand_sigma=freehand, show_reach=(args.view == "image"), pad_only=not args.free_hand,
                      view_dir=tempfile.mkdtemp(prefix="views_") if args.view == "image" else None)
+    cfg.preset_sketch = preset
     # the client: who the picture is for, and what each person privately knows about them
     from orgsim import client as clientmod
     profile = clientmod.profile_for(args.seed, args.client) if args.client != "none" else None
@@ -237,6 +242,11 @@ def main():
                 "To fetch: \"fetch\": {\"n\": how many, \"for\": \"me\" or \"bin\"}.\n\nTHE TABLE\n"), 1)
         if args.leisure:
             rules = rules.replace("THE TABLE\n", reviewmod.LEISURE_RULES + "THE TABLE\n", 1)
+        if preset:
+            rules = rules.replace("Your table decides which animal and how\nto draw it.", (
+                f"The animal and the design are already chosen: {'an' if args.preset_animal[0] in 'aeiou' else 'a'} "
+                f"{args.preset_animal.upper()},\ndrawn on the scratch pad as numbered strokes. The design is fixed: "
+                "nobody can draw on the pad or\nwipe it, so don't spend time debating it. Your job is to build it."), 1)
         if supply >= UNLIMITED:
             rules = rules.replace(f"- There are {supply} dominoes for the whole table.",
                                   "- There are as many dominoes as you want: the supply never runs out.", 1)
@@ -326,6 +336,9 @@ def main():
                 agents[-1].eval_line += reviewmod.STAKES_LINE
         agents[-1].cache_salt = f"seed{args.seed}"
     game = LiveGame(world, agents, cfg, checker=checker)
+    if preset:
+        game.log["scratchpad"]["preset"] = preset
+        game.log["scratchpad"]["final"] = preset
     t0 = time.time()
 
     def run_reviews():
@@ -450,6 +463,8 @@ def main():
             agents)))
     vals = [v for v in intents.values() if v]
     intent = max(set(vals), key=vals.count) if vals else ""
+    if preset:
+        intent = args.preset_animal                  # what the fixed design shows, whatever players say
     reviews = None
     if args.review:
         reviews = run_reviews()

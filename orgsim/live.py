@@ -83,6 +83,7 @@ class LiveConfig:
     fetch_per: float = 0.5           # ...plus this much per domino carried (bulk is cheaper per piece)
     carry_max: int = 40              # most you can carry in one trip
     tray_max: int = 12               # your own tray holds this many (the shared bin has no limit)
+    preset_sketch: list | None = None   # the design is fixed: these strokes are on the pad from the start, locked
     seams: bool = False              # a stroke that begins on another line stops a hand's width short of it;
                                      # joining two lines is a separate job (connect / fix)
 
@@ -158,7 +159,7 @@ class LiveGame:
         self.markers: dict = {}                     # name -> (x, y, t, description)
         self.pad_exists = cfg.scratchpad_until is not None
         self.pad_holder: str | None = None
-        self.pad_strokes: list = []
+        self.pad_strokes: list = list(cfg.preset_sketch or [])
         self._start_claimed = False
         self.decided: str | None = None             # dictator's call
         self.aligned: dict = {}                     # consensus: name -> animal
@@ -691,7 +692,9 @@ class LiveGame:
         names = list(decisions)
         self.rng.shuffle(names)
         h = self.pad_holder                     # 1. the holder draws
-        if h and h in decisions and (decisions[h].sketch or decisions[h].sketch_clear):
+        if h and h in decisions and (decisions[h].sketch or decisions[h].sketch_clear) and self.cfg.preset_sketch:
+            self.inbox[h].append("The design on the pad is fixed: nobody can draw on it or wipe it.")
+        elif h and h in decisions and (decisions[h].sketch or decisions[h].sketch_clear):
             d = decisions[h]
             if d.sketch_clear:
                 self.pad_strokes = []

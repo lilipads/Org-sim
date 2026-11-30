@@ -1,6 +1,7 @@
 #!/bin/bash
 # Elaborateness study: what does it take to build the most elaborate picture? Score = recognition x how elaborate
-# the fallen picture is (three judges). Unlimited dominoes.
+# the fallen picture is (three judges). Unlimited dominoes. Every table builds the same fixed design (an octopus,
+# results/elaborate/design), so the conditions differ only in people and time.
 # Usage: results/elaborate/run.sh <seed> <condition> [<condition> ...]   (runs the conditions in parallel)
 # Conditions: t4m10 (4 people, 10 min)  t4m20 (4 people, 20 min)  t8m10 (8 people, 10 min)  t8m20
 cd "$(dirname "$0")/../.."
