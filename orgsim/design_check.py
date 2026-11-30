@@ -203,6 +203,67 @@ def ambition_panel(png: str, log: CallLog | None, n: int = 3) -> dict:
     return {"ratings": rs, "ambition": round(sum(r["score"] for r in rs) / len(rs) / 10, 3)}
 
 
+ELABORATE_SYSTEM = ("You are a judge at a team activity where tables build pictures of animals out of dominoes. You rate "
+                    "how elaborate a picture is. Be honest and use the whole scale.")
+ELABORATE_PROMPT = ("Use the Read tool to look at the image file picture.png in the current folder. It is a picture made "
+                    "of fallen dominoes, seen from above: every line is a row of dominoes, outline only, with no shading "
+                    "or fill. Rate how elaborate the picture is, judging only what you can see: how much picture there "
+                    "is, how many distinct features it has (each separate part, such as a leg, ear, horn, fin, tail, "
+                    "eye, mouth, wing or pattern line), how much detail there is inside the outline, and how cleanly it "
+                    "is drawn. Which animal it is doesn't matter, only how much picture there is and how well it is "
+                    "drawn. 1 = a single plain outline with no features; 3 = an outline with one or two simple "
+                    "features; 5 = an outline with several distinct features; 7 = a large picture with many distinct "
+                    "features and some detail inside; 10 = a large, intricate picture with many features and plenty of "
+                    "detail inside, cleanly drawn. Reply with JSON only: "
+                    '{"features": ["each distinct feature you can see"], "score": 1-10, "why": "one short sentence"}')
+
+
+def elaborate_panel(png: str, log: CallLog | None, n: int = 3, model: str | None = None) -> dict:
+    """How elaborate the fallen picture is: mean of n judges, 0-1, plus the features each judge listed."""
+    from concurrent.futures import ThreadPoolExecutor
+    dig = _digest(png)
+    kw = {"model": model} if model else {}
+
+    def one(k):
+        def go(d):
+            return call_model(ELABORATE_SYSTEM, ELABORATE_PROMPT, log, f"elaborate{k + 1}", tools="Read", cwd=d,
+                              cache_salt=f"elaborate-v1-{k + 1}", cache_extra=dig, **kw)
+        out = parse_json(_with_picture(png, go)) or {}
+        try:
+            sc = max(1.0, min(10.0, float(out.get("score"))))
+        except (TypeError, ValueError):
+            sc = None
+        feats = out.get("features") if isinstance(out.get("features"), list) else []
+        return {"score": sc, "features": [str(f) for f in feats][:40], "why": str(out.get("why") or "")}
+    with ThreadPoolExecutor(n) as ex:
+        rs = list(ex.map(one, range(n)))
+    got = [r["score"] for r in rs if r["score"] is not None]
+    return {"ratings": rs, "elaborate": round(sum(got) / len(got) / 10, 3) if got else None,
+            "features": round(sum(len(r["features"]) for r in rs) / len(rs), 1)}
+
+
+def structure_stats(world, fallen: set) -> dict:
+    """Rough objective measures of the fallen picture: size, how far it spreads, line ends and branch points.
+    Two fallen dominoes are neighbours if their centres are within 0.8 units (laying spacing is about 0.5)."""
+    pts = [(d.x, d.y) for i, d in world.dominoes.items() if i in fallen]
+    if not pts:
+        return {"fell": 0, "ends": 0, "branches": 0, "spread": 0.0}
+    cell: dict = {}
+    for k, (x, y) in enumerate(pts):
+        cell.setdefault((int(x // 0.8), int(y // 0.8)), []).append(k)
+    deg = [0] * len(pts)
+    for k, (x, y) in enumerate(pts):
+        cx, cy = int(x // 0.8), int(y // 0.8)
+        for dx in (-1, 0, 1):
+            for dy in (-1, 0, 1):
+                for j in cell.get((cx + dx, cy + dy), []):
+                    if j != k and math.dist(pts[k], pts[j]) <= 0.8:
+                        deg[k] += 1
+    xs, ys = [p[0] for p in pts], [p[1] for p in pts]
+    return {"fell": len(pts), "ends": sum(1 for v in deg if v <= 1), "branches": sum(1 for v in deg if v >= 3),
+            "spread": round((max(xs) - min(xs)) * (max(ys) - min(ys)), 1)}
+
+
 def aesthetics_panel(png: str, log: CallLog | None, n: int = 3) -> dict:
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(n) as ex:

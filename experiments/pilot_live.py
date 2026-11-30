@@ -66,6 +66,9 @@ def main():
                     help="low: visits a fifth of the time and no close look at the table")
     ap.add_argument("--peer-briefing", action="store_true",
                     help="peers read data on the value of fetching for the shared bin before rating")
+    ap.add_argument("--goal", choices=["recognise", "elaborate"], default="recognise",
+                    help="elaborate: score = recognition x how elaborate the fallen picture is (judge panel)")
+    ap.add_argument("--supply", type=int, default=None, help="dominoes available to the table (default 250)")
     ap.add_argument("--ambition", action="store_true",
                     help="score = recognition x ambition x uniqueness against the other tables in the round")
     ap.add_argument("--manager-share", type=float, default=None,
@@ -112,6 +115,7 @@ def main():
         W, H, supply = 60, 40, 250
         phys = Physics()
         freehand = 0.3
+    supply = args.supply or supply
     world = table_world("table", W, H, supply, phys)
     if args.pad_minutes is None:
         args.pad_minutes = args.minutes
@@ -231,6 +235,17 @@ def main():
                 "To fetch: \"fetch\": {\"n\": how many, \"for\": \"me\" or \"bin\"}.\n\nTHE TABLE\n"), 1)
         if args.leisure:
             rules = rules.replace("THE TABLE\n", reviewmod.LEISURE_RULES + "THE TABLE\n", 1)
+        if args.goal == "elaborate":
+            rules = rules.replace("The table succeeds if the judge recognizes your animal.", (
+                "Your table's score has two parts, multiplied: whether the judge recognizes your animal, and how\n"
+                "elaborate the fallen picture is: how much picture there is, how many distinct features it has (legs,\n"
+                "ears, horns, fins, eyes, wings, pattern lines...), how much detail there is inside the outline, and\n"
+                "how cleanly it is drawn. A plain outline scores low even if it is recognized. Only what falls counts."), 1)
+            rules = rules.replace(
+                "The judge sees only the outline that falls, so pick an animal whose outline alone says what it is,\n"
+                "and draw the one or two features that make it unmistakable, big and clear.",
+                "The judge sees only what falls, so every feature has to join the run; a break near the start\n"
+                "leaves everything after it standing and invisible.", 1)
         if args.ambition:
             rules = rules.replace("The judge sees only the outline that falls,", (
                 "Several tables at the offsite are doing this at once. Judges score three things, multiplied: whether "
@@ -513,6 +528,14 @@ def main():
             "notes_surfaced": clientmod.notes_surfaced(profile, notes, game.log, calls),
         })
     dec = game.log.get("decision") or {}
+    if args.goal == "elaborate":
+        from orgsim.design_check import elaborate_panel, structure_stats
+        el = elaborate_panel(png, calls, model="sonnet")
+        fallen = {d.id for d in game.pushed_world.dominoes.values() if d.state == "down" and d.down_cause == "push"}
+        summary.update({"goal": "elaborate", "elaborate": el["elaborate"], "elaborate_ratings": el["ratings"],
+                        "features_seen": el["features"], "structure": structure_stats(game.pushed_world, fallen),
+                        "supply": supply,
+                        "team_score": round(judging["recognition"] * (el["elaborate"] or 0), 3)})
     if args.ambition:
         from orgsim.design_check import ambition_panel
         amb = ambition_panel(png, calls)

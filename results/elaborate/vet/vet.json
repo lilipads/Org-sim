@@ -1,0 +1,300 @@
+[
+ {
+  "name": "results/staffing_sonnet/t1_s101",
+  "png": "results/staffing_sonnet/t1_s101/judge.png",
+  "animal": "fish",
+  "fell": 0,
+  "ends": 0,
+  "branches": 0,
+  "spread": 0.0,
+  "elaborate": 0.1,
+  "scores": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "features": 0.0,
+  "why": "The image is a blank off-white background with no visible dominoes, outline or features."
+ },
+ {
+  "name": "results/perf_review4/team_s404",
+  "png": "results/perf_review4/team_s404/judge.png",
+  "animal": "fish",
+  "fell": 13,
+  "ends": 3,
+  "branches": 7,
+  "spread": 3.4,
+  "elaborate": 0.1,
+  "scores": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "features": 2.0,
+  "why": "The picture is only a couple of small, loose strokes with no closed outline, no recognizable shape and no interior detail."
+ },
+ {
+  "name": "results/staffing_sonnet/t1_s102",
+  "png": "results/staffing_sonnet/t1_s102/judge.png",
+  "animal": "fish",
+  "fell": 60,
+  "ends": 4,
+  "branches": 7,
+  "spread": 155.6,
+  "elaborate": 0.2,
+  "scores": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "features": 4.7,
+  "why": "It is a single open, unfinished curve with a forked tail and a small head tip, with no closed outline and no interior detail."
+ },
+ {
+  "name": "results/staffing_sonnet/t10_s106",
+  "png": "results/staffing_sonnet/t10_s106/judge.png",
+  "animal": "fish",
+  "fell": 98,
+  "ends": 2,
+  "branches": 32,
+  "spread": 206.8,
+  "elaborate": 0.2,
+  "scores": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "features": 4.0,
+  "why": "It is mostly one oval outline with a tail line and a small, messy cluster at one end, with no detail inside."
+ },
+ {
+  "name": "results/perf_review6/manager_early_s462",
+  "png": "results/perf_review6/manager_early_s462/judge.png",
+  "animal": "fish",
+  "fell": 101,
+  "ends": 4,
+  "branches": 57,
+  "spread": 258.6,
+  "elaborate": 0.2,
+  "scores": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "features": 4.0,
+  "why": "It is a sparse, incomplete curved line with a curl at one end and a couple of short stubs, so it has no closed outline and no interior detail."
+ },
+ {
+  "name": "results/perf_review4/team_s402",
+  "png": "results/perf_review4/team_s402/judge.png",
+  "animal": "fish",
+  "fell": 105,
+  "ends": 3,
+  "branches": 4,
+  "spread": 249.7,
+  "elaborate": 0.2,
+  "scores": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "features": 3.0,
+  "why": "It is a single mostly plain body outline with a rough tail fragment and no interior detail, eye, or fins."
+ },
+ {
+  "name": "results/perf_review4/none_s404",
+  "png": "results/perf_review4/none_s404/judge.png",
+  "animal": "fish",
+  "fell": 108,
+  "ends": 2,
+  "branches": 7,
+  "spread": 207.4,
+  "elaborate": 0.267,
+  "scores": [
+   3.0,
+   3.0,
+   2.0
+  ],
+  "features": 3.0,
+  "why": "It is a single fish outline with a tail loop and a small mouth line, and it has no eye, fins or detail inside."
+ },
+ {
+  "name": "results/perf_review4/team_s406",
+  "png": "results/perf_review4/team_s406/judge.png",
+  "animal": "fish",
+  "fell": 110,
+  "ends": 1,
+  "branches": 27,
+  "spread": 204.6,
+  "elaborate": 0.2,
+  "scores": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "features": 3.3,
+  "why": "It is a single plain closed outline with only a slight narrowing toward one end, and it has no interior detail or separate features."
+ },
+ {
+  "name": "results/staffing_sonnet/t4_s102",
+  "png": "results/staffing_sonnet/t4_s102/judge.png",
+  "animal": "fish",
+  "fell": 112,
+  "ends": 4,
+  "branches": 29,
+  "spread": 208.7,
+  "elaborate": 0.3,
+  "scores": [
+   3.0,
+   3.0,
+   3.0
+  ],
+  "features": 5.0,
+  "why": "A simple fish outline with a few tail lines, no interior detail, and messy crossings where the tail meets the body."
+ },
+ {
+  "name": "results/perf_review4/none_s402",
+  "png": "results/perf_review4/none_s402/judge.png",
+  "animal": "fish",
+  "fell": 118,
+  "ends": 3,
+  "branches": 5,
+  "spread": 241.4,
+  "elaborate": 0.233,
+  "scores": [
+   2.0,
+   2.0,
+   3.0
+  ],
+  "features": 2.3,
+  "why": "It is a single fish outline with a forked tail and nothing drawn inside, such as an eye, fins or scales, and the outline has a few small gaps and rough spots."
+ },
+ {
+  "name": "results/staffing_sonnet/t4_s107",
+  "png": "results/staffing_sonnet/t4_s107/judge.png",
+  "animal": "fish",
+  "fell": 120,
+  "ends": 2,
+  "branches": 8,
+  "spread": 253.0,
+  "elaborate": 0.267,
+  "scores": [
+   2.0,
+   3.0,
+   3.0
+  ],
+  "features": 2.0,
+  "why": "It is a simple fish outline with a tail and nothing inside, no eye, fins or pattern lines, and the dominoes are a bit ragged in places."
+ },
+ {
+  "name": "results/perf_review4/individual_s405",
+  "png": "results/perf_review4/individual_s405/judge.png",
+  "animal": "fish",
+  "fell": 123,
+  "ends": 2,
+  "branches": 42,
+  "spread": 271.6,
+  "elaborate": 0.267,
+  "scores": [
+   2.0,
+   3.0,
+   3.0
+  ],
+  "features": 2.7,
+  "why": "It is a simple fish outline with an open tail and nothing inside, and the mouth end is messy."
+ },
+ {
+  "name": "results/perf_review6/leisure1_s461",
+  "png": "results/perf_review6/leisure1_s461/judge.png",
+  "animal": "fish",
+  "fell": 126,
+  "ends": 1,
+  "branches": 12,
+  "spread": 247.3,
+  "elaborate": 0.233,
+  "scores": [
+   2.0,
+   3.0,
+   2.0
+  ],
+  "features": 3.0,
+  "why": "It is a simple fish outline with a tail and nothing inside, and the domino lines are slightly ragged."
+ },
+ {
+  "name": "results/perf_review4/none_s407",
+  "png": "results/perf_review4/none_s407/judge.png",
+  "animal": "fish",
+  "fell": 131,
+  "ends": 3,
+  "branches": 51,
+  "spread": 321.2,
+  "elaborate": 0.2,
+  "scores": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "features": 3.0,
+  "why": "It is a single open fish outline with a tail and no eye, fins or inner detail, and the line is a bit messy near the top."
+ },
+ {
+  "name": "experiments/designs/whale_good.png",
+  "png": "experiments/designs/whale_good.png",
+  "elaborate": 0.333,
+  "scores": [
+   3.0,
+   4.0,
+   3.0
+  ],
+  "features": 4.0,
+  "why": "It is a simple fish outline with a forked tail and two small fins, and it has no eye, mouth or interior detail."
+ },
+ {
+  "name": "experiments/designs/whale_kid_whale.png",
+  "png": "experiments/designs/whale_kid_whale.png",
+  "elaborate": 0.4,
+  "scores": [
+   4.0,
+   4.0,
+   4.0
+  ],
+  "features": 5.0,
+  "why": "A medium-sized whale outline with an eye, mouth, spout and forked tail, but with no detail inside the body and fairly simple, slightly rough lines."
+ },
+ {
+  "name": "experiments/designs/whale_overloaded.png",
+  "png": "experiments/designs/whale_overloaded.png",
+  "elaborate": 0.433,
+  "scores": [
+   5.0,
+   4.0,
+   4.0
+  ],
+  "features": 7.3,
+  "why": "A medium-sized fish outline with several distinct features (eye, mouth, dorsal fin, tail, lower fin, ray lines) but little interior detail and slightly uneven line joins."
+ },
+ {
+  "name": "experiments/designs/whale_plain_oval.png",
+  "png": "experiments/designs/whale_plain_oval.png",
+  "elaborate": 0.1,
+  "scores": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "features": 1.0,
+  "why": "It is just one plain closed outline with no internal details or extra features."
+ },
+ {
+  "name": "experiments/designs/whale_sharp_corners.png",
+  "png": "experiments/designs/whale_sharp_corners.png",
+  "elaborate": 0.3,
+  "scores": [
+   3.0,
+   3.0,
+   3.0
+  ],
+  "features": 4.3,
+  "why": "It is a single plain outline with two or three simple line features and no detail inside."
+ }
+]
