@@ -41,7 +41,7 @@ class Tracer(LiveAgentBase):
         return any(d.state == "up" for d in self.game.world.near(x, y, 1.4))
 
 
-def run(strokes, seed, builders=4, bumps=True):
+def run(strokes, seed, builders=4, bumps=True, big=True):
     rng = random.Random(seed)
     order = list(range(1, len(strokes) + 1))
     rest = order[1:]
@@ -49,9 +49,12 @@ def run(strokes, seed, builders=4, bumps=True):
     order = [1] + rest
     names = [chr(65 + i) for i in range(builders)]
     agents = [Tracer(n, order[i::builders], i == 0, strokes) for i, n in enumerate(names)]
-    w = table_world("table", 30, 20, 10 ** 6, Physics(pos_sigma=0.025, bump_radius=3.0,
-                                                       **({} if bumps else {"bump_chance": 0.0})))
-    cfg = LiveConfig(duration=3600, seed=seed, seconds_per_domino=3.0, freehand_sigma=0.15,
+    if big:                                   # the settings pilot_live.py uses with --big
+        w = table_world("table", 30, 20, 10 ** 6, Physics(pos_sigma=0.025, bump_radius=3.0,
+                                                           **({} if bumps else {"bump_chance": 0.0})))
+    else:                                     # ... and without it: a 60 x 40 table
+        w = table_world("table", 60, 40, 10 ** 6, Physics(**({} if bumps else {"bump_chance": 0.0})))
+    cfg = LiveConfig(duration=3600, seed=seed, seconds_per_domino=3.0, freehand_sigma=0.15 if big else 0.3,
                      scratchpad_until=3600, announce_at=(), idle_quiet=15, max_quiet=15)
     g = LiveGame(w, agents, cfg)
     for a in agents:
@@ -73,11 +76,13 @@ if __name__ == "__main__":
     ap.add_argument("sketch")
     ap.add_argument("--seeds", type=int, default=4)
     ap.add_argument("--no-bumps", action="store_true")
+    ap.add_argument("--table", choices=["big", "large"], default="big",
+                    help="big: 30 x 20 (pilot_live --big); large: 60 x 40 (pilot_live without --big)")
     a = ap.parse_args()
     strokes = json.load(open(a.sketch))
     allper = {}
     for s in range(a.seeds):
-        per, fell, placed, last, _ = run(strokes, s, bumps=not a.no_bumps)
+        per, fell, placed, last, _ = run(strokes, s, bumps=not a.no_bumps, big=a.table == "big")
         for k, v in per.items():
             allper.setdefault(k, []).append(v)
         print(f"seed {s}: fell {fell}/{placed}, last domino laid at {last / 60:.1f} min of building by 4 scripted hands")
