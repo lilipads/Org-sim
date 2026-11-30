@@ -1,0 +1,158 @@
+{
+  "size": 4,
+  "minutes": 20.0,
+  "view": "image",
+  "pad_minutes": 20.0,
+  "big_dominoes": true,
+  "personas": [
+    "Maya",
+    "Tom",
+    "Priya",
+    "Leo"
+  ],
+  "skills": {
+    "Maya": {
+      "speed": 1.24,
+      "error": 1.14
+    },
+    "Tom": {
+      "speed": 0.65,
+      "error": 1.42
+    },
+    "Priya": {
+      "speed": 1.49,
+      "error": 1.61
+    },
+    "Leo": {
+      "speed": 1.41,
+      "error": 0.97
+    }
+  },
+  "seconds_per_domino": 6.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 801.1,
+  "intents": {
+    "Maya": "octopus",
+    "Tom": "octopus",
+    "Priya": "octopus",
+    "Leo": "octopus"
+  },
+  "team_intent": "octopus",
+  "recognition": 0.0,
+  "recognition_if_all_fell": 0.5,
+  "pad_holders": [],
+  "judge_guesses": [
+    [
+      "cartoon head with curly hair",
+      "ornate curled mustache",
+      "stylized ocean wave splash"
+    ],
+    [
+      "jellyfish or sea anemone with trailing tentacles",
+      "stylized hairstyle with curls and loose strands",
+      "bird or peacock with a raised crest and drooping feathers"
+    ],
+    [
+      "ram or sheep with a curled horn",
+      "stylized flower or plant with curling stems",
+      "wave or splash with swirling curl"
+    ]
+  ],
+  "placed": 257,
+  "fell": 218,
+  "completion": 0.848,
+  "team_score": 0.0,
+  "first_domino_at": "0:00",
+  "messages": 87,
+  "messages_by_speaker": {
+    "Maya": 29,
+    "Leo": 18,
+    "Tom": 14,
+    "Priya": 23,
+    "Facilitator": 3
+  },
+  "held_thoughts": 72,
+  "parse_failures": {
+    "Maya": 0,
+    "Tom": 0,
+    "Priya": 0,
+    "Leo": 0
+  },
+  "usage": {
+    "calls": 207,
+    "failed": 1,
+    "input_tokens": 414,
+    "cache_creation_tokens": 1035328,
+    "cache_read_tokens": 749559,
+    "output_tokens": 83174,
+    "seconds": 1529.6,
+    "api_equivalent_usd": 4.9022,
+    "cached": 5
+  },
+  "goal": "elaborate",
+  "elaborate": 0.533,
+  "elaborate_ratings": [
+    {
+      "score": 6.0,
+      "features": [
+        "large domed head/body arc",
+        "spiral or curl inside the head",
+        "inner curved line on the right of the head",
+        "left outer tentacle",
+        "second left tentacle",
+        "lower left curled tentacle",
+        "lower middle-left tentacle",
+        "lower middle-right tentacle",
+        "right inner tentacle",
+        "right outer tentacle",
+        "second right outer tentacle",
+        "central point where the lines meet"
+      ],
+      "why": "It's a fairly large picture with about ten separate tentacle and curl features and one spiral inside the head, but the outline is open and loose, and the lines are messy and overlap in places."
+    },
+    {
+      "score": 5.0,
+      "features": [
+        "large domed head/body arc",
+        "inner spiral curl",
+        "left outer tentacle",
+        "left lower tentacle",
+        "right outer tentacle",
+        "right lower tentacle",
+        "central lower tentacle left loop",
+        "central lower tentacle right loop",
+        "short central curl lines"
+      ],
+      "why": "A medium-sized outline with several distinct curved limbs and one inner spiral, but little interior detail and rather messy, broken line joins."
+    },
+    {
+      "score": 5.0,
+      "features": [
+        "large domed head/body arc",
+        "inner spiral curl",
+        "left outer tentacle",
+        "left lower tentacle",
+        "left curled tentacle bottom",
+        "center-left tentacle loop",
+        "center-right tentacle",
+        "right inner tentacle",
+        "right outer tentacle upper",
+        "right outer tentacle lower",
+        "small inner arc near center"
+      ],
+      "why": "It's a fairly large picture with several distinct curving features such as the dome, the spiral and the tentacles, but it has little interior detail and the lines are broken, tangled and not closed."
+    }
+  ],
+  "features_seen": 10.7,
+  "structure": {
+    "fell": 218,
+    "ends": 12,
+    "branches": 72,
+    "spread": 411.2
+  },
+  "supply": 1000000,
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}

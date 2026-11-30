@@ -1,0 +1,190 @@
+{
+  "size": 8,
+  "minutes": 10.0,
+  "view": "image",
+  "pad_minutes": 10.0,
+  "big_dominoes": true,
+  "personas": [
+    "Maya",
+    "Tom",
+    "Priya",
+    "Leo",
+    "Sofia",
+    "Omar",
+    "Hana",
+    "Jack"
+  ],
+  "skills": {
+    "Maya": {
+      "speed": 1.24,
+      "error": 1.14
+    },
+    "Tom": {
+      "speed": 0.65,
+      "error": 1.42
+    },
+    "Priya": {
+      "speed": 1.49,
+      "error": 1.61
+    },
+    "Leo": {
+      "speed": 1.41,
+      "error": 0.97
+    },
+    "Sofia": {
+      "speed": 1.29,
+      "error": 0.89
+    },
+    "Omar": {
+      "speed": 0.6,
+      "error": 0.86
+    },
+    "Hana": {
+      "speed": 0.96,
+      "error": 0.86
+    },
+    "Jack": {
+      "speed": 1.15,
+      "error": 0.79
+    }
+  },
+  "seconds_per_domino": 6.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 585.0,
+  "intents": {
+    "Maya": "octopus",
+    "Tom": "octopus",
+    "Priya": "octopus",
+    "Leo": "octopus",
+    "Sofia": "octopus",
+    "Omar": "octopus",
+    "Hana": "octopus",
+    "Jack": "octopus"
+  },
+  "team_intent": "octopus",
+  "recognition": 0.0,
+  "recognition_if_all_fell": 0.667,
+  "pad_holders": [],
+  "judge_guesses": [
+    [
+      "snail with a spiral shell",
+      "nautilus or ammonite",
+      "hermit crab with legs"
+    ],
+    [
+      "snail with a spiral shell and splayed foot",
+      "hermit crab with its shell and legs",
+      "sea creature with a coiled shell and tentacles"
+    ],
+    [
+      "snail with spiral shell",
+      "nautilus or ammonite with tentacles",
+      "sea creature with curled shell and legs"
+    ]
+  ],
+  "placed": 281,
+  "fell": 246,
+  "completion": 0.875,
+  "team_score": 0.0,
+  "first_domino_at": "0:00",
+  "messages": 67,
+  "messages_by_speaker": {
+    "Facilitator": 3,
+    "Sofia": 12,
+    "Maya": 11,
+    "Priya": 8,
+    "Leo": 11,
+    "Tom": 3,
+    "Jack": 4,
+    "Omar": 7,
+    "Hana": 8
+  },
+  "held_thoughts": 128,
+  "parse_failures": {
+    "Maya": 0,
+    "Tom": 0,
+    "Priya": 0,
+    "Leo": 0,
+    "Sofia": 0,
+    "Omar": 0,
+    "Hana": 0,
+    "Jack": 0
+  },
+  "usage": {
+    "calls": 248,
+    "failed": 1,
+    "input_tokens": 490,
+    "cache_creation_tokens": 1288771,
+    "cache_read_tokens": 882533,
+    "output_tokens": 95389,
+    "seconds": 1895.5,
+    "api_equivalent_usd": 6.0471,
+    "cached": 8
+  },
+  "goal": "elaborate",
+  "elaborate": 0.6,
+  "elaborate_ratings": [
+    {
+      "score": 6.0,
+      "features": [
+        "large spiral shell outer outline",
+        "inner spiral coil",
+        "spiral center circle",
+        "left upper tentacle",
+        "left lower tentacle",
+        "left middle tentacle",
+        "left inner tentacle",
+        "right inner tentacle",
+        "right curled tentacle",
+        "right upper tentacle",
+        "base line along the body"
+      ],
+      "why": "A fairly large nautilus-like drawing with a spiral shell and about seven tentacles, but only one interior spiral for detail and some messy overlapping lines where the shell meets the tentacles."
+    },
+    {
+      "score": 6.0,
+      "features": [
+        "large dome-shaped shell outline",
+        "inner spiral coil of the shell",
+        "circular center of the spiral",
+        "tentacle far left upper",
+        "tentacle far left lower",
+        "tentacle left curling down",
+        "tentacle center-left",
+        "tentacle center-right",
+        "tentacle right curling down",
+        "tentacle far right upper",
+        "base line of the body"
+      ],
+      "why": "It is a fairly large picture with a shell, a spiral inside it and about seven tentacles, but the detail is modest and the lines are somewhat messy where they overlap."
+    },
+    {
+      "score": 6.0,
+      "features": [
+        "large shell outline",
+        "inner spiral of the shell",
+        "tentacle 1 (far left, upper)",
+        "tentacle 2 (far left, lower)",
+        "tentacle 3 (left, curling down)",
+        "tentacle 4 (center-left)",
+        "tentacle 5 (center-right)",
+        "tentacle 6 (right, curling down)",
+        "tentacle 7 (far right)",
+        "body base line"
+      ],
+      "why": "It is a fairly large picture with a spiral shell and about seven tentacles, but it has little detail inside the outline and some of the lines are messy where they overlap."
+    }
+  ],
+  "features_seen": 10.7,
+  "structure": {
+    "fell": 246,
+    "ends": 6,
+    "branches": 123,
+    "spread": 403.5
+  },
+  "supply": 1000000,
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}

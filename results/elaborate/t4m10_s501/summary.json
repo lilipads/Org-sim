@@ -1,0 +1,153 @@
+{
+  "size": 4,
+  "minutes": 10.0,
+  "view": "image",
+  "pad_minutes": 10.0,
+  "big_dominoes": true,
+  "personas": [
+    "Maya",
+    "Tom",
+    "Priya",
+    "Leo"
+  ],
+  "skills": {
+    "Maya": {
+      "speed": 1.24,
+      "error": 1.14
+    },
+    "Tom": {
+      "speed": 0.65,
+      "error": 1.42
+    },
+    "Priya": {
+      "speed": 1.49,
+      "error": 1.61
+    },
+    "Leo": {
+      "speed": 1.41,
+      "error": 0.97
+    }
+  },
+  "seconds_per_domino": 6.0,
+  "agent_model": "sonnet",
+  "wall_seconds": 328.0,
+  "intents": {
+    "Maya": "octopus",
+    "Tom": "octopus",
+    "Priya": "octopus",
+    "Leo": "octopus"
+  },
+  "team_intent": "octopus",
+  "recognition": 0.0,
+  "recognition_if_all_fell": 1.0,
+  "pad_holders": [],
+  "judge_guesses": [
+    [
+      "stick figure with arms outstretched",
+      "person with raised arms, head circle",
+      "bird or angel with spread wings"
+    ],
+    [
+      "person with arms spread wide, drawn in a loose line sketch",
+      "bird or angel with outstretched wings",
+      "figure with a round head and flowing hair or robes"
+    ],
+    [
+      "person with arms and legs spread out",
+      "angel or bird with outstretched wings",
+      "dancer or jumping figure"
+    ]
+  ],
+  "placed": 243,
+  "fell": 171,
+  "completion": 0.704,
+  "team_score": 0.0,
+  "first_domino_at": "0:00",
+  "messages": 47,
+  "messages_by_speaker": {
+    "Facilitator": 3,
+    "Priya": 15,
+    "Maya": 13,
+    "Tom": 9,
+    "Leo": 7
+  },
+  "held_thoughts": 19,
+  "parse_failures": {
+    "Maya": 0,
+    "Tom": 0,
+    "Priya": 0,
+    "Leo": 0
+  },
+  "usage": {
+    "calls": 95,
+    "failed": 0,
+    "input_tokens": 190,
+    "cache_creation_tokens": 419247,
+    "cache_read_tokens": 307876,
+    "output_tokens": 35905,
+    "seconds": 585.9,
+    "api_equivalent_usd": 1.9039,
+    "cached": 6
+  },
+  "goal": "elaborate",
+  "elaborate": 0.4,
+  "elaborate_ratings": [
+    {
+      "score": 4.0,
+      "features": [
+        "circular head/body loop",
+        "long left arm line",
+        "second left arm curving down-left",
+        "left leg curve",
+        "second left leg curve",
+        "right long arm line",
+        "right leg curving down",
+        "second right leg curving down",
+        "central vertical stub"
+      ],
+      "why": "A medium-sized, loosely drawn figure with a round head and several limb lines but no interior detail and somewhat messy, overlapping junctions."
+    },
+    {
+      "score": 4.0,
+      "features": [
+        "circular head/body loop",
+        "left upper arm/tentacle curving up",
+        "left lower arm/tentacle curving down",
+        "left leg curving down",
+        "second left leg curving down",
+        "center vertical line",
+        "right arm extending to the right",
+        "right leg curving down",
+        "second right leg curving down"
+      ],
+      "why": "It is a fairly wide, loose line drawing with a ring and several curved limbs but no interior detail, and the lines are messy and overlap at the center."
+    },
+    {
+      "score": 4.0,
+      "features": [
+        "circular head outline",
+        "left upper arm/tentacle curving down-left",
+        "left lower arm/tentacle curving down-left",
+        "left tentacle curling downward",
+        "left tentacle curling downward at the bottom",
+        "right long arm extending right",
+        "right tentacle curling down",
+        "right tentacle curling down in the center",
+        "central body line/spine"
+      ],
+      "why": "It is a sparse, loosely drawn set of curved lines, roughly an octopus or spider shape with a ring head. It has several limbs but no interior detail, no eyes, no mouth, and no closed body outline, and the lines are messy where they overlap."
+    }
+  ],
+  "features_seen": 9.0,
+  "structure": {
+    "fell": 171,
+    "ends": 9,
+    "branches": 70,
+    "spread": 281.5
+  },
+  "supply": 1000000,
+  "decision": "free",
+  "dictator": null,
+  "decided": null,
+  "decision_open_at": null
+}
